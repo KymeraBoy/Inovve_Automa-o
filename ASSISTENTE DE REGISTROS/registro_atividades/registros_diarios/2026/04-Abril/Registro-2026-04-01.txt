@@ -1,0 +1,29 @@
+Registro-2026-04-01
+
+Começar hoje só organizando o que eu tenho que mostrar para o Sr. Junior a fim de poupar tempo quando for mostrar pra ele
+
+Foco nas faturas da Energisa (fazer um código organizado), enquanto quando eu estiver trabalhando nas da CELPE eu faço apenas códigos específicos.
+
+Quero fazer rapidamente um código que renomeia as faturas da Energisa em prol de facilitar a manipulação dela
+
+Município_mês_ano_UC
+
+Depois que eu terminar esse código eu me volto para as minhas reclamações
+
+Coordenadas da Fatura da Energisa
+
+Mês de referência
+Dist. H.	16,45	46
+Dist. V.	81,46	230
+Largura		28,95	82
+Altura		8,37	24
+46,230,82,24
+
+Fazer requerimento para Bom Jardim de cópia de fatura
+
+09:26 Consegui finalizar o código que renomeia as faturas da Energisa, consegui fazer com que o próprio Cropper.py seja capaz de executar isso.
+
+O que eu vou fazer agora vai ser uma analise do Layout da fatura para debater com o Sr. Junior e melhorar os Crops
+
+Pronto já dei uma atualizada legal, o programa agora tem novas funções, e eu já estou novamente a par do progresso dele, vamos focar nos meus municípios
+

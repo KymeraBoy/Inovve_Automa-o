@@ -1,0 +1,73 @@
+Registro-2026-07-07
+
+Garrafas de água: 0/6
+
+Leitura de E-mails:
+Ruda
+Faturas
+
+HLA
+1807211453 - Dados de indicadores de qualidade da IP estimada, Itaíba
+REC 009/2026 RIBEIRÂO - DIC/2 - Conferir se é isso mesmo
+1807933367 - nota para veirifcação do equipamento nº 04803740777 com prazo para atendimento em 21.07.2026. 22
+1807936171 - nota para veirifcação do equipamento nº 4803740779 com prazo para atendimento em 21.07.2026. 23
+1807935925 - nota para veirifcação do equipamento nº 4803740768 com prazo para atendimento em 20.07.2026. 24
+1807937060 - nota para veirifcação do equipamento nº 4803740772 com prazo para atendimento em 21.07.2026. 25
+1807936412 - nota para veirifcação do equipamento nº 4803740773 com prazo para atendimento em 21.07.2026. 26
+1807938188 - nota para veirifcação do equipamento nº 04803740776 com prazo para atendimento em 21.07.2026. 27
+1807937196 - nota para veirifcação do equipamento nº 4803740778 com prazo para atendimento em 21.07.2026. 28
+1807939557 - nota para veirifcação do equipamento nº 4803740780 com prazo para atendimento em 21.07.2026. 29
+1807937271 - nota para veirifcação do equipamento nº 04803740774 com prazo para atendimento em 21.07.2026. 30
+1807938936 - nota para veirifcação do equipamento nº 4803740770 com prazo para atendimento em 21.07.2026. 31
+
+1807828719 - Analisamos as leituras e consumos coletados do equipamento de medição e não identificamos irregularidade.
+
+Vou começar agora um processo um pouco longo de analisar a resposta dde todos os requerimento de cip
+
+Inclusão de lista de e-mail - INCLUSÃO_E-MAILS
+Faturamento IP - FATURAMENTO_IP
+Levantamento Cadastral IP - LEVANTAMENTO_CADASTRAL_IP
+Dados da CIP - CIP
+Informações DIC, FIC, DMIC - INDICADORES_DE_QUALIDADE
+Informações Demandas IP - DEMANDA_IP
+Cópia QIP - QIP
+
+
+
+AGUIAR				VR6
+CACIMBA DE DENTRO		VR6
+CACIMBAS			VR5
+CAPIM				VR8
+CATOLÉ DO ROCHA			VR6
+CONCEIÇÃO			VR5
+CONDADO				VR6
+COREMAS				VR6
+CUITÉ DO MAMANGUAPE		VR7
+DESTERRO			VR7
+GURINHÉM			VR5
+JERICÓ				VR5
+LIVRAMENTO			VR6
+MALTA				VR3	
+MARIZÓPOLIS			VR
+POÇO DE JOSÉ DE MOURA		VR
+POMBAL				VR
+RIACHO DOS CAVALOS		VR
+SANTA CRUZ			VR	
+SÃO BENTINHO			VR
+SÃO BENTO			VR
+SÃO JOÃO DO RIO DO PEIXE	VR
+SÃO JOSÉ DA LAGOA TAPADA	VR
+SÃO JOSÉ DE ESPINHARAS		VR
+SÃO JOSÉ DE SABUGI		VR
+SÃO MAMEDE			VR
+SOLEDADE			VR
+TRIUNFO				VR
+VISTA SERRANA			VR
+
+
+BREJO DO CRUZ			NÃO POSSUI LESGILAÇÃO VIGENTE
+LASTRO				RESPOSTA RECEBIDA ERRADA	COBRADO RESPOSTA CORRETA NA OUVIDORIA
+PAULISTA			NÃO FOI FEITA REQ		REQUERIMENTO ELABORADO
+SALGADO DE SÃO FÉLIX		ESPERANDO RESPOSTA
+SERRA NEGRA DO NORTE		NÃO FOI FEITA REQ		REQUERIMENTO ELABORADO
+

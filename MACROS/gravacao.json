@@ -1,45 +1,5 @@
 [
   {
-    "tempo": 2.124,
-    "tipo": "mouse_click",
-    "x": 505,
-    "y": 315,
-    "botao": "Button.left",
-    "acao": "clique",
-    "fim_x": 505,
-    "fim_y": 315
-  },
-  {
-    "tempo": 3.46,
-    "tipo": "mouse_click",
-    "x": 1427,
-    "y": 993,
-    "botao": "Button.left",
-    "acao": "clique",
-    "fim_x": 1427,
-    "fim_y": 993
-  },
-  {
-    "tempo": 5.476,
-    "tipo": "mouse_click",
-    "x": 2198,
-    "y": 253,
-    "botao": "Button.left",
-    "acao": "clique",
-    "fim_x": 2198,
-    "fim_y": 253
-  },
-  {
-    "tempo": 6.404,
-    "tipo": "mouse_click",
-    "x": 692,
-    "y": 460,
-    "botao": "Button.left",
-    "acao": "clique",
-    "fim_x": 692,
-    "fim_y": 460
-  },
-  {
     "tempo": 7.247,
     "tipo": "key_press",
     "tecla": "Key.ctrl_l"

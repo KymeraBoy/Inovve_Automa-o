@@ -1,0 +1,72 @@
+Registro-2026-06-19
+
+Garrafas de água: 1
+
+Hoje tem bastante coisa nos e-mails
+
+Hoje fazer automação de relatório de pagamento
+e de cadastro de novo município
+e de organização de pasta de município
+
+Hora de fazer a automação de relatório de pagamento
+
+Raciocínio, O relatório de pagamento é um documento que possui a exigência de ser entregue em .docx, o que torna as automações dele mais difíceis, na verdade menos familiares. 
+Vou me preocupar por partes, a primeira é a tabela de Desenvolvimento de ação, ela possui variações, e são essas que vão dar mais trabalho, alguns dos elementos dela:
+
+o elemento base para a elaboração de um relatório de pagamento é um comprovante de pagamento, cada comprovante é oriundo de pelo menos uma reclamação. ele pode ser normal, complementar e de ajuste. Ele vai ter um valor, cada comprovante é atrelado a um único município. Dependendo do tipo pode ser que ele seja atrelado a outro (se ele for de ajuste ou complementar), pode acontecer de haver um pagamento complementar de uma reclamação cujo pagamento inicial foi feito em conjunto com outras. nesse caso deve-se por na tabela apenas os evento relativos a reclamação que esta recebendo pagamento complementar
+
+A tabela de desenvolvimento de ação lista de forma cronológica os eventos que deram origem a esse pagamento. Alguns eventos são particulares de cada reclamação envolvida no pagamento. 
+
+Elaboração da Reclamação XXX/XXX. (Dependendo do pagamento esse item pode aparecer mais de uma vez, caso ele seja feito para mais de uma reclamação)
+Envio da Reclamação XXX/XXX para a Concessionária.
+Deferimento da Reclamação XXX/XXX pela Concessionária.
+Recebimento do memorial de cálculo da reclamação XXX/XXX
+
+Devolução do valor deferido referente a reclamação XXX/XXX em conta corrente.
+
+Recebimento do comprovante de pagamento do valor deferido
+Devolução do valor complementar ao deferido em conta corrente
+Devolução da correção monetária em conta corrente.
+Recebimento do comprovante do pagamento complementar e da correção monetária.
+
+Primeiro: Pagamento Comum, Agrupado ou Isolado
+
+Chat estou configurando um modelo de relatório de pagamento no Word utilizando macros. a ideia é agilizar o processo de confecção deles, o desafio atual está sendo a automação do preenchimento da tabela de Desenvolvimento de ações, ela é um conjunto de todas as ações que levaram a esse pagamento ou são pertinentes a ele. ela possui duas colunas, a primeira corresponde as datas e a segunda as ações. Para começar eu quero saber como preencher a coluna de datas automaticamente a partir das informações de uma planilha que já possui as datas.
+
+
+========================================
+Prefeitura Municipal de Pedras de Fogo
+gabinete@pedrasdefogo.pb.gov.br
+09.072.455/0001-97
+(81) 3635-1081
+
+HLA
+85999139742
+
+Solicitação de Memorial da Cálculo
+
+Prezados,
+
+Esta manifestação é destinada a Energisa Paraíba
+
+Solicito o envio do memorial de cálculo referente à reclamação nº 001/2026, registrada junto à concessionária e já deferida, referente à unidade consumidora localizada no município de Pedras de Fogo.
+
+Até o momento, foi informado o deferimento da reclamação, porém não foi disponibilizado o detalhamento dos cálculos que fundamentaram o valor apurado. Dessa forma, requeiro o encaminhamento do respectivo memorial de cálculo, contendo a discriminação dos critérios, parâmetros e valores utilizados na apuração.
+
+Solicito que a resposta seja encaminhada pelos canais de contato cadastrados no protocolo.
+
+Atenciosamente
+
+
+
+
+
+
+
+
+
+
+
+
+
+

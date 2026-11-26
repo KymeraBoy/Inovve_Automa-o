@@ -1,0 +1,12 @@
+Registro-2026-02-12
+
+Como eu falei antes eu estou dando continuidade ao processo de comentários no código, com isso consegui reorganizar as duas partes iniciais e reformular algumas funções reduzindo por volta de 15 linhas de código.
+pontos de ancoragem na fatura individual frente: CEP: , CPF/CNPJ: , NO DO CLIENTE , MÊS/ANOVENCIMENTOTOTAL A PAGAR, DESCRIÇÃO DE FATURAMENTO, RESERVADO AO FISCO, DADOS DE MEDIÇÃO7
+
+RESERVADO AO FISCO - é inútil só apagar ele e as duas linhas seguintes
+
+CEP: ele tem uma localizaão a 7 linhas de distância da frente, menos em um dos casaos, pega apenas a linha seguinte que corresponde a uc da fatura individual
+
+pegar só 3 linhas de informçaõ depois da frente
+
+Pegar o cpf/CNPJ

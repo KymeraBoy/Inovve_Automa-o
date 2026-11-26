@@ -1,0 +1,32 @@
+Registro-2026-02-02
+
+Segunda-feira, começo de semana, hoje vou sair uma hora mais tarde para compensar sexta-feira passada em que eu sai uma hora mais cedo. Começar hoje resolvendo a questão dos documentos que eu tenho que enviar
+
+1. 	PIS/PASEP 				Não possuo
+2. 	CPF					OK
+3. 	Documento de identificação (RG ou CNH)	OK
+4. 	Titulo de eleitor			OK
+5. 	Comprovante de escolaridade		Difícil
+6. 	Certidão de casamento			Não possuo
+7. 	Comprovante de residência com CEP	OK
+8. 	Certificado de reservista		Sem acesso ao GOV por enquanto
+9. 	PIS/PASEP				Não possuo
+10.	Declaração de matrícula atual		OK
+
+E assim ficou a situação dos documentos. Voltando aos códigos. Recebi uma sugestão do Anderson para investigar um pouco sobre agentes de AI, elas podem ser um avanço interessante na automatização de vários processos. vou separar um tempo hoje após o almoço, por volta de uma hora, para estudar sobre o assunto. Enquanto isso eu estou iniciando o código que gera a planilha baseado no documento de texto, eu queria fazer isso apenas depois de deixar o código de refino de texto completo, mas acontece que pra saber se ele está completo eu vou precisar analisar vários documentos de texto e compara-los, e a forma mais fácil de fazer isso é pondo todos os dados em uma planilha para que fiquem lado a lado, umas das coisas que eu quero ver são as informações que aparecem na fatura geral, onde alguns termos podem ou não aparecer, então eu quero saber quais podem aparecer para eu fazer algum identificador para eles. Os itens que aparecem são:
+
+Adicional Band. Amarela
+Adicional Band. Vermelha
+Energia Ativa Fornecida TE
+DIC Mensal
+DMIC
+Benefício Tarifário Bruto
+Benefício Tarifário Líquido
+Energia Ativa Fornecida TUSD
+Multa
+Juros Moratórios
+Retenção De Tributos Federais
+Pagamento Duplicidade/Não Loc
+
+
+A ideia que eu estou tendo agora é a seguinte: criar um vetor com todos os fatores passiveis de aparecerem na fatura geral, existem apenas duas ações a serem feitas dependendo de qual fator aparecer, ou ele vira acompanhado de dois valores, ou apenas um, que são TOTAL MEDIDO e VALORES (R$), nessa ordem, então basta saber qual dos fatores é acompanhado de quais valores, isso da pra fazer pondo apenas os fatore que são acompanhados de um valor em um vetor e os demais em outro, ai fazer uma checagem de se o termo analisada esta em tal vetor, se estiver no vetor de um termo ele pega o termo da próxima linha e põe na coluna do lado, se estiver no  vetor de dois termos ele pega os valores das duas próximas linhas, o problema vai ser que ai eu vou precisar de uma planilha para cada fatura, eu acho os dois cenárias necessários, ter uma planilha geral para todas as fatura agruapadas e individuais, e uma especifica para cada fatura. vou começar pela geralzona pois assim eu consigo fazer as comparações, dessa forma eu vou fazer com  que o código gerea primeira coluna como cabeçalho. tive bastante progresso hoje, ficou faltando só ajeitar a função que cria mais espaço para poder realocar as informações da fatura agruapada, amanhã eu faço isso

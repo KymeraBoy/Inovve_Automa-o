@@ -1,0 +1,42 @@
+Registro-2026-03-12
+
+Hoje eu vou continuar minha familiarização com o Drive e compilando minhas dúvidas e sugestões
+
+TÓPICOS DE CONHECIMENTO
+- Distribuidoras de Energia
+
+SUGESTÕES
+
+PERGUNTAS
+- Qual o e-mail dono da PASTA ENERGIA 1?
+- Na prática qual a diferença entre HLA, Inovve, Grid e FDOJ?
+- Quando conseguimos um município novo qual o critério que decide com qual empresa ele fará contrato?
+- Como lidamos com SAAEs?
+- O que é o escritório de advocacia Abel Cunha?
+- Quais as formas que conseguimos novos municípios?
+- Como funcionam nossos parceiros
+- Sobre os Censos, o que são? Para que usamos? Quem faz/é responsável?
+- Quais e como são feitos os controles? (Por exemplo, de documentos, requerimentos, reclamações, processos)
+- O que seria no caso o controle e a lei de CIP e QIP?
+
+
+
+
+Somos uma empresa (ou empresas) que presta consultoria para municípios, por qual forma conseguimos esses municípios (licitações e parceiros, terceirização)
+
+GLOSSÁRIO
+AES	Água, esgoto e saneamento
+IP 	Iluminação Públicas
+CIP	Custo de iluminação Pública
+QIP	Quadro de Iluminação Pública
+SAAE	Sistema autônomo de água e esgoto
+
+
+Hoje tive uma reunião com o Sr. Junior e alguns colaboradores, mais para visar que eu vou ficar responsável por 3 municípios para começar a pegar o ritmo dos fluxos daqui, em paralelo a isso eu vou começar a fazer com que o Integralaiser passe a aceitar faturas da Energisa. Os meus municípios ainda não foram decidido mas o que está especulado é que serão Bom Jardim - PE, Buriti dos Lopes - PI e Pinhões - SE
+
+
+Segue a versão beta do programa que gera planilhas a partir de faturas.
+
+No momento, ele está configurado para processar apenas faturas da ENEL, mas em breve suas funcionalidades serão expandidas para atender também outras concessionárias.
+
+Junto ao programa, envio um protótipo do manual de uso. Caso tenham dúvidas ou encontrem bugs ou qualquer tipo de mau funcionamento, por favor, encaminhem para mim.

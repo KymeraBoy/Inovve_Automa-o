@@ -1,0 +1,118 @@
+Registro-2026-06-03
+
+Quantidade de água bebida hoje: 3 Garrafa
+
+105/0001-00
+183/0001-40
+315470-2021-10-8
+662729-2021-10-6
+825339-2021-10-8
+
+5/313813-8 (caso l5 com corte errado)
+
+5/315667-6
+5/4078395-3
+5/4150041-4
+5/4184196-6
+5/4456997-8
+5/4457126-3
+5/578204-0
+
+
+
+
+O foco principal deve ser a clareza visual, a facilidade de interpretação dos dados e uma aparência moderna e agradável.
+
+Diretrizes Gerais de Design
+
+* Utilize uma identidade visual limpa e profissional, com predominância de tons de azul, cinza e branco.
+* Evite excesso de cores; use cores apenas para destacar informações importantes.
+* Adote uma fonte moderna e legível, como Calibri, Aptos ou Segoe UI.
+* Mantenha alinhamento consistente em todas as abas.
+* Utilize bordas suaves e discretas para separar áreas de informação.
+* Congele a primeira linha e a primeira coluna em todas as abas para facilitar a navegação.
+* Aplique filtros automáticos em todas as tabelas.
+* Destaque cabeçalhos com fundo colorido e texto em negrito.
+* Utilize formatação condicional para evidenciar valores atípicos, inconsistências ou mudanças relevantes.
+* Mantenha espaçamento adequado entre colunas para evitar poluição visual.
+* Priorize a leitura rápida e a comparação entre unidades consumidoras.
+
+Estrutura das Abas
+
+A planilha deve ser dividida em dois tipos de abas:
+
+1. Abas Gerais
+
+As abas gerais têm o objetivo de consolidar informações básicas e resumidas de todas as unidades consumidoras do município.
+
+Estrutura
+
+* A primeira coluna deve sempre conter a lista completa das unidades consumidoras.
+* As demais colunas devem apresentar informações consolidadas, como:
+
+  * Classe de consumo;
+  * Subclasse;
+  * Grupo tarifário;
+  * Modalidade tarifária;
+  * Tensão de fornecimento;
+  * Distribuidora;
+  * Município;
+  * Situação da unidade;
+  * Consumo médio;
+  * Demanda contratada;
+  * Outros indicadores relevantes.
+
+Aparência
+
+* Cabeçalhos com fundo azul escuro e texto branco.
+* Linhas alternadas em tons suaves (zebrado) para facilitar a leitura horizontal.
+* Indicadores importantes podem receber ícones ou destaque visual discreto.
+* Colunas de identificação devem permanecer fixas durante a rolagem.
+
+2. Abas de Histórico
+
+As abas de histórico devem apresentar a evolução temporal de uma única informação específica ao longo dos meses.
+
+Exemplos:
+
+* Enquadramento tarifário;
+* Modalidade tarifária;
+* Classe de consumo;
+* Demanda contratada;
+* Consumo faturado;
+* Consumo reativo;
+* Bandeira tarifária;
+* Valor faturado;
+* Qualquer outro atributo presente nas faturas.
+
+Estrutura
+
+* A primeira coluna deve conter a lista completa das unidades consumidoras.
+* A primeira linha deve conter os meses e anos abrangidos pelo conjunto de faturas analisadas.
+* Cada coluna após a primeira representa um mês específico.
+* Cada linha representa uma unidade consumidora.
+* Cada célula contém o valor daquela informação para a unidade consumidora no respectivo mês.
+
+Exemplo:
+
+| Unidade Consumidora | Jan/2023 | Fev/2023 | Mar/2023 | Abr/2023 |
+| ------------------- | -------- | -------- | -------- | -------- |
+| UC 001              | A4 Verde | A4 Verde | A4 Verde | A4 Azul  |
+| UC 002              | B3       | B3       | B3       | B3       |
+
+Aparência
+
+* Cabeçalho dos meses em azul médio.
+* Primeira coluna com destaque visual permanente.
+* Utilizar cores suaves para facilitar a identificação de alterações ao longo do tempo.
+* Aplicar formatação condicional para destacar mudanças de valor entre meses consecutivos.
+* Quando aplicável, utilizar escalas de cores para demonstrar evolução ou variação de indicadores numéricos.
+* Manter largura uniforme para as colunas de meses, facilitando comparações temporais.
+
+Navegação e Usabilidade
+
+* Todas as abas devem seguir exatamente o mesmo padrão visual.
+* Criar uma sensação de continuidade entre as abas.
+* Facilitar a localização de qualquer unidade consumidora por meio de filtros e pesquisa.
+* Garantir que a visualização permaneça confortável mesmo com centenas ou milhares de unidades consumidoras.
+* A aparência final deve transmitir organização, confiabilidade técnica e facilidade de análise, permitindo que gestores municipais identifiquem rapidamente padrões, inconsistências e oportunidades de otimização dos contratos e consumos de energia elétrica.

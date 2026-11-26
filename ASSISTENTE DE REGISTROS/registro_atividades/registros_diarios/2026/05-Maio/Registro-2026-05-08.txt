@@ -1,0 +1,13 @@
+Registro-2026-05-08
+
+Realizar atividades de solicitação de devolução complementar
+
+REC-020_22025-POMBAL-PERDA_REATORES
+Deferida em primeiro nível - cobrança do memeoria no segundo nível (sem resposta) - cobrança do memorial na ANEEL - Memorial - 
+Ação - Contestar
+
+Prompt para gerar a contestação da falta de devolução em dobro
+
+chat eu estou escrevendo uma contestação para enviar para a ANEEL referente a uma reclamação que foi feita para a concessionaria energisa, sobre perdas nos reatores de iluminação publica, a situação atual é de que a reclamação foi deferida pela concessionaria, porem dado a demora e quebras nos prao de resposta, passamos a reclamação para a ouvidoria da ANEEL, posteriormente o memorial de calculo foi enviado porém com um erro, o caclulo leva em conta os 10 anos porém como definido pela ANEEL o pagamento deve ser feito em dobro, porem a forma como a concessionaria calculou o valor a ser restituído está errado, o correto seria ser o dobro do valor total do período de 10 anos, porém ela esta considerando apenas o valor pago errado mais o dobro apenas de 5 anos, ou seja se o valor foi por exemplo X, o correto seria ela pagar 2x, porem ela esta pagando X mais o valor contabilizado apenas dos últimos 5 anos, que correspond ea uma parcela de X, para fins desse exemplo não podemos chegar a falar de valores monetários pois o calculo ainda é deles, mas analisando o memorial que eles enviaram ficou claro que eles estão considerando apenas a restituição em dobro referente ao perido de 08/20 até 07/25, ignorando os valores de 07/20 até  06/15, dessa forma estamos enviando uma alegação adicional para ser aenxada a reclamação que ainda está aberta na ANEEL.
+
+Baseado nas informações que eu lhe dei eu quero que você escreva o texto de contextação que explica e cobra o pagamaneto integral do valor correspondente ao perido de 10 anos, e não de 5 anos como foi declarado pela concessionaria. A forma como eu quero que você me entregue esse texto é em parágrafos, resumidos e diretos ao ponto.

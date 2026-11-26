@@ -1,0 +1,28 @@
+Registro-2026-07-08
+
+Garrafas de água: 0/6
+
+Leitura de e-mails
+nenhum e-mail novo
+
+1. CORREÇÃO DOS REQUERIMENTOS DE CIP
+
+A correção aqui foi feita a pedido que os tópicos citados no item 17 fossem mudados de 9 a 11 para 12 a 16, para isso atualizei o cófigo para que a compilação utilize makeindex, dessa forma posso usar os comandos \ref{} normalmente nos outros templates, além disso fiz uma correção ao retirar o [resume] das sublistas dos itens.
+
+2. Enviar contestação da reclamação 004/2026 de Miranda para a ANEEL
+
+Tive o acesso a ANNEEL bloqueado, vou evitar fazer atividades que necessitem utilizar o porta dela por precaução.
+
+3. ANÁLISE DA SITUAÇÃO DE TOIS - RUDA - APENAS PARAÍBA
+
+Somente dois municípios possuem dados de TOIs pagos (os dois municípios mais novos), o restante não possuem petições nem de relatório de TOI's nem de dívidas, a tarefa passa ser elabora todas essas petições e verificar as informações que já temos
+
+Gurinhém possui apenas um TOI que vale a penas fazer defesa no valor de 10.000
+Santa Cruz possui dois TOIs que valem a pena defender nos valores de 5.000 e 7.000
+
+O restante dos municípios vão precisar de petições para
+
+Situação dos TOIS - Ruda - Paraíba
+- 2 Municípios com requerimentos feitos
+- 3 TOIS que falem a pena serem defendidos
+- 32 Requerimentos de TOIS pagos feitos

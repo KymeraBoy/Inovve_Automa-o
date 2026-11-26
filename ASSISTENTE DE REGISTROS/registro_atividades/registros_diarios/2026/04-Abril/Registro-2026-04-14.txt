@@ -1,0 +1,42 @@
+Registro-2026-04-14
+
+Semana de 4 dias
+
+Hoje vou fazer as analises de Pinhões usando o código que eu adiantei em casa.
+A situação atual da automação da Energisa é que o Cropper está finalizado para ela, ele agora consegue fazer os cortes para cada um dos 7 layouts e também consegue renomear os arquivos de forma que a consulta fica mais fácil.
+A questão agora é terminar o Texter que vai ganhar a função de além de editar o texto do Poppler, gerar os documentos para facilitar as analises de fatura.
+
+Tirando o Layout 7 que eu esqueci de fazer o corte do histórico de consumo os outros layouts já estão com a formatação do texter feitas, o que fica faltando é gerar as planilhas
+tem a de listagem das ucs indicando as infomações basiicas como fornecimento classificação endereço, a tabela de histórico de forenncimeto, da pra fazer também um atabela de histórico de indicadores de qualidade mas esa eu ainda não usei
+
+To preocupado que hoje eu não finalizei nenhuma atividade de verdade hoje, eu tenho que levar esse programa pra frente tanto pra poder usar como pra eu poder focar nos meus municípios, 
+
+Seguinte, eu tenho uma matriz, cada vetor dela possui a seguinte estrutura:
+[indeitificação, tuplas...]
+
+as tuplas estão organizadas da seguinte maneira:
+(MÊS/ANO,Valor)
+em que o mês está abreviado em 3 letras e o ano apresenta apenas os últimos dois dígitos.
+e o valor é um numero qualquer
+
+eu quero que a matriz fique da seguinte forma
+1. as tuplas devem estar em ordem cronológica
+2. todos os vetores devem ter o mesmo tamanho e valores faltantes devem ser completados por "UNK"
+3. deve ser criado um vetor inicial nessa matriz contendo os MÊS/ANO correspondentes em ordem cronológica considerados em todos os vetores
+4. as tuplas devem ser transformadas apenas no valor correspondente
+
+No final das contas que quero transforma a matriz original em uma matriz organizada que mostra qual o valor referente a cada data de cada identificador
+
+Bom dia, May!
+Gostaria de saber se seria possível realizar uma compensação de horas, semelhante ao que fizemos anteriormente. Eu gostaria de compensar o dia 20/04 (segunda-feira). Como dia 21 é feriado, eu pretendia viajar para o Piauí para o aniversário da minha mãe.
+Se for possível, estou à disposição para compensar essas horas em qualquer dia desta semana ou da próxima.
+
+Pronto o Texter agora gera duas planilhas, com elas já da pra fazer analises de
+QIPxFatura
+Consumo Atipico
+Enquadaramento
+Custo de disponibilidade
+
+Agora eu estou um pouco mais tranquilo, apesar de eu não ter feito nada relativo as cidades, como eu conseguir fazer a automação ser usável, eu posso fazer as atividades relativas as analises de Pinhão em casa, e já vai servir com teste para qualidade do resultado entregado. mas como eu não sou besta vou começar agora
+
+Fiz qaui por alto uma analise de enquadramento e nenhuma UC apresenta pprobelmas

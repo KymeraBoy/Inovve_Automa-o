@@ -1,0 +1,37 @@
+Registro-2026-02-27
+
+EU preciso de um código que possa gerar a partir de uma quantidade de documentos .txt uma planilha .xlsx da seguinte forma:
+1. O código deve receber os endereços de uma pasta contendo documentos .txt e de um arquivo .txt em especifico separado dos dessa pasta
+2. para fins de identificação os documentos da pasta serão a base de dados e o documento separado será a análise desses documentos
+3. a forma como a planilha deve ser montada é transformando cada documento ,.txt em uma aba
+4. a forma como cada aba deve ser montada é transformando cada linha do documento .txt em uma linha da aba, o documento .txt está formatado de forma que os elementos de cada linha estão separados por uma quantidade de "\t" maior ou igual a um, sendo que qualquer conjunto continuo deles conta como paenas um separador, então se ouver dois ou mais "\t" seguidos eles devem ser considerados como um
+5. é importante que a primeira aba seja composta pelas informações contidas no documento .txt separado (análise)
+6. A divisão do programa deve ser feita em: Bibliotecas, Configurações (onde devem conter todas as variáveis que serão usadas no código, como as próprias variáveis de endereços de documentos), Funções (onde serão colocadas todas as definições de funções), e Execução (onde será colocada todas as linhas de comando relativas a execução do objetivo do programa)
+7. o Código deve usar a biblioteca openpyxl para executar
+8. endereço da pasta .txt  = "C:\Users\Usuário 1\Documents\Arthur Castro\Automação\Crops_Extraidos"
+9. Endereço do .txt de análise = "C:\Users\Usuário 1\Documents\Arthur Castro\Automação\Analise_de_faturas_individuais.txt"
+Quando for me dar a resposta não quero opinião nem qualquer tipo de omentario a certa do que foi pedido ou da resposta, quero apenas os códigos(sem exemplos de aplicação, quero eles prontos para serem aplicados apenas), respostas discursivas apenas quando forem pediadas, mantenha todas as respostas o mais direto possivel
+
+Faça a seguinte modificação nesse programa, sem comprometer o que ele já faz:
+1. A planilha gerada deve ser formatada de forma que todas as células possuam fonte Verdana tamanho 8
+2. Todas as células devem possuir tanto centralização horizontal quanto vertical
+3. Toda as células devem possuir quebra de texto automática
+4. Todas as colunas devem possuir largura 20
+
+Preciso de um código em python capaz de formatar um documento .xlsx da seguinte maneira:
+1. Todas as células de todas as abas tem que esta com a fonte Verdana e tamanho 8
+2. Todas as colunas devem ter tamanho 20
+3. A quebra de texto automática deve estar ativa para todas as células de todas as abas
+4. A centralização de todas as células deve estar ativa tanto horizontalmente quanto verticalmente
+
+O código deve receber apenas o endereço da planilha e deve poder rescreve-la caso ela já exista ou cria-la caso ela não exista
+Quando for me dar a resposta não quero opinião nem qualquer tipo de omentario a certa do que foi pedido ou da resposta, quero apenas os códigos(sem exemplos de aplicação, quero eles prontos para serem aplicados apenas), respostas discursivas apenas quando forem pediadas, mantenha todas as respostas o mais direto possivel
+
+Memória de massa do ceara, temos 3 caucaia juazeiro sobral de 3 ucs
+
+Eu acabei de cehgar em um ponto em que os programas já entregam um resultado aceitavel, se eu quiser pegar a planilha que ele gera e mandar para outro colaborador ele já pode fazer suas analises em cima disso, acho que meu próximo passo deve ser um up scale, voltar um pouco atras, revisar tudo, deixar tudo mais organizado, pois logo em seguida a missão é fazer esse código rodar para outros padrões de fatura e tornalo mais unificado. Vamos rever todo o programa até o momento
+
+	Começamos pelo físico, se é que dar pra falar isso de um programa, ele está totalmente salvo na pasta de automação, posso pensar em um nome novo para a pasta, mas enfim, a função é extrair todas as informações de um grupo de faturas ppara uma planilha em Excel, fazendo um diagrama de sistemas temos que a entrada são as faturas e a saida é a planilha. Do ponto de vista de quem vista de quem vai usar, eu tenho um bloco de faturas.
+	Quero uninificar o processo, até o momento o programa está dividido em 5 códigos: Cropper, Poppler, Texter, Tabeliser e Embunitaiser; a partir daqui eu quero fazer um sexto que combine todos e ainda fique responsável por configurações de interface como escolha de arquivos ou de modos
+
+Eu estou responsável pela elaboração de um programa que deve ser capz de extrair informações de faturas de energia elétrica e gerar uma planilha com essas informações compiladas e já formatadas, eu consegui atingir esse objetivo por meio de 5 scripts em python, responsavei por, cortar os PDFs, extrair o texto deles, formatar os documentos de texto, gerar um documento de texto de analise, transformar os documentos de texto em uma planilha e formatar essa planilha, cada um deles funcionava isoladammente, o que eu quero fazer agora é um sexto script responsavel pela integração dos outros 5, para fazer esse processo reprodutivel em larga escala,  também quero que esse novo script seja responsável pela interface de usuario permitindo o mesmo fazer escolhas de modos de funcionaento e de arquivos

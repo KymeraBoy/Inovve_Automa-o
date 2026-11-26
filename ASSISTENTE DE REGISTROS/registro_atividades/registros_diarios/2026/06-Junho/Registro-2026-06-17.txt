@@ -1,0 +1,43 @@
+Registro-2026-06-17
+
+Casos
+
+========== PAGE 4 ==========
+CLASSIFICAÇÃO: B4a ILUMINAÇÃO PÚBLICA -ILUMINACAO PÚBL
+
+========== PAGE 4 ==========
+CLASSIFICAÇÃO
+B3 PODER PUBLICO - MUNICIPAL
+
+pyinstaller --onefile --windowed Integralaiser.py
+
+git remote add origin https://github.com/INTEGRALAISER.git
+
+git remote add origin https://https://github.com/KymeraBoy/Integralaiser
+
+Unidades consumidoras de Ribeirão para fazer reclamação de custo de disponibilidade, são 22
+
+3315795
+3315835
+3315965
+3316090
+3316232
+3316503
+3316504
+3317459
+3317741
+3317749
+3318220
+3320737
+3321145
+6819353
+6819377
+6819381
+6819408
+6819418
+8056418
+8056421
+9057068
+9061471
+
+3315795, 3315835, 3315965, 3316090, 3316232, 3316503, 3316504, 3317459, 3317741, 3317749, 3318220, 3320737, 3321145, 6819353, 6819377, 6819381, 6819408, 6819418, 8056418, 8056421, 9057068, 9061471

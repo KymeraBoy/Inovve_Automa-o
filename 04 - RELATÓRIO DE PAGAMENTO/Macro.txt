@@ -1,0 +1,95 @@
+Sub PreencherTextoDoRelatorio()
+    Dim xlApp As Excel.Application
+    Dim xlWorkbook As Excel.Workbook
+    Dim xlSheet As Excel.Worksheet
+    Dim caminhoArquivo As String
+    Dim temComplementar As Boolean
+    Dim temAjuste As Boolean
+    
+    ' --- VARIÁVEIS DECLARADAS ---'
+    Dim dataPagamento As String
+    Dim valorPagamento As String
+    Dim valorComplementar As String ' Adicionada a declaração que faltava
+    
+    ' ---- CONFIGURAÇÃO DE AMBIENTE ----
+    caminhoArquivo = "C:\Users\Usuário 1\Documents\Inovve_Automação\04 - RELATÓRIO DE PAGAMENTO\Tabela.xlsx"
+    
+    ' Tenta conectar ao Excel
+    On Error Resume Next
+    Set xlApp = GetObject(, "Excel.Application")
+    If xlApp Is Nothing Then
+        Set xlApp = New Excel.Application
+        xlApp.Visible = False
+    End If
+    On Error GoTo 0
+    
+    ' Abre a planilha
+    Set xlWorkbook = xlApp.Workbooks.Open(caminhoArquivo)
+    Set xlSheet = xlWorkbook.Sheets(1)
+    
+    ' ---- CAPTURA OS DADOS DO EXCEL ----'
+    dataPagamento = xlSheet.Range("M4").Text
+    valorPagamento = xlSheet.Range("L4").Text
+    valorComplementar = xlSheet.Range("AV4").Text
+    textoComplementar = "Entretanto, foi identificado que a distribuidora não estava realizando a devolução em dobro ao longo de todo o período devido. Após as contestações apresentadas, a distribuidora reconheceu a inconsistência e efetuou a devolução do valor remanescente de " & xlSheet.Range("AV4").Text & ", por meio de depósito na conta corrente do Município, em " & xlSheet.Range("AW4").Text & "."
+    valorAjuste = xlSheet.Range("AY4").Text
+    textoAjuste = "Além disso a concessionária efetuou a devolução do valor de " & xlSheet.Range("AY4").Text & " referentes a atualização de valores e juros, por meio de depósito na conta corrente do Município, em " & xlSheet.Range("AZ4").Text & "."
+    
+    
+    ' ---- PREENCHE OS INDICADORES NO WORD ----
+    EscreverNoIndicador "DATA", dataPagamento
+    EscreverNoIndicador "PAGAMENTO", valorPagamento
+    
+    ' Define se os campos estão preenchidos
+    temComplementar = (Trim(xlSheet.Range("AV4").Text) <> "")
+    temAjuste = (Trim(xlSheet.Range("AY4").Text) <> "")
+    
+    ' ---- ANÁLISE DAS CONDIÇÕES PARAA O PAGAMENTO FINAL E INDICADORES ----
+    
+    If temComplementar And temAjuste Then
+        ' CASO 1: Existem os dois -> Prioridade para o Ajuste no pagamento final
+        EscreverNoIndicador "PAGAMENTO_FINAL", valorAjuste
+        EscreverNoIndicador "COMPLEMENTAR", textoComplementar
+        EscreverNoIndicador "AJUSTE", textoAjuste
+        
+    ElseIf temAjuste Then
+        ' CASO 2: Só existe o Ajuste
+        EscreverNoIndicador "PAGAMENTO_FINAL", valorAjuste
+        EscreverNoIndicador "COMPLEMENTAR", ""
+        EscreverNoIndicador "AJUSTE", textoAjuste
+        
+    ElseIf temComplementar Then
+        ' CASO 3: Só existe o Complementar
+        EscreverNoIndicador "PAGAMENTO_FINAL", valorComplementar
+        EscreverNoIndicador "COMPLEMENTAR", textoComplementar
+        EscreverNoIndicador "AJUSTE", ""
+        
+    Else
+        ' CASO 4: Não existe nenhum dos dois -> Mantém o pagamento original limpo
+        EscreverNoIndicador "PAGAMENTO_FINAL", valorPagamento
+        EscreverNoIndicador "COMPLEMENTAR", ""
+        EscreverNoIndicador "AJUSTE", ""
+    End If
+    
+    ' Fecha o Excel e limpa a memória
+    xlWorkbook.Close SaveChanges:=False
+    xlApp.Quit
+    
+    Set xlSheet = Nothing
+    Set xlWorkbook = Nothing
+    Set xlApp = Nothing
+    
+    MsgBox "Campos de texto atualizados com sucesso!", vbInformation, "Sucesso"
+End Sub
+
+' --- SUBROTINA AUXILIAR CORRIGIDA ---
+Sub EscreverNoIndicador(ByVal nomeIndicador As String, ByVal texto As String)
+    ' Explicitando que o Range pertence ao Word para evitar conflito com a biblioteca do Excel
+    Dim alvo As Word.Range
+    
+    If ThisDocument.Bookmarks.Exists(nomeIndicador) Then
+        Set alvo = ThisDocument.Bookmarks(nomeIndicador).Range
+        alvo.Text = texto
+        ThisDocument.Bookmarks.Add nomeIndicador, alvo
+    End If
+End Sub

@@ -1,0 +1,115 @@
+Registro-2026-03-30
+
+Hoje vou terminar a analise das faturas de Bom Jardim dos anos de 2022 até 2024
+
+Por enquanto esse é o resultado das analises
+
+- Consumo Atípico
+UC	Mês/Ano	Valor	Próximo	Média		
+406991 	SET24	7571	4184	514
+414355	OUT24	30336	11885	9709,74
+419023	JUN22	5205	3067	1660,22
+- Faturamento por média
+Nada encontrado
+
+Ficou faltando fazer a analise de enquadramento, ela consiste em ver quais UCs podem ser enquadradas em IP ou SAE, para fazer essa analise eu vou precisar comparar duas coisas, o enquadramento da UC e o destinatário/cliente.
+
+Vou por aqui uma ideia de análise que eu tive que é a de organizar os documentos de fatura antes do processamento para facilitar a consulta deles, para o caso da Neoenergia a questão aqui é saber quais UCs estão em cada documento e de qual mês é a fatura, isso fica melhor de ser visualizado em uma tabela por que os filtros são mais práticos. Isso fica para depois da análise.
+
+- ENQUADRAMENTO IP OU SAE
+Primeira coisa que vamos fazer aqui é atualizar o Cropper para que ele possa nos dar apenas as informações de cliente e enquadramento.
+Já tenho os dados necessários para a análise a questão agora é como filtrar eles, existem apenas duas informações que eu vou precisar, os dados do cliente e o enquadramento, o enquadramento é o mais fácil, a questão vai ser os dados do cliente pois eles variam de tamanho, felizmente eu tenho como medir o tamanho deles, acho que assim eu posso facilitar.
+a ideia aqui é criar um vetor contendo a unidade consumidora, o enquadramento dela, e as informações dela, as duas primeiras partes eu consigo sem problemas, o que eu não tenho em mente no momento é como formatar as informações, começando pelo cliente (ignorando o endereço), fica um pouco mais fácil já que ele vria entre 3 e 4 linhas apenas
+Prontinho, e num passe de tecnologia, eu tenho analisado todas as faturas em busca de UCs que se enquandram em IP mas estão
+
+DIMENSÕES - LAYOUT NOVO
+1. Enquadramento
+Dist. Horiz.	5	14
+Dist. Verti.	54,76	155
+Largura		68,96	195
+Altura		6,94	20
+14,155,195,20
+
+2. Dados do Cliente
+Dist. Horiz.	5	14
+Dist. Verti.	24,79	70
+Largura		70,02	198
+Altura		23,03	65
+14,70,198,65
+
+DIMENSÕES - LAYOUT ANTIGO
+1. Enquadramento
+Dist. Horiz.	79,82	226
+Dist. Verti.	62,99	178
+Largura		109,94	311
+Altura		9,99	28
+226,178,311,28
+
+2. Dados do Cliente
+Dist. Horiz.	4	11
+Dist. Verti.	33,99	96
+Largura		73,96	209
+Altura		18,97	54
+11,96,209,54
+
+3. Endereço da Unidade Consumidora
+Dist. Horiz.	4	11
+Dist. Verti.	54,40	154
+Largura		74,21	210
+Altura		18,37	52
+11,154,210,52
+
+DIC sobre 2, é pras IP estimadas pra ser descontado de toas as faturas
+
+Ficou faltando aqui fazer a analise das faturas promissoras para serem feitas reclamação de enquadramento IP, para isso eu tenho que ver a fatura mais recente delas e averiguar se elas continuam com enquadramento errado.
+
+6400598	Reclamável
+415517	Reclamável
+409169	Reclamável
+414285	Reclamável
+426461	Reclamável
+419575	Reclamável
+4166456	Descontinuada
+5486877	Reclamável
+406875	Reclamável
+7004673	Reclamável
+
+Me foi passado a tarefa de fazer a analise das faturas de Bom Jardim de 2022 até 2024 junto com as reclamações
+
+
+
+Finalizei o processo de analise, agora eu vou compilar tudo bonitinho e passar para a próxima etapa que é fazer as reclamações
+
+RESULTADO - ANALISE DE FARTURA 
+1. CONSUMO ATÍPICO
+UC	Mês/Ano	Valor	Próximo	Média		
+406991 	SET24	7571	4184	514
+414355	OUT24	30336	11885	9709,74
+419023	JUN22	5205	3067	1660,22
+
+2. FATURAMENTO POR MÉDIA
+Nenhuma irregularidade
+
+3. ENQUADRAMENTO IP
+As seguintes unidades consumidoras estão enquadradas como B3, mas podem ser candidatas a BA4
+
+6400598	Reclamável
+415517	Reclamável
+409169	Reclamável
+414285	Reclamável
+426461	Reclamável
+419575	Reclamável
+4166456	Descontinuada
+5486877	Reclamável
+406875	Reclamável
+7004673	Reclamável
+
+
+
+
+
+
+
+
+
+

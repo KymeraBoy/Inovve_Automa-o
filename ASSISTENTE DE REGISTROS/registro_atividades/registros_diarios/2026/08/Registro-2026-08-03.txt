@@ -1,5 +1,62 @@
+Registro-2026-08-03
+
+O requerimento 005/2026 de Ribeirão não foi respondido da forma como queríamos, ele se trata do relatório de dívidas do município, mas a forma como a concessionaria recebe o requerimento é por unidade consumidora, dessa forma seria necessário um requerimento para cada unidade consumidora que queremos ter o relatório de dívidas, a resposta deles foi a seguinte: "Em resposta ao protocolo 1814204880, temos a esclarecer que , para darmos continuidade ao atendimento, solicitamos, por gentileza, o envio da conta contrato e/ou instalação.", porém não ficou claro se oo envio das unidades consumidoras pode ser feito em resposta o e-mail deles ou deve-se abrir um novo requerimento individual para cada uc, de qualquer maneira são muitas ucs para se fazer documento e teses individuais
+
+8:39
+
+9:09
+
+Portal da ANNEL com problemas
+
+Agora é a hora de fazer a atualização da automação do diário de estágio:
+
+==========================================================
+PROJETO: REGISTRO AUTOMÁTICO DE ATIVIDADES + POMODORO
+==========================================================
+
+## CONTEXTO
+
+Desenvolva uma aplicação em Python para gerenciamento de registros diários de atividades de trabalho.
+
+Este projeto será uma evolução de uma automação já existente.
+
+A automação atual possui as seguintes funções:
+
+- Cria automaticamente um arquivo TXT diário.
+- Abre esse arquivo automaticamente no Bloco de Notas do Windows.
+- Organiza os registros em uma estrutura de pastas por ano e mês.
+- Ao iniciar um novo dia, compila todos os registros individuais em um único arquivo consolidado.
+
+Atualmente o arquivo criado contém apenas:
+
+Registro-AAAA-MM-DD
+
+A nova versão deverá transformar essa automação em um assistente de registro de atividades em tempo real.
+
+
+==========================================================
+OBJETIVO PRINCIPAL
+==========================================================
+
+Enquanto o arquivo estiver aberto no Bloco de Notas e o programa estiver em execução, ele deverá monitorar continuamente o arquivo.
+
+Sempre que detectar uma nova atividade registrada pelo usuário, deverá automaticamente inserir uma marcação de horário antes dessa atividade.
+
+O usuário nunca deverá precisar escrever manualmente o horário.
+
+O programa deverá funcionar durante todo o expediente consumindo poucos recursos do computador.
+
+
+==========================================================
+ESTRUTURA DO DOCUMENTO
+==========================================================
+
+Todo novo documento deverá ser criado exatamente com a seguinte estrutura:
+
+----------------------------------------------------------
+
 REGISTRO DO DIA
-2026-08-03
+AAAA-MM-DD
 
 ==================================================
 INFORMAÇÕES
@@ -14,83 +71,357 @@ INFORMAÇÕES
 - comunicados
 - qualquer anotação geral
 
-Automatizando a análise de QIP
-
-Contexto: Eu quero fazer a análise de perdas nos reatores do quadro de iluminação pública mais automático, da seguinte forma, todo QIP possui uma planilha nessa planilha as colunas que me interessam são a de tipo da lâmpada potência e perda, eu possuo um gabarito como aba dessa planilha indicando qual deve ser a perda máxima para cada combinação de tipo de lâmpada e potência da mesma, que quero uma forma no próprio excel de em uma coluna, na aba do QIP identificar se alguma lâmpada teve uma perda maior do que a máxima
-
 ==================================================
 ATIVIDADES
 ==================================================
 
 Nesta área ficarão armazenadas todas as atividades registradas automaticamente.
 
-10:37
-
-Testando registro automático
-
---------------------------------------------------
-
-10:55
-
-Contestar as reclamações 004/2026 e 005/2026 de Santo Antônio de Jesus na ANEEL
-
---------------------------------------------------
-
-11:03
-
-Atualização do Status das reclamações de Gurinhém - Todas estavam com resposta atrasada pois eu por confusão coloquei como data de retorno a data em que eles enviaram o protocolo sendo que na verdade deve ser a data em que eles enviam a resposta, de toda forma, passar as 37 reclamações para a ouvidoria (apenas 10 por dia).
-
---------------------------------------------------
-
-11:23
-
-Fim do almoço
-
---------------------------------------------------
-
-11:49
-
-Passar para a ouvidoria da concessionária - Gurinhém - REC 001/2026 até a 010/2026 (Fica faltando mais 27)
-
---------------------------------------------------
-
-11:58
-
-Atualizando a lista de atividades - Pondo as levas de reclamações de Gurinhém para passar para a ouvidoria como atividades pendentes
-
---------------------------------------------------
-
-12:50
-
-Método de análise do QIP automático - Protótipo rudimentar, mas já facilita muito o processo por enquanto, permite identificar em quais meses houve cobrança indevida, melhorias futuras incluem gerar a tabela de perdas para a reclamação e retornar todos os meses em que houve cobrança indevida, melhorar também a usabilidade, ainda precisa de muita interação do usuário.
-
---------------------------------------------------
-
-13:13
-
-Finalizada análise de QIP (Perda nos reatores) de Gurinhém + Elaboração da reclamação de Perda nos reatores de Gurinhém
-
---------------------------------------------------
-
-13:39
-
-Leitura de E-mails 3 Reclamações CELPE foram deferidas, porém não consegui identificar o protocolo de duas delas na planilha, a terceira é referente a Ribeirão, e pelo fato de que Itaíba é a única outra cidade de Pernambuco da HLA e ela não tem reclamações as outras duas também devem ser de Ribeirão.
-Salvei o resto das faturas de Miranda que ainda estavam enviando.
-
---------------------------------------------------
-
-13:46
-
-Consegui localizar mais um protocolo deferido de Ribeirão, referente a reclamação 026/2026 de Custo de disponibilidade.
-
---------------------------------------------------
-
-13:51
-
-Adicionei na tabela as atividades de contestar custo de disponibilidade em Guanambi e Itabela e a atividade de atualizar as datas de deferimento de Ribeirão
-
---------------------------------------------------
-
 --------------------------------------------------
 NOVA ATIVIDADE
 --------------------------------------------------
+
+O usuário escreverá SOMENTE abaixo deste marcador.
+
+----------------------------------------------------------
+
+
+==========================================================
+FUNCIONAMENTO DAS SEÇÕES
+==========================================================
+
+SEÇÃO INFORMAÇÕES
+
+Toda alteração feita nesta área deve ser completamente ignorada pelo sistema.
+
+Ela nunca receberá marcação de horário.
+
+Ela nunca será reorganizada.
+
+Ela nunca será monitorada.
+
+Ela deve funcionar como um bloco de notas totalmente livre.
+
+
+----------------------------------------------------------
+
+SEÇÃO ATIVIDADES
+
+Esta área armazenará o histórico oficial das atividades do dia.
+
+Cada atividade deverá possuir apenas UMA marcação de horário.
+
+Exemplo:
+
+09:15
+
+Recebida solicitação para atualizar documentação do sistema.
+
+--------------------------------------------------
+
+10:32
+
+Correção realizada no processo de importação.
+
+--------------------------------------------------
+
+14:08
+
+Reunião de alinhamento com a equipe.
+
+--------------------------------------------------
+
+Após uma atividade ser criada nesta seção, ela poderá ser editada livremente.
+
+Essas edições NÃO deverão gerar nova marcação temporal.
+
+O sistema deverá entender que aquela atividade já foi registrada.
+
+
+----------------------------------------------------------
+
+SEÇÃO NOVA ATIVIDADE
+
+Esta área funcionará como uma caixa de entrada.
+
+Ela deverá permanecer vazia na maior parte do tempo.
+
+Sempre que o usuário escrever qualquer conteúdo abaixo do marcador "NOVA ATIVIDADE", o sistema deverá:
+
+1. Detectar que existe um novo texto.
+2. Capturar esse texto.
+3. Registrar o horário atual.
+4. Mover esse texto para a seção ATIVIDADES.
+5. Inserir o horário antes do texto.
+6. Inserir um separador.
+7. Limpar novamente a área NOVA ATIVIDADE.
+
+Exemplo:
+
+Usuário escreve:
+
+Cliente solicitou alteração no relatório financeiro.
+
+Após o processamento:
+
+ATIVIDADES
+
+09:42
+
+Cliente solicitou alteração no relatório financeiro.
+
+--------------------------------------------------
+
+NOVA ATIVIDADE
+
+(vazia novamente)
+
+
+==========================================================
+MONITORAMENTO DO ARQUIVO
+==========================================================
+
+Enquanto o programa estiver aberto ele deverá monitorar o arquivo continuamente.
+
+O monitoramento deverá ocorrer automaticamente.
+
+Objetivos:
+
+- baixo consumo de CPU;
+- não bloquear o Bloco de Notas;
+- não impedir que o usuário salve o arquivo;
+- detectar apenas alterações relevantes.
+
+A verificação deverá ocorrer aproximadamente a cada 60 segundos.
+
+Ao detectar uma alteração, o programa deverá analisar SOMENTE a região abaixo do marcador "NOVA ATIVIDADE".
+
+Todo o restante do documento deverá ser ignorado.
+
+
+==========================================================
+REGRAS IMPORTANTES
+==========================================================
+
+O sistema nunca deverá:
+
+- alterar a seção INFORMAÇÕES;
+- mover textos da seção INFORMAÇÕES;
+- inserir horário em textos da seção INFORMAÇÕES;
+- inserir horário duas vezes na mesma atividade;
+- reorganizar registros antigos;
+- alterar atividades antigas automaticamente.
+
+Somente novos textos escritos após o marcador "NOVA ATIVIDADE" deverão ser processados.
+
+
+==========================================================
+EDIÇÃO DE ATIVIDADES
+==========================================================
+
+Depois que uma atividade foi movida para a seção ATIVIDADES, ela poderá ser:
+
+- editada;
+- corrigida;
+- complementada;
+- reduzida;
+- atualizada.
+
+Nenhuma dessas modificações deverá gerar um novo horário.
+
+O sistema deverá considerar que aquela atividade já foi registrada anteriormente.
+
+
+==========================================================
+FORMATO DA MARCAÇÃO DE HORÁRIO
+==========================================================
+
+Utilizar apenas:
+
+HH:MM
+
+Exemplos:
+
+08:17
+09:45
+13:20
+16:54
+
+Nunca registrar segundos.
+
+
+==========================================================
+SALVAMENTO DO ARQUIVO
+==========================================================
+
+Sempre que precisar atualizar o documento:
+
+- preservar UTF-8;
+- preservar acentuação;
+- preservar quebras de linha;
+- alterar somente as partes necessárias;
+- evitar sobrescrever completamente o arquivo quando possível.
+
+
+==========================================================
+COMPILAÇÃO DOS REGISTROS
+==========================================================
+
+Manter exatamente a funcionalidade já existente.
+
+Ao iniciar um novo dia o programa deverá:
+
+- criar automaticamente o novo arquivo;
+- criar automaticamente as pastas de ano e mês quando necessário;
+- compilar todos os registros individuais em um único arquivo consolidado.
+
+
+==========================================================
+SISTEMA POMODORO
+==========================================================
+
+O programa também deverá incorporar um sistema Pomodoro integrado.
+
+Não utilizar programas externos.
+
+O temporizador deverá fazer parte da aplicação.
+
+Configuração padrão:
+
+25 minutos de foco
+
+5 minutos de pausa curta
+
+15 minutos de pausa longa
+
+Esses tempos deverão ser configuráveis.
+
+O sistema deverá possuir:
+
+- iniciar;
+- pausar;
+- reiniciar;
+- próximo ciclo;
+- contador regressivo;
+- histórico de ciclos (opcional).
+
+Ao finalizar cada ciclo:
+
+- emitir um som;
+- exibir uma notificação do Windows.
+
+
+==========================================================
+INTERFACE
+==========================================================
+
+Criar uma interface simples utilizando Tkinter ou CustomTkinter.
+
+A janela deverá apresentar:
+
+- Registro atual
+- Caminho do arquivo monitorado
+- Status do monitoramento
+- Última verificação
+- Pomodoro
+- Tempo restante
+- Botão Iniciar
+- Botão Pausar
+- Botão Reiniciar
+- Configurações
+
+
+==========================================================
+ARQUITETURA DO PROJETO
+==========================================================
+
+registro_atividades/
+
+│
+
+├── main.py
+
+├── config.py
+
+├── constants.py
+
+├── ui/
+│   ├── janela.py
+│   ├── pomodoro_widget.py
+│   └── dialogs.py
+
+├── monitor/
+│   ├── file_monitor.py
+│   ├── parser.py
+│   ├── activity_processor.py
+│   ├── writer.py
+│   └── watcher.py
+
+├── pomodoro/
+│   ├── timer.py
+│   ├── notifications.py
+│   ├── sounds.py
+│   └── settings.py
+
+├── registros/
+│   ├── generator.py
+│   ├── compiler.py
+│   ├── organizer.py
+│   └── templates.py
+
+├── utils/
+│   ├── datetime_utils.py
+│   ├── file_utils.py
+│   ├── logger.py
+│   └── windows.py
+
+├── data/
+│   ├── config.json
+│   ├── pomodoro.json
+│   └── history.json
+
+└── README.md
+
+
+==========================================================
+BIBLIOTECAS SUGERIDAS
+==========================================================
+
+- pathlib
+- watchdog
+- datetime
+- threading
+- tkinter ou customtkinter
+- winsound
+- plyer (ou outra biblioteca moderna para notificações)
+- json
+- shutil
+- logging
+
+
+==========================================================
+PADRÕES DE DESENVOLVIMENTO
+==========================================================
+
+O código deverá:
+
+- seguir PEP 8;
+- utilizar type hints;
+- possuir docstrings;
+- ser altamente modular;
+- separar interface da lógica;
+- possuir tratamento de exceções;
+- evitar duplicação de código;
+- utilizar classes apenas quando necessário;
+- priorizar funções pequenas e reutilizáveis.
+
+
+==========================================================
+FUNCIONALIDADE EXTRA (RECOMENDADA)
+==========================================================
+
+Implementar um sistema de comparação inteligente (hash ou outro mecanismo equivalente) para detectar somente alterações reais na região "NOVA ATIVIDADE".
+
+Isso evitará que o programa reprocesse o mesmo texto caso o usuário apenas salve o arquivo várias vezes sem modificá-lo.
+
+O monitoramento deve ser eficiente, confiável e minimizar processamento desnecessário.

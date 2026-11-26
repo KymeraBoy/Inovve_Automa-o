@@ -1,53 +1,41 @@
-import fitz
-import numpy as np
 from pathlib import Path
+import numpy as np
+from pypdf import PdfReader
 
 
-def pdf_para_npy(pdf_path: Path, dpi: int = 100) -> None:
-    doc = fitz.open(pdf_path)
+# Pasta onde este script está localizado
+pasta = Path(__file__).resolve().parent
 
+# Encontra todos os PDFs da pasta
+pdfs = list(pasta.glob("*.pdf"))
+
+if not pdfs:
+    print("Nenhum arquivo PDF encontrado.")
+    exit()
+
+for pdf in pdfs:
     try:
-        page = doc[0]
+        print(f"Convertendo: {pdf.name}")
 
-        escala = dpi / 72
-        matriz = fitz.Matrix(escala, escala)
+        # Abre o PDF
+        reader = PdfReader(str(pdf))
 
-        pix = page.get_pixmap(
-            matrix=matriz,
-            colorspace=fitz.csGRAY,
-            alpha=False
-        )
+        # Extrai o texto de cada página
+        paginas = []
 
-        imagem = np.frombuffer(
-            pix.samples,
-            dtype=np.uint8
-        ).reshape(
-            pix.height,
-            pix.width
-        )
+        for pagina in reader.pages:
+            texto = pagina.extract_text() or ""
+            paginas.append(texto)
 
-        npy_path = pdf_path.with_suffix(".npy")
+        # Nome do arquivo .npy
+        arquivo_saida = pasta / f"{pdf.stem}.npy"
 
-        np.save(npy_path, imagem)
+        # Salva como array NumPy
+        np.save(arquivo_saida, np.array(paginas, dtype=object))
 
-        print(f"Convertido: {pdf_path.name} -> {npy_path.name}")
+        print(f"Salvo em: {arquivo_saida}")
 
-    finally:
-        doc.close()
+    except Exception as e:
+        print(f"Erro ao converter {pdf.name}: {e}")
 
-
-def converter_pasta(pasta: str = ".") -> None:
-    pasta = Path(pasta)
-
-    pdfs = list(pasta.glob("*.pdf"))
-
-    if not pdfs:
-        print("Nenhum PDF encontrado.")
-        return
-
-    for pdf_path in pdfs:
-        pdf_para_npy(pdf_path)
-
-
-if __name__ == "__main__":
-    converter_pasta(r"C:\Users\Usuário 1\Documents\LEITOR DE FATURAS LOCAL\Faturas\ENERGISA")
+print("\nConversão concluída!")

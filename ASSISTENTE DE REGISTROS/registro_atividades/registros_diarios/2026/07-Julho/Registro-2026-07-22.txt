@@ -1,0 +1,76 @@
+Registro-2026-07-22
+
+Garrafas de água: 0/2
+
+Leitura de E-mails
+
+Salvar os documentos de Faturas, CIP e QIP nas pastas de municípios de forma automática
+
+Prompt inicial
+
+Preciso de um script em python para automatizar a organização de pastas no meu computar.
+Contexto: Todo mês recebemos da concessionária de energia diversos documentos como faturas, demonstrativos de CIP e Cálculos da iluminação pública, de vários município. Possuimos um organização que para ser mantida exigiria um esforço manual grande e repetitivo, a ideia é após salvar todos os arquivos recebidos do mês utilizar um script de automação para mover as pastas de arquivos para os locais onde elas devem estar.
+Situação e elementos:
+O script deve trabalhar com duas pastas principais, a pasta contendo as subpastas de municípios, e a pasta contendo as subpastas com arquivos recebidos. Cada subpasta possui uma organização diferente:
+
+As subpastas de municípios possuem 3 divisões, mas a que vamos utilizar aqui será somente a de nome "Documentos", essa por sua vez possui 7 compartimentos (Anexos, Contratuais, Faturas, QIP, CIP, Censo e Outros) serão nessas 7 compartimentos que os documentos recebdios serão organizados, o nome da subpasta do município corresponde ao nome do próprio município, a organização entaõ pode ser exemplificada da seguinte maneira:
+
+[PASTA DE MUNICIPIOS] > [NOME DO MUNICIPIO] > [Documentos] > [Pasta destino]
+
+Já a pasta de documentos recebidos não possui uma formatação complexa, todos os arquivos estão organizados dentro de subpastas e a forma de identificação será pelo nome delas, utilizaremos eles e as seguintes regras para mover as pastas:
+
+O nome do municipio apparece no final do nome da subpasta, dessa forma a subpasta deve ser posta em algum compartimento da subpasta de Documentos do municipio da seguinte maneira:
+
+- Pastas contendo "Cálculo de Iluminação Pública" devem ser postas em compartimentos QIP,
+- Pastas contendo "CIP" devem ser postas em compartimentos CIP,
+- Pastas contendo "FATURAMENTO" devem ser postas em compartimentos Faturas
+
+O nome do municipio apparece no final do nome da subpasta
+
+Exemplos de nomes de pastas:
+Cálculo de Iluminação Pública - 06-2026 - PM Malta
+DEMONSTRATIVO DA CIP 06-2026 - PM Cacimbas
+RE- FATURAMENTO ENERGISA VENCT 23-07-2026 - PM Marizópolis
+
+REQ 006/2026 - ITAÍBA
+https://iberdrola-my.sharepoint.com/:f:/r/personal/andrea_barbosa_neoenergia_com/Documents/CIP%20ARRECADADA/CIP%20ARRECADADA_ITA%C3%8DBA?csf=1&web=1&e=8J7uxK
+https://iberdrola-my.sharepoint.com/:f:/r/personal/andrea_barbosa_neoenergia_com/Documents/CIP%20FATURADA/CIP%20FATURADA_ITA%C3%8DBA?csf=1&web=1&e=HePpEd
+
+Contestação dass reclamações de custo disponibilidade de Santo Antônio de Jesus - BA
+Lista de UCs para fazer Oficio
+5655785
+5662262
+5663490
+5666175
+5668989
+9627666
+11091756
+11173125
+11091768
+20129864
+20172945
+30168211
+40168305
+40168312
+50168400
+60168678
+70130159
+80168168
+90129871
+90173007
+
+
+Teses paradas na HLA - Raissa
+REC 002/2026	ARARUNA		Aguardando modelo de contestação
+REC 003/2026	ARARUNA		Passado para a ANEEL
+REC 004/2026	LUCENA		Status atualizado para concluída
+REC 009/2026	LUCENA		Status atualizado para concluída
+REC 001/2026	MIRANDA		Contestação elaborada
+
+POMBAL PB (AG: 227)
+
+POMBAL (AG: 227)
+
+
+
+

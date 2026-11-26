@@ -70,7 +70,7 @@ def obter_caminho_unico(dir_path, cropped_name):
 # EXECUÇÃO
 # ============================================================== #
 
-def cropper_orchestrator(municipio_name: str, concessionaria_name: str, progress_callback=None):
+def cropper_orchestrator(municipio_name: str, concessionaria_name: str, gabaritos, progress_callback=None):
     
     # Garante que as pastas de saída (Poppler e Cropper) existam
     PATH_CROPPED.mkdir(parents=True, exist_ok=True)
@@ -102,6 +102,7 @@ def cropper_orchestrator(municipio_name: str, concessionaria_name: str, progress
     
     # Função para processamento de um PDF (definição necessária para existência da barra de progresso)
     def processar_um_pdf_para_cropper(pdf_path: Path):
+        print(pdf_path)
         cropped_output_name = f"{pdf_path.stem}_Cropped.pdf"
         output_cropped_path = dst_dir / cropped_output_name
 
@@ -120,7 +121,7 @@ def cropper_orchestrator(municipio_name: str, concessionaria_name: str, progress
             cropper_logic_enel(pdf_path, output_cropped_path, selected_template)
         elif    "ENERGISA"      in texto_pdf:
             selected_template = TEMPLATES["ENERGISA"]
-            cropper_logic_energisa(pdf_path, dst_dir, txt_dir, selected_template, PATH_POPPLER_EXE)
+            cropper_logic_energisa(pdf_path, dst_dir, txt_dir, selected_template, gabaritos, PATH_POPPLER_EXE)
         elif    "NEOENERGIA"    in texto_pdf:
             selected_template = TEMPLATES["NEOENERGIA"]
             ind_dir.mkdir(parents=True, exist_ok=True)

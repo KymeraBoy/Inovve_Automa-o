@@ -1,0 +1,38 @@
+Registro-2026-02-23
+
+O objetivo hoje é finalizar qualquer ponta solta que tenha sobrado da última semana para a que o documento de texto possa ser convertido em .xlsx sem nenhum problema
+
+Eu quero uma função capaz de seguir as seguintes instruções:
+1. ela deve receber um intervalo de linhas continuas, recebendo como input o texto, o index de começo e fim do intervalo de linhas
+2. esse intervalo de linhas corresponderá a uma tabela do texto, que será formatada por essa função
+3. a função deve primeiramente transformar esse intervalo de linhas em uma matriz em que cada linha do intervalo corresponde a uma linha na matriz, e em que cada caractere da linha corresponde a um elemento da linha da matriz
+4. Em seguida a função deve identificar quais colunas dessa matriz são compostas unicamente por espaços vazios " ", essas colunas, ou conjunto de colunas em caso haja mais de uma em sequência correspondem aos separadores de coluna da tabela no texto.
+5. Cada coluna ou intervalo de coluna deve ser substituído por um "\t" em sua respectiva linha, isso sendo a primeira modificação a ser feita no texto.
+6. Em seguida a função deve verificar se há algum espaço ou conjunto de espaços entre dois "\t" seguidos, (Exemplo: "\t    \t" deve virar "\t0\t"). Caso haja esse espaço ou conjunto de espaços deve ser substituído por um zero "0", isso em todas as linhas do intervalo e em cada situação dessas que ocorrer.
+7. Em seguida a função deve eliminar todo e qualquer espaço vazio " " ou conjunto de espaços vazios que estiverem adjacentes a um "\t".
+8. Apos essa formatação a função deve considerar cada linha do intervalo como um vetor, e cada elemento dele separado por um "\t".
+9. A função deve então verificar se há elementos vazios em algum nos vetores "", caso haja eles devem ser excluidos do vetor.
+10. A função deve então verificar qual a quantidade de elementos do vetor com a maior quantidade de elementos, pois todos os vetores deverão ter a mesma quantidade de elementos, e isso deve ser alcançado da seguinte forma: completando com zeros "0", até que o vetor tenha a quantidade correta de elementos (Exemplo: quantidade correta de elementos é 5, então o vetor ["A","B"] deve virar ["A","B","0","0","0"]).
+
+
+Eu quero uma função capaz de seguir as seguintes instruções (não precisa me dar um exemplo de uso, entregue apenas a função):
+1. ela deve receber um intervalo de linhas continuas, recebendo como input o texto, o index de começo e fim do intervalo de linhas
+2. a função deve considerar que cada linha é um vetor, e cada elemento está separado por um "\t". Nesse sentido o intervalo de linhas pode ser considerado uma matriz.
+3. a função deve verificar qual o tamanho do maior elemento de cada coluna.
+4. A ideia da função é alinhar todas as colunas utilizando "\t" para deixar todos os elementos de uma coluna com o mesmo comprimento, portanto ela deve inserir "\t" em cada elemento de cada coluna de forma que todas as colunas fiquem alinhadas.
+5. Sabendo que um "\t" corresponde ao espaço de 8 caracteres e que ele não necessariamente vai inserir 8 espaços mas sim que ele vai alinhar a posição onde ele esta inserido no multiplo de 8 mais próximo dele.
+
+Eu quero uma função capaz de seguir as seguintes instruções (não precisa me dar um exemplo de uso, entregue apenas a função):
+1. Ela deve ser capaz de receber uma lista de index de linhas de um texto, ou um intevalo continuo de linhas.
+2. Ela seja capaz de apagar todas as linhas da lista de index ou do intervalo de linhas
+3. Ela possa oferecer a opção de escolher entre apagar apenas as linhas vazias ou não.
+4. ela retorne o texto com as aletraçoes feitas
+
+
+Na função formatar_tabela_complexa, em especifico o tópico 6. das instruções que eu passei para a elaboração dela, não esta sendo cumprido de forma correta, o qu está acontecendo é que caso haja multiplos conjuntos de espaços entre "\t" eles são considerados como um, sendo que cada conjunto de espaços entre "\t" deve ser vonvertido em um zero particular como no exemplo asseguir:
+
+O que está acontecendo
+"\t   \t   \t    \t       \t  A \t   \t      \t    B"	->	"0\tA\t0\tB"
+
+o correto deve ser
+"\t   \t   \t    \t       \t  A \t   \t      \t    B" -> "\t0\t0\t0\t0\tA\t0\t0\t0B"

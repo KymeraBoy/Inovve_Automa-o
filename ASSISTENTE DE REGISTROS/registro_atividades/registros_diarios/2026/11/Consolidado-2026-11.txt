@@ -1,0 +1,904 @@
+========================================================================
+ARQUIVO: Registro-2026-11-03.txt
+========================================================================
+REGISTRO DO DIA
+2026-11-03
+
+==================================================
+INFORMAÇÕES
+==================================================
+
+Área destinada para:
+
+- observações
+- respostas
+- lembretes
+- correções
+- comunicados
+- qualquer anotação geral
+
+==================================================
+ATIVIDADES
+==================================================
+
+Nesta área ficarão armazenadas todas as atividades registradas automaticamente.
+
+08:31
+
+Leitura de e-mails
+
+RUDA
+- REC 011/2025 - Pombal - Protocolo concluído na ANEEL
+- REC 002/2026 - Coremas - Protocolo concluído na ANEEL - Pendente abrir processo administrativo
+
+HLA
+- Faturas de Miranda
+
+--------------------------------------------------
+
+10:48
+
+Terminar a censura dos anexos dos processos administrativos de taxa CIP
+Cacimba de Dentro, Cacimbas, Capim, Catolé do Rocha e Conceição
+
+--------------------------------------------------
+
+11:57
+
+Preencher a Checklist geral de documentos de RUDA - Demanda da Raissa
+
+Buscando meios de nomear rapidamente uma fatura para que ela indique logo nele as informações principais de nome do município, unidade consumidora e mês de referência, uma forma bem independente de uma analise mais detalhada do texto do pdf é utilizando os metadados do pdf. o mesmo já possui uma organização eem retângulos que pode ser explorada para driblar algumas inconsistências que métodos anteriores já se depararam, como por exemplo
+
+Para encontrar o mês de referência em um modelo de fatura da Energisa foi constatado que essa informação se encontra na caixa de texto de número 046 da Página 1, porém algumas inconsistências como a falta de alguma informação, podem fazer com que esse número mude, trazendo outro conteúdo para essa mesma caixa, em combinação com a informação de altura dessa caixa, para ser igual a 9,8 conseguimos deixar o método mais robusto, essa possibilidade deve sr mais investigasda
+
+--------------------------------------------------
+
+--------------------------------------------------
+NOVA ATIVIDADE
+--------------------------------------------------
+
+========================================================================
+ARQUIVO: Registro-2026-11-04.txt
+========================================================================
+REGISTRO DO DIA
+2026-11-04
+
+==================================================
+INFORMAÇÕES
+==================================================
+
+Área destinada para:
+
+- observações
+- respostas
+- lembretes
+- correções
+- comunicados
+- qualquer anotação geral
+
+==================================================
+ATIVIDADES
+==================================================
+
+Nesta área ficarão armazenadas todas as atividades registradas automaticamente.
+
+08:17
+
+Leitura de e-mails:
+
+RUDA
+- Nenhum e-mail novo
+
+HLA
+- Nenhum e-mail novo
+
+--------------------------------------------------
+
+09:40
+
+Censurar mais 5 anexos de taxa da CIP
+Condado, Coremas, Cuité do Mamanguape, Desterro, Gurinhém
+
+--------------------------------------------------
+
+--------------------------------------------------
+NOVA ATIVIDADE
+--------------------------------------------------
+
+Checklist de documentação
+
+Template L4
+
+
+O protótipo funciona para o modelo L4
+
+========================================================================
+ARQUIVO: Registro-2026-11-05.txt
+========================================================================
+REGISTRO DO DIA
+2026-11-05
+
+==================================================
+INFORMAÇÕES
+==================================================
+
+Área destinada para:
+
+- observações
+- respostas
+- lembretes
+- correções
+- comunicados
+- qualquer anotação geral
+
+==================================================
+ATIVIDADES
+==================================================
+
+Nesta área ficarão armazenadas todas as atividades registradas automaticamente.
+
+12:17
+
+Leitura de e-mails:
+
+RUDA
+- REC 001/2026 - Pombal - Indeferida
+Análise da situação
+
+Base para a reclamação
+
+MARÇO / 2024
+O que tínhamos:
+QIP 							137.000
+FAT JUN/24 (Histórico de faturamento de MAR/24)		115.000
+
+O que eles enviaram:
+FAT MAR/24 (que nos não tínhamos)			84.000
+Outro QIP de MAR/24
+QIP MAR/2025
+
+O caso de Março foi um erro no QIP, na indicação do ano, o QIP que tínhamos era de 2025, porém ele veio com a indicação errônea de 2024, ao obviamente o valor iria dar discordante com o da fatura, o restante das informações confere, a única coisa que fica sem resposta é a origem do valor 137.000, esse realmente foi cobrado na fatura o valor em cima dele ou dos 194.00 do QIP correto, de qualquer maneira as duas situações não seriam enquadradas em uma reclamação.
+
+MAIO / 2025
+
+A base da reclamação também foi a discordância entre o Valor do QIP e o da Fatura
+
+- REC 018/2025 - Riacho dos Cavalos -Recebemos o comprovante de pagamento complementar
+
+O valor de "AU4" foi deferido pela Concessionária e devolvidos por meio de depósito na conta corrente do Município em "M4". Em razão da diferença de tempo entre o cálculo e a devolução, o valor deferido foi corrigido efetivamente para "N4".
+Entretanto, identificou-se que a distribuidora não estava realizando a devolução em dobro durante todo o período devido. Após as contestações apresentadas, a distribuidora reconheceu a inconsistência e deferiu o valor remanescente de "AW", devido a diferença de tempo entre o cálculoe e a devolução o valor foi ajustado para "AX" e pago mediante depósito na conta corrente do Município, em "AY".
+
+Eu preciso de 3 paragragos para sintetizar a situação de pagamento de um processo, o que acontece é que a situação pode ser gradual, ou seja os pagrafos tem qu ser indepndentes no sentido de que o primeiro independe do segundo, porém o segundo depende do primeiro pois o segundo é referente a uma pagamento complementar feito mediante reclamação pois o pagamenoto inicial do primeiro paragraofo não foi pago integralmente
+
+O valor de AU4, apurado no memorial de cálculo retificado e deferido pela Concessionária, foi restituído ao Município mediante depósito em conta corrente, realizado em M4. Contudo, em razão do intervalo transcorrido entre a elaboração do referido memorial e a efetiva devolução dos valores, o montante foi devidamente atualizado até a data do pagamento, totalizando N4.
+
+- REC 005/2025 -  Catolé do Rocha - Protocolo na ANEEL concluído
+
+HLA
+- Nenhum e-mail novo
+
+--------------------------------------------------
+
+13:03
+
+Censurando anexos
+Jericó, Lastro, Livramento, Malta, Marizópolis
+
+--------------------------------------------------
+
+15:12
+
+Oeganizando as faturas de Brejo do Cruz e Cacimba de dentro
+
+--------------------------------------------------
+
+--------------------------------------------------
+NOVA ATIVIDADE
+--------------------------------------------------
+
+========================================================================
+ARQUIVO: Registro-2026-11-09.txt
+========================================================================
+REGISTRO DO DIA
+2026-11-09
+
+==================================================
+INFORMAÇÕES
+==================================================
+
+Área destinada para:
+
+- observações
+- respostas
+- lembretes
+- correções
+- comunicados
+- qualquer anotação geral
+
+==================================================
+ATIVIDADES
+==================================================
+
+Nesta área ficarão armazenadas todas as atividades registradas automaticamente.
+
+12:30
+
+Leitura de e-mails:
+
+RUDA
+- REC 008/2025 - Pombal - Comprovante de pagamento complementar - Relatório feito
+
+HLA
+- Faturas de Miranda
+
+--------------------------------------------------
+
+12:55
+
+Guardando novo anexo de Gurinhém
+
+--------------------------------------------------
+
+14:06
+
+Elaboração dos requerimentos iniciais (que não exigem UC) do município de Pedras de Fogo OBS: Para a CELPE
+
+--------------------------------------------------
+
+14:17
+
+Enviar autorização de pagamento das reclamações de custo disponibilidade de Ribeirão para a CELPE
+
+--------------------------------------------------
+
+17:15
+
+Censurar anexos Taxa CIP
+
+Saber o que são as taxas nos memoriais de cálculo
+Reunião com sr Junior
+
+--------------------------------------------------
+
+--------------------------------------------------
+NOVA ATIVIDADE
+--------------------------------------------------
+
+========================================================================
+ARQUIVO: Registro-2026-11-10.txt
+========================================================================
+REGISTRO DO DIA
+2026-11-10
+
+==================================================
+INFORMAÇÕES
+==================================================
+
+Área destinada para:
+
+- Analisar Memorial de Cálculo -  REC 004/2026 - Ribeirão
+
+==================================================
+ATIVIDADES
+==================================================
+
+Nesta área ficarão armazenadas todas as atividades registradas automaticamente.
+
+08:25
+
+Leitura de e-mails
+
+RUDA
+- Faturas
+
+HLA
+- Cobrança da CELPE pela assinatura da autorização de pagamento
+
+--------------------------------------------------
+
+10:51
+
+Elaborando requerimentos iniciais de São Lourenço do Sul
+
+--------------------------------------------------
+
+11:19
+
+Envio dos requerimentos inicias de Pedras de Fogo a CELPE
+
+--------------------------------------------------
+
+11:25
+
+Correção dos anexos de São Lourenço do Sul
+
+--------------------------------------------------
+
+11:52
+
+Organizando faturas
+
+--------------------------------------------------
+
+--------------------------------------------------
+NOVA ATIVIDADE
+--------------------------------------------------
+
+========================================================================
+ARQUIVO: Registro-2026-11-11.txt
+========================================================================
+REGISTRO DO DIA
+2026-11-11
+
+==================================================
+INFORMAÇÕES
+==================================================
+
+Área destinada para:
+
+- Todas as teses que estiverem em aberto na ANEEL, forem da HLA e forem cobrando memorial de cálculo, cobrar carta de deferimento
+- Fazer solicitação de faturas originais e refaturadas da REC 004/2026 - Ribeirão
+
+==================================================
+ATIVIDADES
+==================================================
+
+Nesta área ficarão armazenadas todas as atividades registradas automaticamente.
+
+08:20
+
+Leitura de e-mails
+
+RUDA
+- Faturas
+
+HLA
+- Faturas de Miranda
+
+--------------------------------------------------
+
+09:59
+
+Analise do memorial de cálculo - REC 004/2026 - Ribeirão
+
+--------------------------------------------------
+
+10:57
+
+Acabando com as demandas da Larissa
+
+--------------------------------------------------
+
+11:51
+
+Anexando cartas de deferimento ou e-mails em protocolos abertos da HLA na ANEEL sobre cobranças de memorial de cálculo
+
+ARARUNA
+001/2026 -
+006/2025 - Já enviado
+007/2025 - Enviado
+
+PEDRAS DE FOGO
+001/2026 - Já enviada
+002/2026 - Já enviada
+003/2026 - Já enviada
+004/2026 - Já enviada
+005/2026 - Já enviada
+008/2026 - Já enviada
+009/2026 - Já enviada
+010/2026 - Já enviada
+
+Lucena não foi feito pois o contrato está vencido
+
+--------------------------------------------------
+
+--------------------------------------------------
+NOVA ATIVIDADE
+--------------------------------------------------
+
+========================================================================
+ARQUIVO: Registro-2026-11-12.txt
+========================================================================
+REGISTRO DO DIA
+2026-11-12
+
+==================================================
+INFORMAÇÕES
+==================================================
+
+Área destinada para:
+
+- observações
+- respostas
+- lembretes
+- correções
+- comunicados
+- qualquer anotação geral
+
+==================================================
+ATIVIDADES
+==================================================
+
+Nesta área ficarão armazenadas todas as atividades registradas automaticamente.
+
+08:47
+
+Leitura de e-mails
+
+RUDA
+- REC 012/2025 - São João do Rio do Peixe - Recebemos os 3 comprovantes de pagamento (Inicial, complementar do dobro e de ajuste) junto com o memorial de cálculo corrigido, como o relatório de pagamento já estava concluído, foi realizado apenas o arquivamento do memorial corrigido que era o único documento que ainda não tínhamos.
+
+HLA
+- Faturas de Miranda
+- REQ 012/2026 - Pedras de Fogo - Recebemos o protocolo - 1835167056
+- REQ 012/2026 - Pedras de Fogo - Recebemos o protocolo - 1835164896
+
+--------------------------------------------------
+
+13:04
+
+Preenchendo a planilha de acompanhamento de documentoação
+Municípios verificados:
+ARARUNA - OK
+LUCENA	- OK
+MIRANDA - OK
+RIBEIRÃO - OK
+ITAÍBA - OK
+
+--------------------------------------------------
+
+15:37
+
+Gerador de histórico para faturas da Equatorial
+
+Feito e operando
+
+--------------------------------------------------
+
+--------------------------------------------------
+NOVA ATIVIDADE
+--------------------------------------------------
+
+========================================================================
+ARQUIVO: Registro-2026-11-16.txt
+========================================================================
+REGISTRO DO DIA
+2026-11-16
+
+==================================================
+INFORMAÇÕES
+==================================================
+
+Área destinada para:
+
+- Fazer análise das faturas de São Lourenço do Sul
+
+==================================================
+ATIVIDADES
+==================================================
+
+Nesta área ficarão armazenadas todas as atividades registradas automaticamente.
+
+13:23
+
+Leitura de e-mails:
+
+RUDA
+- REC 004/2025 - Conceição - Conclusão do protocolo da ANEEL, a pasta de reclamações do município não estava organizada, então eu a organizei.
+- REC 012/2025 - São João do Rio Peixe - Protocolo na ANEEL concluído
+- REC 005/2025 - Poço de José de Moura - Protocolo na ANEEL concluído
+- REC 003/2025 - São Mamede - Protocolo na ANEEL concluído
+- Cálculo da iluminação Pública
+
+HLA
+- REQ 011/2026 - Pedras de Fogo - Concluído
+- Faturas de Miranda
+
+--------------------------------------------------
+
+14:11
+
+Análise das Faturas de São Lourenço do Sul
+Foi feito o preenchimento do Checklist de faturas
+A análise delas para reclamações está pendente.
+
+--------------------------------------------------
+
+16:33
+
+Lista de processos administrativos RUDA
+
+Não foi específico com relação se eram apenas os processos administrativos de taxa da CIP, então eu vou ser geral
+
+Tirando os casos de taxa da CIP a gente tem 4 processos administrativos (Todos de enquadramento AES e enviados)
+
+BREJO DO CRUZ
+	Ofício 001/2026
+	Ofício 002/2026
+LIVRAMENTO
+	Ofício 001/2026
+POMBAL
+	Ofício 001/2026
+
+Para os caso de taxa da CIP temos
+
+O progresso dos processo eu separo entre, a elaboração dos ofícios, para todos os municípios com contrato vigente já foram feitos, até mesmo para alguns cujo contrato venceu depois da elaboração. também tem os anexos, que se dividem em dois,
+
+--------------------------------------------------
+
+--------------------------------------------------
+NOVA ATIVIDADE
+--------------------------------------------------
+
+========================================================================
+ARQUIVO: Registro-2026-11-17.txt
+========================================================================
+REGISTRO DO DIA
+2026-11-17
+
+==================================================
+INFORMAÇÕES
+==================================================
+
+Área destinada para:
+
+- observações
+- respostas
+- lembretes
+- correções
+- comunicados
+- qualquer anotação geral
+
+==================================================
+ATIVIDADES
+==================================================
+
+Nesta área ficarão armazenadas todas as atividades registradas automaticamente.
+
+08:17
+
+Leitura de e-mails
+
+RUDA
+nenhum e-mails novo
+
+HLA
+Faturas - Miranda
+Kit CIP de outubro - Cidade Ocidental
+
+--------------------------------------------------
+
+10:31
+
+Análise das faturas de São Lourenço do Sul
+Algumas reclamações de Enquadramento IP
+
+--------------------------------------------------
+
+11:09
+
+Enviar requerimentos iniciais de São Lourenço do Sul
+
+--------------------------------------------------
+
+11:37
+
+REC 039 - Gurinhém - Taxa CIP
+
+--------------------------------------------------
+
+--------------------------------------------------
+NOVA ATIVIDADE
+--------------------------------------------------
+
+========================================================================
+ARQUIVO: Registro-2026-11-18.txt
+========================================================================
+REGISTRO DO DIA
+2026-11-18
+
+==================================================
+INFORMAÇÕES
+==================================================
+
+Área destinada para:
+
+- Fazer lista de municípios de RUDA - Faltam resposta de REQ levantamento cadastral IP
+
+==================================================
+ATIVIDADES
+==================================================
+
+Nesta área ficarão armazenadas todas as atividades registradas automaticamente.
+
+09:39
+
+Leitura de e-mails:
+
+RUDA
+- REC 014/2025 - Cacimbas - Perda nos reatores - Recebemos o comprovante de pagamento complementar - Relatório de pagamento feito e enviado
+- 23 Demonstrativos de CIP
+
+HLA
+- REQ 012/2026 - Pedras de Fogo - Relatório de Dívidas - Respondido - O município não possui faturas ou débitos em aberto.
+- Recebemos os protocolos dos requerimentos iniciais de São Lourenço do Sul, a questão é que não é possível distinguir qual o protocolo de cada REQ, então eles serão salvos arbitrariamente e a medida que formos recebendo as respostas vamos endereçando eles.
+01325272
+01325268
+01325266
+01325260
+01325259
+01325258
+01325256
+01325254
+01325252
+01325251
+01325172
+
+--------------------------------------------------
+
+12:06
+
+Preenchendo Checklist de documentações
+Municípios checados
+AGUIAR
+BREJO DO CRUZ
+CACIMBA DE DENTRO
+CACIMBAS
+
+--------------------------------------------------
+
+--------------------------------------------------
+NOVA ATIVIDADE
+--------------------------------------------------
+
+========================================================================
+ARQUIVO: Registro-2026-11-19.txt
+========================================================================
+REGISTRO DO DIA
+2026-11-19
+
+==================================================
+INFORMAÇÕES
+==================================================
+
+Área destinada para:
+
+- observações
+- respostas
+- lembretes
+- correções
+- comunicados
+- qualquer anotação geral
+
+==================================================
+ATIVIDADES
+==================================================
+
+Nesta área ficarão armazenadas todas as atividades registradas automaticamente.
+
+08:27
+
+Leitura de e-mails
+
+RUDA
+- REC 009/2025 - Conceição - Conclusão do protocolo da ANEEL - Contestação do memorial de cálculo - Esperando o comprovante
+- Recebimento de protocolo de processos administrativos da taxa CIP: São Mamede, Jericó, Capim
+- REC 002/2026 - Riacho dos Cavalos - Recebimento do memorial de cálculo
+
+HLA
+- Uma fatura de Miranda
+
+--------------------------------------------------
+
+--------------------------------------------------
+NOVA ATIVIDADE
+--------------------------------------------------
+Preenchimento da checklist de documentos
+
+Municípios verificado completamente
+CATOLÉ DO ROCHA
+
+Municípios apenas com QIP verificado
+CONCEIÇÃO
+CONDADO
+COREMAS
+CUITÉ DE MAMANGUAPE
+DESTERRO
+GURINHÉM
+
+========================================================================
+ARQUIVO: Registro-2026-11-23.txt
+========================================================================
+REGISTRO DO DIA
+2026-11-23
+
+==================================================
+INFORMAÇÕES
+==================================================
+
+Área destinada para:
+
+- observações
+- respostas
+- lembretes
+- correções
+- comunicados
+- qualquer anotação geral
+
+==================================================
+ATIVIDADES
+==================================================
+
+Nesta área ficarão armazenadas todas as atividades registradas automaticamente.
+
+12:00
+
+Leitura de e-mails
+
+RUDA
+- REC 004/2025 - Jericó - Conclusão do protocolo da ANEEL - Preciso abrir processo administrativo
+
+HLA
+- Mais faturas de Miranda
+- REC 007/2026 - Ribeirão - Recebemos a data de ligação e ela bate com o memorial de cálculo.
+
+--------------------------------------------------
+
+16:26
+
+Preenchimento do Checklist - Modo novo - A partir do E-mail operacional
+Itaíba
+
+--------------------------------------------------
+
+--------------------------------------------------
+NOVA ATIVIDADE
+--------------------------------------------------
+
+========================================================================
+ARQUIVO: Registro-2026-11-24.txt
+========================================================================
+REGISTRO DO DIA
+2026-11-24
+
+==================================================
+INFORMAÇÕES
+==================================================
+
+Área destinada para:
+
+- observações
+- respostas
+- lembretes
+- correções
+- comunicados
+- qualquer anotação geral
+
+==================================================
+ATIVIDADES
+==================================================
+
+Nesta área ficarão armazenadas todas as atividades registradas automaticamente.
+
+08:22
+
+Leitura de e-mails
+
+RUDA
+- Ofício de São Mamede - Atualização do parque de iluminação pública
+
+HLA
+- Fatura - Miranda
+
+--------------------------------------------------
+
+11:42
+
+Preenchimento do checklist de documentos
+Finalizado: SÃO LOURENÇO DO SUL, RIBEIRÃO E ITAÍBA.
+Pendente: GURINHÉM
+
+--------------------------------------------------
+
+12:05
+
+Escolha de 10 municípios para a reunião com Thamires e Ruda
+
+SÃO BENTO
+CATOLÉ DO ROCHA
+CONCEIÇÃO
+COREMAS
+GURINHÉM
+BREJO DO CRUZ
+SALGADO DE SÃO FÉLIX
+RIACHO DOS CAVALOS
+SÃO MAMEDE
+SÃO JOSÉ DA LAGOA TAPADA
+
+--------------------------------------------------
+
+--------------------------------------------------
+NOVA ATIVIDADE
+--------------------------------------------------
+
+========================================================================
+ARQUIVO: Registro-2026-11-25.txt
+========================================================================
+REGISTRO DO DIA
+2026-11-25
+
+==================================================
+INFORMAÇÕES
+==================================================
+
+Área destinada para:
+
+- observações
+- respostas
+- lembretes
+- correções
+- comunicados
+- qualquer anotação geral
+
+==================================================
+ATIVIDADES
+==================================================
+
+Nesta área ficarão armazenadas todas as atividades registradas automaticamente.
+
+09:21
+
+Leitura de e-mails
+
+RUDA
+- REC 003/2026 - AGUIAR - TAXA DA CIP - Protocolo na ANEEL concluído - Passar para processo administrativo
+HLA
+- REQ 007/2026 - SÃO LOURENÇO DO SUL - INDICADORES DE QUALIDADE - -Pendente analise do colaborador
+- Faturas - Miranda
+- REC 004/2026 - RIBEIRÃO - ENQ IP - Recebimento da autorização de pagamento complementar.
+
+REC 004/2026 - Ribeirão
+Recebemos resposta sobre a data de ligação da UC, ela está de acordo com o período considerado no memorial de cálculo
+Recebemos também uma autorização de pagamento complementar de juros e correção a parte
+
+--------------------------------------------------
+
+11:29
+
+Terminar preenchimento de checklist de documentação dos municípios recebidos após Abril de 2026
+Ficou faltando apenas Gurinhém
+
+--------------------------------------------------
+
+--------------------------------------------------
+NOVA ATIVIDADE
+--------------------------------------------------
+
+========================================================================
+ARQUIVO: Registro-2026-11-26.txt
+========================================================================
+REGISTRO DO DIA
+2026-11-26
+
+==================================================
+INFORMAÇÕES
+==================================================
+
+Área destinada para:
+
+- observações
+- respostas
+- lembretes
+- correções
+- comunicados
+- qualquer anotação geral
+
+==================================================
+ATIVIDADES
+==================================================
+
+Nesta área ficarão armazenadas todas as atividades registradas automaticamente.
+
+--------------------------------------------------
+NOVA ATIVIDADE
+--------------------------------------------------

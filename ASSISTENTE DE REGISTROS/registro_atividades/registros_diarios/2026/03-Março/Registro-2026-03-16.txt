@@ -1,0 +1,16 @@
+Registro-2026-03-16
+
+Resolvendo a questão do meu contrato de estágio, recebi o termo ajustado sexta feira passada. Lembrando que o que u tenho que corrigir é:
+1. Como existe a intermediação do agente de integração (INSTITUTO BRASILEIRO PRÓ EDUCAÇÃO, TRABALHO E DESENVOLVIMENTO), no campo "convênio" você deve inserir o seguinte CNPJ: 43126366000548. E, no local de estágio, o CNPJ ou nome da concedente (46.691.493/0001-54 - HLA SERVIÇOS E SOLUÇÕES LTDA); - RESOLVIDO
+2. Verificamos que o período de vigência (02/03/2026 a 07/07/2026) preenchido no sistema está diferente da informação descrita no documento anexado em PDF (02/03/2026 a 02/09/2026). Realize a unificação das informações; - RESOLVIDO
+3. Verificamos que o documento em PDF não contém a assinatura do estagiário(a). Solicitamos, por gentileza, que realize a correção. - RESOLVIDO
+
+Basicamente eu tenho 4 planilhas com as quais eu vou ter que trabalha diariamente, e só a atividade de encontrar elas já me custou um tempo então eu vou logo criar os atalhos delas. - FEITO
+
+Quanto as cidades que estão em contrato com a INOVVE elas estão com todos os requerimentos feitos.
+
+Uma das coisas que eu quero começar a observar aqui é o processo que eu estou tendo em fazer as coisas para pode tanto fazer com mais eficiência mas também para poder automatizar o que eu puder. Será se da pra automatizar a leitura de e-mails?
+
+A interação começa com um e-mail, nesse caso é a resposta a um requerimento. desse email eu já tiro algumas informações para por na planilha, tem que identificar de que município é, se venho com algum anexo.
+
+Vou fazer uma pausa de ler e-mails e tentar programar um pouco

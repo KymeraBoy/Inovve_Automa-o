@@ -1,0 +1,39 @@
+{
+  "versao": 1,
+  "itens": [
+    {
+      "municipio": "São Lourenço do Sul",
+      "tipo_tese": "REQUERIMENTO",
+      "subtipo_tese": "HISTÓRICO B4A",
+      "numero": 2,
+      "ano": "2026",
+      "uc": "349.416.010-70",
+      "omitir_legitimidade": false,
+      "lampadas": {
+        "FL": false,
+        "PL": false,
+        "HL": false,
+        "IN": false,
+        "ID": false,
+        "LD": false,
+        "MS": false,
+        "MM": false,
+        "VM": false,
+        "VS": false,
+        "VP": false,
+        "ME": false
+      },
+      "mes_qip": "",
+      "ano_qip": "",
+      "faturamento_mes": "",
+      "caminho_tabela_vapor": "",
+      "caminho_tabela_fluorescente": "",
+      "destinatario_aes": "",
+      "comunidade_aes": "",
+      "caminho_print_aes": "",
+      "bem_publico_ip": "",
+      "destinatario_ip": "",
+      "caminho_print_ip": ""
+    }
+  ]
+}

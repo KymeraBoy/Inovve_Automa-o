@@ -1,0 +1,21 @@
+Registro-2026-02-26
+
+Hoje vou ficar 3 horas a mais do que o de costume então vou ter bastante tempo para trabalhar na planilha, em especifico na aba de faturas individuais, a meta é terminar de completar as informações dela para ai conseguir fazer uma para cada cidade que foi falada, ou seja, ter uma planilha dessas para Caucaia, Sobral e Juazeiro. Se tudo der certo termino hoje
+	A forma como eu estou montando essa aba é fazendo vetores composto pelo conteúdo de células específicas, a forma como eu coleto essas informações é por meio de uma varredura dupla, a primeira indo em cada aba, a segunda indo em cada fatura individual, dessa forma todos os vetores são correlacionados, alguns vão dar problema como o da concessionária, que vai ter que vir imbuído no código de alguma forma, a que eu pensei é a seguinte, esse código que eu fiz foi feito para faturas da ENEL, então a natureza dele é já Deixar claro que A fatura é ENEL, porém quando eu fizer o Código para as faturas da Equatorial ele vai ter que dizer vem de tal. Mas aplicada a esse caso, onde eu posso por a concessionária, tem que ser no documento de texto, é a forma mais fácil, mas em que posição do documento.
+	Questão da classificação eu tenho um vetor já com o conteúdo que tem que estar em duas colunas, a questão é trabalhar cada elemento.
+
+preciso de uma forma de selecionar um trecho de uma variável string: tudo que aparece depois da seguinte sequência de caracteres " - ", como eu posso fazer para selecionar apenas essa parte?
+
+Vou mudar um pouco a abordagem, eu estou percebendo que manipular o .xlsx está sendo muito trabalhoso, o código vai ficar muito complexo e longo, e pelo resultado de como está ficando não tem nenhuma mudança muito brusca, basicamente o que eu estou fazendo é coletando dados dentro da tabela e reorganizando, o que eu quero dizer aqui é que eu quero tentar fazer a aba geral de análise em .txt e converte-la para .xlsx, como eu já fiz para as informações das faturas, por que eu acho que vai ser mais fácil e rápido
+
+Eu preciso de um código cuja a função dele é manipular um arquivo .txt que servirá como tabela de analise, as informações contidas nela serão proveniente de outros documentos de texto, 
+
+
+Preciso de uma função que me retorne um vetor a partir de uma linha de um documento txt, os elementos estão eparados por pelo menos um "\t", sendo que podem estar separados por uma quantidade maior deles, a função deve receber o index e a variável string de texto
+
+
+
+ tenho uma serie de vetores, todos eles com o mesmo tamanho, o que eu quero é uma forma de fazer uma string, em que cada linha é composta pelos elementos de mesmo índice de cada vetor, por exemplo a primeira linha sera composta pelos primeiros elementos de cada vetor,todos os elementos devem estar separados por um "\t"
+
+Eu preciso que uma função seguindo esse formato seja feita: Verificar_intervalo(texto, termo, inicio, fim):
+ela deve verificar se um termo esta presente em um intervalo de linhas delimitados pelos inputs inicio e fim, caso ele esteja presente, a função deve retornar qual o indicie da linha em que ele está ppresente, caso ele não esteja presente deve retornar 0

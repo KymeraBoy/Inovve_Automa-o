@@ -1,0 +1,26 @@
+Registro-2026-05-14
+
+Começar hoje fazendo as reclamações de Lucena, vamos começar a fazer o template de reclamações, Primeiro eu preciso de um modelo já feito
+Vamos pensar no objetos para organizar esse sistema
+
+o produto final vai ser o documento de reclamação, quais os parâmetros dele
+- Empresa (Ruda ou HLA)
+- Município
+- Tipo de reclamação
+- identificação
+
+esses são os parâmetros principais que definem o documento, vamos pensar em cada um e como pode ser utilizados, o bom é que todos os documentos são reclamações, o que é o ponto em comum
+
+EMPRESA
+A empresa vai influenciar na organização do documento, mas pouco, vai ser mais uma escolha de formatação, como cabeçalho, fonte, distância das linhas. Além disso o começo do documento também muda já que a empresa tem que se apresentar como procurador do município.
+
+MUNICÍPIO
+Aqui eu vou precisar compilar todas as informações importantes do município para serem substituídas no texto do documento
+
+TIPO DE RECLAMAÇÃO
+Cada reclamação tem seu formato, como a fundamentação da cobrança e os pedidos
+
+IDENTIFICAÇÃO
+É simples, cada reclamação possui um código que depende da quantidade de reclamações que o município já tem, o ano, o nome do próprio município e o tipo de reclamação.
+
+Vamos começar com a formatação da empresa.

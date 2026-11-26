@@ -1,0 +1,80 @@
+Registro-2026-02-25
+
+Vamos focar hoje exclusivamente na planilha
+
+estou trabalhando como uma planilha .xlsx e estou fazendo um código em python para automatizar a formatação dela, a forma com a qual eu estou fazendo isso é por meio de funções, estou usando a biblioteca openpyxl para poder modificar a plainilha, tendo em vista isso quero dedicar essa conversa para me auxiliar a montar esse código, quero respostas curtas e diretas, se for solicitado algum código me entregue apenas o código, sem exemplos de uso e sem comentário de como usar, diserte eou comente sobre algo apenas quando eu pedir. Para começar quero que você faça uma função que me permita criar abas na planilha, a função deve receber um vetor contendo o nome das abas.
+
+Faça a primeira alteração na função tendo em vista o seguinte:
+1. eu já tenho uma linha de código responsável por transformar a planilha em uma variável controlável: "wb = load_workbook(CAMINHO_XLSX)"
+2. No final do meu código eu tenho outra linha de código responsável por salvar as mudanças feitas: "wb.save(CAMINHO_XLSX)"
+3. Todas as funções que eu pedir vão ser postas entre essas duas linhas de código, então toda função deve ser ficada em modificar a vairavel wb de forma a atender os requisitos que eu pedir
+
+Quero que essa função também seja capaz de resetar abas com nomes já existentes, em caso de já haver uma aba com nome igual eu quero que o código seja capaz de apaga-la e cirar uma nova no lugar
+
+A função não está funcionando, por algum motivo nenhuma aba nova está sendo criada, só para deixar claro, quando eu falo de aba eu me refiro a worksheets dentro da planilha
+
+Vamos fazer a primeira modificação nas planilhas gerais, como o objeto de analise delas são as faturas vamos começar listando elas, ambos tipos de fatura podem ser representados pelo número da UC, vamos começar com eles, estão localizados em células dentro de cada aba, a regra é que cada aba possui uma UC agrupada e pelo menos uma UC individual, eu já tenho um vetor contendo todos os endereços de células que contém o número de cada UC individual de cada aba, intitulada UCs_Individuais, já o número das UCs agrupadas fica sempre na célula C6. para começar então eu quero simplesmente que a aba geral agrupada a primeira coluna corresponda ao nome de cada aba,e que a segunda coluna liste todas as UCs agrupadas respectivas a cada aba
+
+
+CABEÇALHO PARA ABA GERAL INDIVIDUAL
+INSTALAÇÃO - UNIDADE CONSUMIDORA
+CONCESSIONÁRIA
+AGRUPAMENTO
+TITULAR
+ENDEREÇO
+CLASSIFICAÇÃO TARIFÁRIA
+CLASSIFICAÇÃO TARIFÁRIA - CASO DE IP
+TIPO DE FORNECIMENTO
+MÊS REFERÊNCIA
+EMISSÃO
+VENCIMENTO
+LEITURA ANTERIOR
+LEITURA ATUAL
+DIAS DE LEITURA
+PARCELAMENTO(R$)
+CIP
+ENERGIA FORNECIDA  TOTAL (KWH)
+VALOR TOTAL ENERGIA FORNECIDA (R$)
+ENERGIA FORNECIDA TE (KWH)
+VALOR ENERGIA FORNECIDA TE (R$)
+ENERGIA FORNECIDA TUSD (KWH)
+VALOR ENERGIA FORNECIDA TUSD (R$)
+VALOR TOTAL BANDEIRA 1 (R$)
+TIPO DE BANDEIRA 1
+VALOR TOTAL BANDEIRA 2 (R$)
+TIPO DE BANDEIRA 2
+VALOR RET. IR
+ALÍQUOTA RET. IR
+VALOR RET. PIS
+ALÍQUOTA RET. PIS
+VALOR RET. COFINS
+ALÍQUOTA RET. COFINS
+VALOR RET. ICMS
+ALÍQUOTA RET. ICMS
+VALOR MULTA
+VALOR JUROS
+FMM (FATOR MULTIPLICADOR MEDIDOR)
+DIC (R$)
+FIC (R$)
+DMIC (R$
+DICRI (R$)
+TARIFA UNITÁRIA - TE
+TARIFA UNITÁRIA- TUS
+TARIFA UNITÁRIA - BANDEIRA 1
+TARIFA UNITÁRIA BANDEIRA 2
+PREÇO UNITÁRIO COM TRIBUTOS - TE
+PREÇO UNITÁRIO COM TRIBUTOS - TUSD
+PREÇO UNITÁRIO COM TRIBUTOS - BANDEIRA 1
+PREÇO UNITÁRIO COM TRIBUTOS - BANDEIRA 2
+NOTIFICAÇÃO/REAVISO DE CONTAS VENCIDAS
+TIPO FATURAMENTO MÊS ATUAL
+TIPO FATURAMENTO MÊS ATUAL -1
+TIPO FATURAMENTO MÊS ATUAL -2
+TIPO FATURAMENTO MÊS ATUAL -3
+....
+TIPO FATURAMENTO MÊS ATUAL -12
+CONSUMO MÊS ATUAL 0
+CONSUMO MÊS ATUAL -1
+CONSUMO MÊS ATUAL -2
+...
+CONSUMO MÊS ATUAL -12

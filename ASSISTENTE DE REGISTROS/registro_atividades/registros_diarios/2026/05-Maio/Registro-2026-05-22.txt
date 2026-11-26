@@ -1,0 +1,40 @@
+Registro-2026-05-22
+
+Uma coisa que eu ainda não fiz, mas em função disso agora fica mais fácil dde fazer, é definir o processo de organização geral que eu estou fazendo em cada município, o objetivo aqui é padronizar a organização das pastas no drive e da situação nas planilhas de cada município, esse processo envolve varias atividades que são feitas em conjunto.
+
+A primeira que eu costumo fazer é a organização das pastas do Drive, ela é dividia entre os Documentos, as Petições e as Reclamações, a parte de Documentos é padrão para todas, cada município terá seus:
+
+Anexos - Para por em reclamações tanto na concessionária, quanto na ANEEL
+Censo - ainda sem nenhum tipo de exemplo
+CIP - tenho documentos mas eles são bem inúteis
+Documentos contratuais - aqui ficam procurações, propostas, validações, contratos e aditivos
+Faturas
+Outros - Aqui o padrão está sendo guardar o documento de dados do município e o caso ele tenha, o documento de formalização das UCS
+QIP - Dados de QIP
+
+
+CHECKLIST DO REQUEERIMENTO 002/2025 AGUIAR
+
+Cópia do Quadro de Iluminação Pública (QIP)
+Memorial de cálculo de faturamento mensal
+Quantitativos de lâmpadas, potência de lâmpadas e reatores
+Número de horas consideradas para fins de faturamento
+kWh faturado
+Valores em R$ faturados
+Apresentar cópia dos QIP dos últimos 60 meses
+
+Histórico de consumo e faturamento da UC IP estimada – tarifação B4A
+Últimos 60 meses
+
+Histórico de consumo e faturamento da UC IP estimada – tarifação B4B
+Últimos 60 meses
+
+Cópia do Termo de Transferência de Ativos de Iluminação Pública
+Documento que transfere a responsabilidade para o Município
+
+Cópia do Contrato de Fornecimento de Energia Elétrica
+Contrato vigente
+Contrato anterior
+
+
+

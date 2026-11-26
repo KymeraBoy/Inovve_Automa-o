@@ -1,0 +1,14 @@
+Registro-2026-03-17
+
+Hoje vou dividir meu horário como ontem, vou passar a parte da manhã (até a hora do almoço) fazendo atividades relacionadas aos municípios que eu estou responsável, e o restante do expediente dando seguimento ao Integralaiser.
+
+O processo de fazer as atividades no momento está resumido a atualizar as planilhas de controle, eu ainda estou me acostumando a elas.
+
+Só para fins de registro eu vou anotar aqui em quais teses eu estou mexendo.
+Primeiro e-mail que eu abri foi o do requerimento 7 e eu achei estranho que ele tem o mesmo assunto do requerimento 1 que é inclusão na lista de e-mails, não sei o que houve, mas é algo diferente do comum.
+O único requerimento que eu encontrei foi o 7 que ainda sim está errado pois ele deveria ser o 001, a situação de Pinhão está muito bagunçada, mas nada que não tenha solução
+Apesar da planilha de acomapanhamento ser um ferramenta focada exatamente para ajudar na organização das teses de defesa, ela está sendo mais um trabalho do que um ajuda nesse processo, pois como ela carrega muita informação, e todo o processo dela é manual, fica muito fácil eu esquecer de alguma coisa ou até mesmo errar na hora de atualiza-la, sem contar de que aundo eu quero fazer alguma consulta ela é tão grande que fica desconfortável fazer isso, como eu posso melhorar isso?
+
+Eu acabei de fazer aqui uma coisa que eu deveria ter feito a um tempinho, que é logar a conta o estagiário no OneDrive do computador, com isso eu tenho acesso aos arquivos que eu vou trabalha por meio do explorador de arquivos do Windows, o que de quebra me da a possibilidade de automatizar o que eu quiser, mas aparentemente algumas pastas aparecem como vazias.
+
+Eu to tendo bastante dificuldade com a tabela de histórico do consumo, ela não vem com osa valores faturados nem com o tipo de faturamento, eu to tentando resolver isso, por causa do sono eu não to conseguindo me concentrar muito hoje, mas mesmo assim é uma questão difícil, a parte que eu achei que ia me dar mais trabalho acobou sendo a amis rápida, que é conseguir gerar um vetor com os valores relativos de cada coluna do gráfico, o problema estppa em como integrar essa função nos outros códigos, o que que acontece, eu tenho entre dois processos o recorte do pdf eu vou fazer assim, dois recortes quanto a parte de histórico, um que de para pegar os valores de texto, e outro que abrigue apenas as colunas, já estou prevendo que mais pra frente isso vai dar errado da forma que eu estou fazendo, sim, eu to na etapa do texter, o que ele tem que fazer é ir noo pdf correspondente do document Poppler que ele ta usando de base, e ai ele aplica o código, pra isso eu preciso ´so torcar Poppler por cropper, mas isso fica pra amanhã

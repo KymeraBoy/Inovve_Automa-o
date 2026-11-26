@@ -1,0 +1,51 @@
+Registro-2026-07-31
+
+Primeira atividade de hoje leitura de e-mails, acabei de pensar aqui em fazer uma automação pro diário que organiza e registras as horas de cada registro, seria um programa em loop que a cada minuto confere o bloco de notas para saber se houve alguma mudança, se houver ele adiciona o minuto em que ele percebeu isso, o problema seria mudanças em texto anteriores, se ao ivez de adicionar eu atualizar um texto que já existe ele não precisa mudar , da pra resolver isso fazendo com que ao invés de analisar o texto inteiro ele veja se depois do ultimo marcador de tempo tem algo novo, se não tiver não tem problema, e eu posso escreve o quanto eu quiser o programa só vai perceber depois que eu salvar o bloco de notas. Da pra fazer um marcador geral de nova atividade, tudo que for escrito depois dele deve ser percebido como nova entrada, eai cria-se um nvoo marcador de tempo. Vou deixar pra depois da leitura de e-mails se não vou gastar uma boa quantodade de tempo.
+
+Leitura de e-mails
+REC 007/ DE RIBEIRÃO - DEFERIDA
+
+Protocolo 0106324812669 na ANEEL - Apenas a conclusão do protocolo da ANEEL, a tese já havia sido concluída com o pagamento do complementar do dobro.
+
+REC 006/2026 Ribeirão - Deferida
+
+REQ 004/2026 Itaíba - Respondido
+
+REQ 010/2026 Cidade Ocidental - Recebemos o protocolo
+
+REC 004/2026 Ribeirão - Deferida
+
+REQ 002/2026 Ribeirão - Respondida
+
+Fazer a reclamação de ICMS de Caatiba e Muniz Ferreira
+
+Reunião acabou agora 9:47
+
+Criei o s documentos de dados dos municíos de Muniz Ferreira e Caatiba, agora falta pegar as unidades consumidors das reclamações e qual o código das reclamações
+Vamos pelo código primeiro que é mais fácil
+
+MUNIZ FERREIRA 001/2026
+UCs de serviço público
+3403660,3404968,3406156,3406545,40055438,50032180,70032180,70202969,80118356,9882858
+
+CAATIBA 001/2026
+11004422,9168042
+
+Fazer uma automação pra fazer o documento de dados de um novo município, por planilha é mais fácil
+
+Finalizado reclamações de ICMS de CAATIBA e MUNIZ FERREIRA 10:54
+
+11:08
+
+10
+8
+9
+11
+6
+2
+3
+4
+5
+7
+
+atendimento.poderpublico4@neoenergia.com

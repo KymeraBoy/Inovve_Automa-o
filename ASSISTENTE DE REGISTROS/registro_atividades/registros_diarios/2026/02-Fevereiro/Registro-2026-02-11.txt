@@ -1,0 +1,3 @@
+Registro-2026-02-11
+
+Hoje eu quero manter um ritmo mais lento e controlado, como eu defini ontem hoje quero focar inicialmente em organizar e comentar o código, ele está ficando grande em um nível que eu já não sei exatamente o que cada linha de comando faz, então é hora de descrever o que é feito aqui antes de seguir adiante.

@@ -1,0 +1,102 @@
+Registro-2026-03-26
+
+Contador de garrafas d'água: 3
+
+Hoje eu tenho que finalizar a analise das faturas de Bom Jardim de 2022 até 2024, já fiz a verificação do IR.
+Por meio da análise de faturas a gente pode fazer as seguintes reclamações:
+1. Consumo atípico
+	Quando o consumo de um mês destoa muito dos demais, podendo ser um erro de medição da concessionária.
+2. Faturamento por média
+	Por lei não pode haver mais do que 3 faturamentos por média seguidos.
+3. Enquadramento IP
+	Quando uma UC puder ser enquadrada em IP ou SAE, mas estiver enquadrada em outra categoria como Poder ou Serviço Público.
+
+A meta aqui vai ser fazer logo a analise e depois pedir para o João explicar como é feita as reclamações
+
+1. CONSUMO ATÍPICO
+	As faturas da Neoenergia tem na área de histórico de faturamento os valores faturados, o que pode ser feito aqui é pegar todos o valores de uma UC, já que cada fatura me da 13 valores e a fatura seguinte só adiciona mais um então eu vou ter a quantidade de faturas de uma UC mais 12 valores no histórico, então para eu trabalhar a analise eu preciso de um vetor com todos os valores de faturamento, além disso eu vou fazer esse vetor em tupla, pra salvar também os meses referentes aos valores, por precaução.
+
+Uma coisa que eu preciso fazer antes disso é um mecanismo que identifica o padrão antigo do padrão novo das faturas. FEITO
+
+Novamente pensando no resultado final, vamos ter para cada UC um vetor contendo o histórico de faturamento, e outro contendo os meses respectivos de cada faturamento, como isso vai ser feito para cada UC, no final vamos ter uma matriz, mas isso só para guardar as informações, elas serão trabalhadas como vetores mesmo.
+
+UC: [X,Y,...Z],[XX/XX,YY/YY,...ZZ/ZZ]
+
+Dimensões do PDF pela biblioteca Fitz
+Altura = 842
+Largura = 595
+Dimensões de um PDF (mm)
+Altura = 29,7
+Largura = 21
+Razão de conversão = 2,833
+
+LAYOUT NOVO
+Dimensões do bloco de histórico do consumo (mm)
+Altura = 52,96 - 150
+Largura = 44,96 - 127,38
+Distância horizontal = 160,07 - 453
+Distância Vertical = 106,83 - 300
+453,300,127,150
+Dimensões do bloco de Código da instalação (mm)
+Altura 			= 18,97	- 54
+Largura 		= 27,94	- 79
+Distância horizontal 	= 75,01	- 212 
+Distância Vertical 	= 26,92	- 76
+212,76,79,54
+
+LAYOUT ANTIGO
+Dimensões do bloco de histórico do consumo (mm)
+Altura 			= 52,87 	- 150
+Largura 		= 35,94		- 100
+Distância horizontal 	= 153,87	- 436
+Distância Vertical 	= 134,39	- 381
+436,381,100,150
+
+Dimensões do Conta Contrato
+Altura 			= 27,98		- 79
+Largura 		= 27,94		- 79
+Distância horizontal 	= 161,89	- 459
+Distância Vertical 	= 33,87		- 96
+459,96,79,79
+
+Demorou mais do que esperado por que eu tive trabalho no mecanismo de reconhecimento de tipo de layout, mas eu extrai a exatamente os dados que eu preciso pra essa analise.
+Esse problema de organizar as informações dessa maneira parece ser mais complicado do que eu esperava.
+Vamos apelar para um prompt:
+
+Eu tenho um vetor de vetores em python, que possuem a seguinte organização:
+[identificação,mês/ano,valor,mês/ano,valor,mês/ano,valor,mês/ano,valor,...]
+
+- a identificação é numérica
+- o mês/ano é escrito junto com a abreviação do mês e usando apenas os últimos dois dígitos do ano (AGO22, SET22, OUT22, NOV22, DEZ22, JAN23...)
+- mês/ano e valor são correlacionados, ou seja o valor do mês/ano
+
+Eu quero:
+- criar um vetor único para todas as identificações
+- cada vetor único deve compilar todos os dados de mês/ano e valor, mantendo a correlação de um com o outro
+- as duplas de mês/ano e valor devem estar listadas nesses vetore por ordem cronológica
+- o primeiro elemento do vetor unificado deve ser a identificação dos vetores
+
+Essa UC ta me dando trabalho : 420111
+
+Formatando: Bom Jardim 2022 8_Poppler.txt...
+AQUI
+Formatando: Bom Jardim 2022 9_Poppler.txt...
+AQUI
+Formatando: Bom Jardim 2022 5_Poppler.txt...
+AQUI
+Formatando: Bom Jardim 2022 4_Poppler.txt...
+AQUI
+Formatando: Bom Jardim 2022 3_Poppler.txt...
+AQUI
+Formatando: Bom Jardim 2022 2_Poppler.txt...
+AQUI
+Formatando: Bom Jardim 2022 10_Poppler.txt...
+AQUI
+Formatando: Bom Jardim 2022 11_Poppler.txt...
+AQUI
+Formatando: Bom Jardim 2022 12_Poppler.txt...
+AQUI
+Formatando: Bom Jardim 2022 13_Poppler.txt...
+AQUI
+
+Rapaz eu não queria admitir, mas hoje eu levei peia, eu apanhei bonito pra essa automação, bom, pelo menos eu já tenho bastante coisa feita, e essas coisas demoram mesmo, o bomé que quando eu terminar vai tudo ter sido feito de uma vez. 

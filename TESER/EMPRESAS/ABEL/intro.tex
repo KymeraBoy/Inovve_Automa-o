@@ -2,31 +2,19 @@
 Taguatinga Norte – DF, \today.
 \end{flushright}
 
-\ifnum\isREC=1
-\textbf{RECLAMAÇÃO N° \numReclamacao{} - \nomeMunicipioMaisculo{} - \siglaEstado{}}
-\else
-\ifnum\isOFI=1
-\textbf{OFÍCIO Nº \numReclamacao{}}
-\else
-\textbf{PETIÇÃO Nº \numReclamacao{}}
-\fi
-\fi
+\textbf{<<TIPO DE TESE>> Nº <<CÓDIGO DA TESE>> - <<NOME DO MUNICÍPIO>> - <<SIGLA DO ESTADO>>}
 
-\ifnum\hasUC=1
-\textbf{NÚMERO DA UNIDADE CONSUMIDORA: \unidadeConsumidora{}}
-\fi
+\textbf{\UC{<<UNIDADE CONSUMIDORA>>}{NÚMERO DA UNIDADE CONSUMIDORA: <<UNIDADE CONSUMIDORA>>}}
 
-\textbf{DIRECIONADO À DISTRIBUIDORA DE ENERGIA - \nomeConcessionaria{} - (CNPJ: \cnpjConcessionaria{})} 
+\textbf{DIRECIONADO À DISTRIBUIDORA DE ENERGIA - <<NOME DA CONCESSIONÁRIA>> - (CNPJ: <<CNPJ DA CONCESSIONÁRIA>>)} 
 
 \vspace{0.5cm}
 
-MUNICÍPIO DE \nomeMunicipioMaisculo{}, Estado da \nomeEstado{}, inscrito no CNPJ/MF Nº \cnpjMunicipio{}, pessoa jurídica de direito público interno, com sede situada à \sedePrefeitura{}, neste ato representado \generoPrefeitura{}, \nomePrefeito{}, por meio de seu representante legal Abel Gomes Cunha,
-\ifnum\isREC=1
+MUNICÍPIO DE \MakeUppercase{<<NOME DO MUNICÍPIO>>}, Estado da <<NOME DO ESTADO>>, inscrito no CNPJ/MF Nº <<CNPJ DA PREFEITURA>>, pessoa jurídica de direito público interno, com sede situada à <<SEDE DA PREFEITURA>>, neste ato representado <<GENERO DO REPRESENTANTE>>, <<NOME DO REPRESENTANTE>>, por meio de seu representante legal Abel Gomes Cunha,
+\TESE{<<TIPO DE TESE>>}{
 por meio desta reclamação, venho solicitar, nos termos abaixo expostos, o que se requer:
-\else
-\ifnum\isOFI=1
-vem por meio deste ofício solicitar os termos a seguir expostos:
-\else
+}{
 vem por meio deste apresentar petição para solicitar os seguintes documentos e informações, nos termos a seguir expostos:
-\fi
-\fi
+}{
+vem por meio deste ofício solicitar os termos a seguir expostos:
+}

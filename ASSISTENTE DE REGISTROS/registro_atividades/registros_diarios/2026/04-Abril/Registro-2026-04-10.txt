@@ -1,0 +1,12 @@
+Registro-2026-04-10
+
+Hoje vou começar terminando a atualização do Texter para que ele consiga gerar a planlinha de histórico de consumo.
+
+FInalizei agora a atualização do código que permite gerar tanto a planilha com os enquadramentos quanto a planilha de histórico de consumo, a questão aqui é que se for rodar o texter em outra concessionaria que não a NEOenergia acho que ele não roda, vou fazer o seguinte, organizar o código pra ele ficar polido e preparar alguns arquivos para eu enviar para mim para poder terminar o programa pra energisa em casa. vou deixar pra perto da hora de ir embora organizar os arquivos pra mandar para mim, vou fazer a analise de custo de disponibilidade
+pra isso eu vou precisar ver o consumo de todas as de iluminação e o valor faturado, e ver onde o valor faturado vai ser menor, na verdade, basta quais as ucs
+
+103 160.85 16.98 19.98
+291.8,455.68,48.1,56.6
+
+103 192.49 16.98 15.45
+291.8,545.32,68.48,43.76

@@ -1,0 +1,46 @@
+Registro-2026-04-02
+
+Hoje eu quero testar edição de documentos (principalmente os de reclamações e os de requerimentos) por meio de automação. Eu já fiz isso antes quando precisei fazer dezenas de relatórios de inspeção e termos de entrega. Vou aplicar isso no próximo documento que eu fizer, na verdade da pra aplicar hoje, com a mudança que eu vou ter que fazer da REC013 de Bom Jardim que vai ter que ser cancelada eai a numeração de todas as restantes vai ter que ser modificada.
+
+08:19
+
+Primeiro, ver se eu consigo fazer um documento látex igual ao .docx
+Quem fez os template foi o Sr. junior então eu vou ter que mostrar e e ver com ele se esse formato é passável, o ponto forte disso vai ser a facilidade e a versatilidade tanto de geração de documento quanto de atualização, mas isso vem com alguns problemas, ele é menos intuitivo que usar word e mais difícil de manipular, pra fazer o que eu estou fazendo eu preciso baixar tanto o visual code quanto o miktex, diferente do word que qualquer computador abre facinho.
+
+Consegui gerar o documento limpo e seco extraindo do docx, e como esperado ele tá uma bagunça, agora vai começar a brincadeira, detalhe, eu tenho que fazer isso muito bem organizado. por que eu to começando a fazer muita coisa em paralelo.
+Próximo passo depois de gerar o documento é fazer ele ficar igual ao original.
+
+O cabeçalho esta formatado, que compreende a imagem com logo e a data e local
+A parte seguinte já sofre variações que criam distinção entre um documento e outro.
+
+1. Tipo de documento (Requerimento ou Reclamação) - {i}/ANO - Município
+2. Unidade consumidora (Em caso do documento ser uma reclamação)
+3. Endereçamento a concessionária de energia - CNPJ da concessionária
+4. Área Clientes Governo (Constante)
+5. Assunto (tipo de reclamação ou de requerimento)
+6. Paragrafo de introdução e apresentação
+
+Raciocínio
+
+A parte inicial de todo documento que vai ser gerado começa dessa maneira. O tipo de documento é uma variável que deve ser informada pelo usuário, já que é ele quem vai dizer se ele quer fazer uma REC ou uma REQ, o município também é ele quem vai dizer qual é, a partir dai nos temos a primeira informação que pode ser inferida, o ano é só pegar a da data, já o número do doc ele vai depender dos outros, mas por precaução e por começo eu fazer isso ser inserido também, o ano não, o ano vai ser automatioc, não faz sentido você cirar um documento de uma ano anterior. a questão da unidade consumidora não tem oo que pensar, tem que ser inserida. a concessionaria é outra coisa que pode ser automatizada, mas vou deixar mais pra frente. o assunto ele vai vir de uma lista que varia tanto pra rec quanto pra req, essas listas podem ser vetores bem como todas as outras que são opções (tipo de doc e concessionaria por exemplo). o paragrafo de introdução vai ser o mesmo para um município, então ele esta imbutido na escolha de município, o que faz com que ela deixe de ser algo livre e passe a ser uma opção em uma lista.
+
+
+
+Prompt para elaboração da função que atualiza a identificação do documento
+
+Faça uma função em látex que seja capaz de criar a parte introdutória do documento. sem se preocupar com formatação no momento
+
+Função(
+	Tipo de documento
+	Município
+	Número
+	Unidade consumidora
+	Concessionária
+	Assunto)
+
+	
+	
+
+
+
+

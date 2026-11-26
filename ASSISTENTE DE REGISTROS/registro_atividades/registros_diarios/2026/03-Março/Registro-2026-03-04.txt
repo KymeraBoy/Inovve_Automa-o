@@ -1,0 +1,18 @@
+Registro-2026-03-04
+
+Hoje vamos dar continuidade ao processo de integrar todos os scripts juntos, eu parei ontem no Tabelaizer, eu quero juntar ele como Embunitaizer já que eles são simples e manipulam o mesmo objeto
+
+Eu quero que o código Tabelaiser seja capaz:
+1. distribuir os elementos de cada linha pelas colunas
+2. cada linha do texto é um vetor, e cada elemento do vetor esta separado por tabulações, sendo que qualque conjunto de tabulações continuas deve ser considerado como uma única tabulação 
+3. cada linha do texto continua sendo uma linha na planilha, 
+4. linhas vazias no texto devem ser ignoradas
+
+Além disso eu quero eu o Tabelaiser seja capaz de formatar a tabela, função essa que antes era do Embunitaiser. A formatação aqui trata de deixar todas as células de todas as abas da seguinte maneiras:
+1. Colunas tamanho 20
+2. Quebra de texto automaitca ligada
+3. Fonte Verdana
+4. Tamanho da fonte 8
+5. Centralização horizontal e vertical
+
+Um dos problemas aqui do código ta sendo as etiquetas das tabelas, vou resolver isso depois de dar uma organizada no Texter

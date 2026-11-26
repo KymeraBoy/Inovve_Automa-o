@@ -1,0 +1,32 @@
+Registro-2026-04-09
+
+A última coisa que eu estava fazendo antes de ir embora ontem era a análise de custo de disponibilidade de Bom Jardim, se me lembro bem parei na parte do Cropper que renomeia os arquivos. bem isso conta como uma das atividades da minha planilha de acompanhamento, então vou terminar.
+
+Coordenadas  - CELPE - Dados do Cliente
+6,01 42,86 83,95 39,92
+17,121.4,237.8,113.1
+
+Coordenadas  - CELPE - MÊS/ANO
+164,72 71,9 30,95 10,92
+466.6,203.7,87.7,31
+
+A May me pediu pra rodar algumas faturas de Jundiá no programa apor que as faturas de lá também são da CELPE, eu formalizei agora a Função de renomear do Cropper, está funcionando lisinha, agora já da pra pegar as informações.
+
+As análises que podem ser facilitadas com a extração de dados das faturas são a de consumo atípico e faturamento por média que é possível a partir do histórico de consumo, a de enquadramento por meio da comparação dele com o destinatário, e o de custo de disponibilidade que é o que eu estou tentando fazer, também da pra fazer o de abatimento de IR, que só é valido para IP.
+
+Então os dados que eu quero da foco agora é o histórico de consumo, o destinatário, o enquadramento,
+
+Uma coisa que eu tenho que aplicar é colocar recortes de conteúdo que podem variar a quantidade de linhas entre recortes de quantidade de linhas constantes, isso vai facilitar quando eu usar marcadores
+
+- Faturamento por média		HISTÓRICO DE CONSUMO
+- Enquadramento IP		CLASSIFICAÇÃO + DADOS + ENDEREÇO
+- Abatimento de IR		DESCRIÇÃO + MEDIÇÃO (pra saber se é IP estimada)
+- 2590				QIP
+- Consumo atípico		HISTÓRICO DE CONSUMO
+- Custo de disponibilidade	CONSUMO + CLASSIFICAÇÃO + HISTORICO DE CONSUMO
+
+Com o que o Cropper já entrega é possível fazer 4 análises, vamos cuidar nisso agora indo para o Texter.
+
+O Texter foi atualizado, porém quando eu estava tentando atualizar o analaiser e o tabelaizer eles não estavam funcionando tão bem assim, vou tentar fazer com que o texter já gere logo a planilha, afinal a analise anterior que eu fiz em bom jardim foi toda nele.
+
+Vou interromper aqui por hoje, eu consegui fazer a lista de enquadramento com ucs ficou faltando fazer a de histórico, eu gastei meus últimos neurônios nela, deve ter algum jeito mais simples de fazer ela, mas eu vou precisar de um tempo sem pensar nisso,m o bom é que quando eu terminar isso eu vou poder aplicar em qualquer outra da NEO, diferente de antes que só fiz ppra favorecer a analise de bom jardim.

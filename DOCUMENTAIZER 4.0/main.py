@@ -1,4 +1,5 @@
 import sys
+import unicodedata
 from pathlib            import Path
 from PySide6.QtCore     import Qt
 from PySide6.QtWidgets  import (
@@ -18,6 +19,69 @@ from PySide6.QtWidgets  import (
 from Renomer    import Renomer
 from Anexer     import Anexer
 from Sumarier   import Sumarier
+
+
+ESTADOS_BR = {
+    "ACRE": "AC",
+    "ALAGOAS": "AL",
+    "AMAPA": "AP",
+    "AMAZONAS": "AM",
+    "BAHIA": "BA",
+    "CEARA": "CE",
+    "DISTRITO FEDERAL": "DF",
+    "ESPIRITO SANTO": "ES",
+    "GOIAS": "GO",
+    "MARANHAO": "MA",
+    "MATO GROSSO": "MT",
+    "MATO GROSSO DO SUL": "MS",
+    "MINAS GERAIS": "MG",
+    "PARA": "PA",
+    "PARAIBA": "PB",
+    "PARANA": "PR",
+    "PERNAMBUCO": "PE",
+    "PIAUI": "PI",
+    "RIO DE JANEIRO": "RJ",
+    "RIO GRANDE DO NORTE": "RN",
+    "RIO GRANDE DO SUL": "RS",
+    "RONDONIA": "RO",
+    "RORAIMA": "RR",
+    "SANTA CATARINA": "SC",
+    "SAO PAULO": "SP",
+    "SERGIPE": "SE",
+    "TOCANTINS": "TO",
+}
+
+
+def normalizar_texto(texto):
+    texto = unicodedata.normalize("NFKD", texto)
+    return "".join(
+        caractere for caractere in texto
+        if not unicodedata.combining(caractere)
+    ).upper()
+
+
+def identificar_dados_pasta(caminho, empresas):
+    partes = Path(caminho).parts
+    if len(partes) < 5 or normalizar_texto(partes[-2]) != "DOCUMENTOS":
+        return None
+
+    pasta_empresa, nome_estado, nome_municipio = partes[-5:-2]
+    empresa_normalizada = normalizar_texto(pasta_empresa)
+    empresas_encontradas = sorted(
+        (
+            empresa for empresa in empresas
+            if normalizar_texto(empresa) in empresa_normalizada
+        ),
+        key=lambda empresa: len(normalizar_texto(empresa)),
+        reverse=True,
+    )
+
+    return {
+        "municipio": nome_municipio,
+        "uf": ESTADOS_BR.get(normalizar_texto(nome_estado)),
+        "empresa": empresas_encontradas[0] if empresas_encontradas else None,
+    }
+
 
 class MainWindow(QMainWindow):
 
@@ -160,9 +224,37 @@ class MainWindow(QMainWindow):
             self.pasta_municipio = str(Path(pasta))
             self.input_pasta.setText(self.pasta_municipio)
 
+            self.preencher_dados_pela_pasta(self.pasta_municipio)
             self.Renomer.set_pasta_municipio(self.pasta_municipio)
             self.Anexer.set_pasta_municipio(self.pasta_municipio)
             self.atualizar_dados_integracao()
+
+    def preencher_dados_pela_pasta(self, caminho):
+        empresas = [
+            self.combo_empresa.itemText(indice)
+            for indice in range(self.combo_empresa.count())
+        ]
+        dados = identificar_dados_pasta(caminho, empresas)
+        if dados is None:
+            return
+
+        sinais_municipio = self.input_municipio.blockSignals(True)
+        sinais_uf = self.combo_uf.blockSignals(True)
+        sinais_empresa = self.combo_empresa.blockSignals(True)
+        try:
+            self.input_municipio.setText(dados["municipio"])
+            self.combo_uf.setCurrentIndex(
+                self.combo_uf.findText(dados["uf"])
+                if dados["uf"] else -1
+            )
+            self.combo_empresa.setCurrentIndex(
+                self.combo_empresa.findText(dados["empresa"])
+                if dados["empresa"] else -1
+            )
+        finally:
+            self.input_municipio.blockSignals(sinais_municipio)
+            self.combo_uf.blockSignals(sinais_uf)
+            self.combo_empresa.blockSignals(sinais_empresa)
 
     def atualizar_dados_integracao(self):
         self.nome_municipio = self.input_municipio.text().strip()

@@ -1,0 +1,118 @@
+Registro-2026-03-18
+
+Hoje vai ser legal, apesar da chuva.
+Estou com um ideia de automação para o meu diário de estágio.
+Acho que consigo implementar rapidinho.
+Na verdade seria uma ideia de automação para começo de expediente, eu quero unificar todo o processo inicial de quando eu chego para uma simples ação.
+Não quero fazer isso duplicável, ou em outras palavras, quero que seja algo só meu.
+Eu estou organizando meus dias de trabalho no momento em dar atenção as meus municípios e programar o sistema de automação da empresa.
+A forma como eu começo o dia é simples, ativo meu pomodoro, abro o diário de estágio, e ai dou atenção a outras coisas.
+Quero começar só pela automação da parte de diário de estágio.
+
+"Eu possuo um diário de estágio que todo dia eu faço uma nova entrada e nela eu anoto alguns pensamentos algumas informações importantes, entre outras coisas; é uma ferramenta de trabalho que me ajuda a organizar principalmente os pensamentos, e surpreendentemente eu estou tendo uma frequência incrível nela. Quero tornar ela mais fácil de usar, quero um executável que me poupe do trabalho de criar uma cópia e renomear ela. a forma como eu vou organizar agora vai ser ter uma pasta toda para ele, e subpastas por mês, cada pasta vai ter uma entrada de texto por dia e um compilado geral que junta todas as entradas. Fora das subpastas vai ter um documento geral que compila todas as entradas de todos os meses. o executável deve: criar um novo documento de texto que será a entrada do dia, além disso ele deve atualizar os compilados tanto o mensal como o geral. Cada entrada deve ter um template. Antes disso tudo eu vou precisar de um script que organize os que eu já tenho."
+
+Esse prompt aqui vai ser pra fazer o código que organiza as entradas que eu já tenho.
+"Eu preciso de um código que organize uma serie de documentos de texto que eu uso como diário de estágio. Esse código deve pegar um documento de texto e dividir ele em outros documentos de texto de acordo com a data. ao longo desse documento de texto haverão divisões marcadas por datas da seguinte forma "XX/XX", assim  tudo que estiver entre duas datas corresponde a um dia, e o código deverá fazer um documento para cada dia. a forma como ele deve nomear esse documento é "Registro - {Data}", o Começo do conteúdo de cada documento deve ser iniciado da mesma maneira com a adesão do dia da semana correspondente."
+
+Vamos melhorar esse prompt:
+"Eu preciso de um código que seja capaz de executar o seguinte:
+1. Receber um documento de texto no endereço: "C:\Users\Usuário 1\Documents\Arthur Castro\Diário de Estágio\DIário.txt"
+2. Dividir o texto desse documento usando o marcador "XXXYYY " como delimitador de inicio e fim.
+3. Criar um novo documento de texto usando cada divisão feita.
+4. Nomear cada arquivo criado usando a data que aparece logo após o Marcador "XXXYYY ", da seguinte forma: "Registro-{ano}/{mes}/{dia}
+5. Fazer com que antes do conteúdo de cada documento o nome dele apareça
+6. Salva todos os documento na pasta de endereço: "C:\Users\Usuário 1\Documents\Arthur Castro\Diário"
+
+Agora os registros estão organizados, o que me falta é pensar como vai ser a dinâmica da automação.
+1. Criação de registro diário rápida
+2. Atualização e criação dos compilados de Registro
+
+Prompt para o que cria o registro do dia:
+"Preciso de um código capaz de executar o seguinte:
+1. Criar um documento de texto e nomeá-lo da seguinte maneira: Registro-{ano}-{mês)-{dia}
+2. O conteúdo do documento deve ser o mesmo do nome dele
+3. o Documento deve ser criado em uma pasta de acordo com a sua data: Pasta principal (onde está o código) > pasta ano (XXXX) > pasta mês ({XX}-{mes})
+4. o endereço da pasta principal é: "C:\Users\Usuário 1\Documents\Arthur Castro\Diário"
+5. Caso não exista a pasta de mês ou de ano referente a data de criação do documento o código deve criar a mesma seguindo o padrão do item 3
+6. Ao finalizar a criação do documento o código deve abrir o mesmo no bloco de notas do Windows para que o usuário possa começar a fazer os registros imediatamente."
+
+Prompt para fazer com que o código anterior também atualize os compilados
+"Eu preciso que o código anterior também seja capaz de executar o seguinte:
+1. Criar ou atualizar, em caso de já existirem, documentos de texto que sejam uma combinação de todos os documentos de texto de cada pasta tanto de mês quanto de ano.
+2. Salve os documentos compilados em suas respectivas pastas. 
+3. Nomeie os documentos da seguinte maneira: "Compilado-{ano}/{mes}" ou "Compilado{ano}", a depender se o compilado será de mês ou de ano.
+4. Ignorar os arquivos de compilados na hora de atualizar, já que a ideia é combinar todos os registros de um mês/ano."
+
+Correção:
+Faça a seguinte correção: o código deve criar um compilado para cada mês em cada pasta de mês de cada ano, assim como criar um compilado de cada ano em cada pasta de ano. cada compilado de mês corresponde a juntar todos os registros do mês, e cada compilado de ano corresponde a juntar todos os compilados de mês
+
+Gerar executável:
+"Preciso agora gerar um executável desse script para tornar mais fácil e prático a sua utilização"
+
+Pronto agora eu consegui finalizar a  automação de diário de estágio.
+
+====================================================================================================
+
+Atualizando planilhas de acompanhamento e afins
+
+Como eu gastei mais tempo do que eu esperava nisso eu vou deixar o resto do dia pra ficar tomando de conta dos meu municípios.
+Antes de começar isso porém, vou pensar aqui no que fazer antes de fazer para ver se há alguma coisa que eu possa fazer pra melhorar
+A melhor palavra aqui seria monitorar, a situação dos municípios eu tenho que ir nas planilhas de cada uma, no caso são duas já que dois municípios estão sobre a tutela da Inovve e outro restante está sob a tutela da Abel Gomes, então eu já tenho a primeira coisa a ser feita.
+Lembrei aqui que eu não preciso mais acessar as planilhas pelo navegador agora que eu entrei com a conta de estagiário no OneDrive, então eu posso criar atalhos para essas planilhas, na minha pasta pessoal, e também por a planilha de acompanhamento de tarefas.
+O que eu faço em seguida logo após abrir as planilhas é ver como está a situação das reclamações e requerimentos, porém eu tenho que ter a noção que isso não é um atividade que eu vou ter costumeiramente, é mais algo que eu estou fazendo agora pois eu ainda não sei como estão elas de cor, a atividade que eu mais vou fazer nessas planilhas não é consulta, é registro.
+Cada município vai ter teses que podem ou não estar em andamento, o ideal aqui seria a planilha estar 100% atualizada e eu apenas escolher qual tese ainda em andamento dar progresso, afinal, querermos que todas estejam atualizadas. Dito isso meu foco tem que ser agora, de atualizar as planilhas em relação as cidades, pois assim que eu terminar isso, todo o trabalho referente a elas vai ser a dar progressos as teses.
+Vou fazer aqui meu parecer sobre a situação de cada município.
+
+Pinhão - SE - Abel Cunha - Energisa
+
+vamos ver como está a situação de Pinhão frente a esse requerimentos:
+A data de protocolo é do dia 30 de Março do ano passado, apesar disso não possui nenhum numero de protocolo, na verdade nenhum dos requerimentos (e todos possuem a mesma data de protocolo), não possuem numero de protocolo, e ainda por cima alguns tem uma data de retorno de só 7 dias de diferença.
+Seguindo isso vamos para o segundo nível, já que todos os requerimentos ficaram sem resposta pelo atendimento da concessionária.
+Só o Requerimento 001 não foi pra ouvidoria da concessionaria o que quer dizer que ele foi deferido no primeiro nível, dessa forma deve ter alguma resposta que confirme isso no e-mail.
+O restante parece ter sido respondido pela ouvidoria da concessionária, com atenção ao 003 que foi respondido parcialmente, mas sem encaminhamento para o nível 3.
+Pelo que eu entendi a situação dos requerimentos é:
+
+001 - Respondido no 1° nível
+002 - Respondido no 2° nível
+003 - Respondido (parcialmente) no 2° nível
+004 - Respondido no 2° nível
+005 - Respondido no 2° nível
+006 - Respondido no 2° nível
+007 - Respondido no 2° nível
+
+Acho estranho que na planilha a tese do requerimento 007 é igual a do 001, eu quero crer que foi simplesmente esquecimento de mudar, mas para ter certeza eu tenho que verificar se houve realmente resposta, até o momento eu estava conferindo as resposta apenas no e-mail, porém como alguma vieram do nível 2, eu vou ter que ver como eu consigo ver as respostas do nível 2.
+
+Ao olhar aqui os e-mails, eu vi que realmente o requerimento 007 é o de inclusão na lista de e-mails, o que faz pensar se o 001 também foi enviado da mesma maneira e se o requerimento de indicadores de continuidade foi feito.
+Outra coisa estranha é que o documento de requerimento que está anexado ao e-mail não é o mesmo que está no drive, e não há um requerimento 007 no drive, outra coisa, quem fez esse requerimento foi o João, 4 meses depois dos demais, minha teoria é que esse município foi meio deixado de lado após ficarmos sem respostas, e só foi dado atenção 4 meses depois, enfim, diante disso tudo o que eu posso tirar de fatos.
+
+- Parar de correlacionar números definidos para os tipos de requerimento, dito isso eu vou corrigir a lista que eu fiz deles
+- O requerimento de Inclusão do E-mail foi feito.
+
+Esclarecimento do João
+- Os requerimentos do 001 o 006 foram feitos quando ainda não havia a divisão de e-mails então provavelmente eles foram feitos no outro e-mail. o que explica o fato de eu não achar nada sobre o município no e-mail.
+- Eu estava errado, nos temos 9 requerimentos
+- Utilizar a nomenclatura PETIÇÂO no lugar de REQUERIMENTO quando fazer em nome da Abel
+
+Checklist Monitoramento:
+1. Abrir Planilhas de acompanhamento de teses. - Criar atalhos
+
+LISTA DE REQUERIMENTOS
+-Inclusão na lista de e-mails
+-Solicitação de histórico B4A
+-Solicitação de QIP
+-Levantamento cadastrão IP
+-Dados CIP
+-Relatório de dívidas
+-Indicadores de continuidade
+-Taxa de CIP
+-Relatório de TOI's pagos
+
+Consegui com o João os modelos de requerimento para municípios da Inovve e os modelos de petição para o Abel Cunha, e agora que eu descobri que os 6 primeiros requerimentos foram feitos no e-mail antigo eu fico mais situado.
+Criei uma pasta para a petição 007 que não tinha sido feito ainda, já com a resposta do E-mail.
+Identifiquei aqui minha maior fraqueza, leitura de e-mail. É algo que deveria ser simples mas é muito desgastante, principalmente na posição que eu estou.
+
+Por hora eu estou cansado de mexer nos documentos dos municípios então vou focar agora nos códigos das automações, ontem eu me embananei muito na questão da tabela de histórico do consumo, então vamos pelo menos limpar a bagunça que eu fiz.
+
+Ontem enquanto eu fazia a formatação da fatura eu deixei programação da tabela de tributos, ela ficou bonitinha conforme o formato dos texters da ENEL, eu estou indo pra de histórico de faturamento, e ela tem um problema, ela da apenas os meses e os dias de faturamento, ela não da o faturamento dos meses, nem sequer o tipo de faturamento. essa parte eu vou ter que adicionar depois, a questão é que por um lado, se eu voou ter que adicionar depois de qualquer maneira eu posso simplesmente formatar a tabela do jeito que ela está e adicionar depois os dados, porém já fica a dúvida de como eu vou conseguir eles, o faturado em si eu já tenho uma ideia, que é calcular os tamanhos das colunas, e fazer uma proporção igualando o valor da primeira com o valor que estiver informado na fatura, já o tipo de faturamento eu só consigo saber com certeza o do mês atual, vou me preocupar em conseguir pelo menos isso, mas quando eu por faturas de meses diferentes na planilha analaiser, posso listar elas em ordem cronológica e completar o restante dos dados.
+
+Consegui fazer a formatação da tabela de histórico de consumo, e acabei descobrindo que ela tem si os valores faturados, fica só faltando descobri o tipo de faturamento

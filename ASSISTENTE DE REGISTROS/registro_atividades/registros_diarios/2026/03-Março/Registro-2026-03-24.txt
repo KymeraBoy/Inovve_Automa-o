@@ -1,0 +1,61 @@
+Registro-2026-03-24
+
+Hoje a parte do dia que eu dedico a cuidar das pendências dos municípios vai ser realmente dedicada a cuidar das pendências e não me atualizar delas, a meta hoje é deixar todas elas sem pendências.
+
+Vamos listar aqui quais as pendências:
+
+Bom Jardim
+
+# REQ 007 - Solicitação de informação de indicadores de qualidade (DIC, FIC e DMIC)
+	Situação: A resposta da concessionária é que a conta contrato da IP estimada da prefeitura está suspensa desde 2022.
+	O que fazer: (Contestar exigindo os dados de antes de 2022, já que pedimos os dados do período dos últimos 107 meses)
+# REC 004 - Enquadramento IP
+	Situação: Indeferido com a justificativa de que as cargas não são exclusivamente de iluminação
+	O que fazer: (Contestar exigindo a descrição das cargas)
+# REC 005 - Enquadramento IP
+	Situação: A concessionária respondeu que a unidade consumidora não está com fornecimento ativo
+	O que fazer: (Exigir os dados históricos, quando ela deixou de ter fornecimento ativo)
+	Verificar o consumo e ver se vale a pena
+# REC 006 - Enquadramento IP
+	Situação: Indeferido com a justificativa de que as cargas não são exclusivamente de iluminação
+	O que fazer: (Contestar exigindo a descrição das cargas)
+# REC 007 - Enquadramento IP
+	Situação: Indeferido com a justificativa de que as cargas não são exclusivamente de iluminação
+	O que fazer: (Contestar exigindo a descrição das cargas)
+# REC 008, 009, 010 e 011
+	Situação: Sem resposta e com prazo de espera ultrapassado
+	O que fazer: (Passar para a ouvidoria)
+
+Buriti dos Lopes
+
+# REQ 005 - Relatório de divídas
+	Situação: Sem resposta
+	O que fazer: (Passar pra próxima instância)
+REC 001 - Enquadramento IP
+	Situação: Foi indeferido dizendo que há cargas não exclusivamente de iluminação conectadasa UC, porém as comprovações não foram anexadas
+	O que fazer: (Cobrar as Provas)
+REC 002 - Enquadramento IP
+	O que fazer: Solicitar memorial de calculo, e oficio do fim das tomadas
+
+
+Pinhão
+
+REC 002 - Passar para a próxima instância
+
+
+Analise de fatura
+1. Consumo atípico - quando no histórico de consumo um valor destoa muito dos demais, isso pode ser erro da concessionária - Identificar picos no histórico de consumo
+2. Faturamento por média - Identificar quando houver mais de 3 faturamentos por média seguidos
+3. Enquadramento - analisar qual o destino e função da uc e verificar se ela pode ser enquadrada como IP ou SAE
+4. IR - a partir de março de 2022 todas as faturas devemm apresentar esse desconto
+
+Vamos pensar aqui.
+Preciso analisar um monte de faturas, vou focar logo em verificar o IR, já que ele é uma atividade isolada na palnilha de acompanhamento de tarefas, e depois que ele é simples, 
+Eu tenho que pegar a fatura individual e na tabela de descrição do faturamento eu tenho que verificar se o IR está presente
+Nas da Neoenergia que é a concessionaria de Bom Jardim, que estamos resposnavei agora, fica fácil, as fauras tem 3 tipos de páigna, agrupada, individual frente e verso
+
+2022 15 tem IP estimada
+
+
+
+

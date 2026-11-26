@@ -1,0 +1,73 @@
+{
+  "versao": 1,
+  "itens": [
+    {
+      "municipio": "Gurinhém",
+      "tipo_tese": "RECLAMAÇÃO",
+      "subtipo_tese": "TAXA ADMINISTRATIVA DA CIP",
+      "numero": 39,
+      "ano": "2026",
+      "uc": "577552",
+      "omitir_legitimidade": false,
+      "lampadas": {
+        "FL": false,
+        "PL": false,
+        "HL": false,
+        "IN": false,
+        "ID": false,
+        "LD": false,
+        "MS": false,
+        "MM": false,
+        "VM": false,
+        "VS": false,
+        "VP": false,
+        "ME": false
+      },
+      "mes_qip": "",
+      "ano_qip": "",
+      "faturamento_mes": "",
+      "caminho_tabela_vapor": "",
+      "caminho_tabela_fluorescente": "",
+      "destinatario_aes": "",
+      "comunidade_aes": "",
+      "caminho_print_aes": "",
+      "bem_publico_ip": "",
+      "destinatario_ip": "",
+      "caminho_print_ip": ""
+    },
+    {
+      "municipio": "São José da Lagoa Tapada",
+      "tipo_tese": "RECLAMAÇÃO",
+      "subtipo_tese": "TAXA ADMINISTRATIVA DA CIP",
+      "numero": 2,
+      "ano": "2026",
+      "uc": "532226-8",
+      "omitir_legitimidade": false,
+      "lampadas": {
+        "FL": false,
+        "PL": false,
+        "HL": false,
+        "IN": false,
+        "ID": false,
+        "LD": false,
+        "MS": false,
+        "MM": false,
+        "VM": false,
+        "VS": false,
+        "VP": false,
+        "ME": false
+      },
+      "mes_qip": "",
+      "ano_qip": "",
+      "faturamento_mes": "",
+      "caminho_tabela_vapor": "",
+      "caminho_tabela_fluorescente": "",
+      "destinatario_aes": "",
+      "comunidade_aes": "",
+      "caminho_print_aes": "",
+      "bem_publico_ip": "",
+      "destinatario_ip": "",
+      "caminho_print_ip": ""
+    }
+  ]
+}

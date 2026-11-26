@@ -1,0 +1,43 @@
+Registro-2026-03-27
+Hoje eu termino essas analises, se bem que agora que eu parei pra pensar são 3 analises e eu não terminei nenhuma, mas vai dar certo, vamos continuar de onde paramos ontem. analise de consumos atípico, eu preciso saber quais faturas de qual mês possuem o consumo "fora da curva", ainda não defini o que vai ser esse fora da curva.
+Pronto, consegui organizar os veotres um para cada UC, agora eu tenho que pensar qual a melhor maneira de entregar o resultado que eu quero.
+Eu tenho 164 UCs
+cada uma vai ter uma média de consumo considerando todos os meses, o ideal é usar essa média como 
+
+Prompt para análise:
+Eu quero fazer uma analsie desse vetor, que consiste em:
+- calcular a média dos valores de cada mês,
+- comparar cada valor com a média
+- identificar se algum valor do vetor ultrapassa a média, e se o valor de ultrapassagem é maior que 1000
+
+Vamos lá, obtive um bom resultado agora, consegui pelo menos um bom valor para reclamar, o problema é que eu fiz essa análise da forma que eu não queria fazer, dedicada exclusivamente e de forma improvisada fora do fluxo, tanto é que eu fiz tudo dentro do código do Texter porém com o resultado final é exatamente o que eu quero que tenha na tabela do analaiser, então meio que eu fiz a evolução dele já, só falta organizar e aplicar a ele.
+
+Pronto a partir daqui eu consegui fazer toda a analise de consumo atípico de 3 anos pra esse município, e ficou assim
+
+UC	Mês/Ano	Valor	Próximo	Média		
+406991 	SET24	7571	4184	514
+414355	OUT24	30336	11885	9709,74
+419023	JUN22	5205	3067	1660,22
+
+O próximo é o por média, e felizmente os dados que eu coletei já me servem.
+Infelizmente em 3 anos eu só encontrei 5 valores de faturamento por média.
+
+Vamos para a última analise que é enquadramento.
+
+Vamos para as coordenadas
+Novo
+dist horz	5	14,165
+dist vert	24,98	70,76834
+larg		68,96	195,36368
+altu		23,03	65,24399
+
+Velho
+
+
+Custo de disponibilidade
+
+Só pra Ip em geral
+tá dividid em categorias (mono bi e tri)
+Quando a Ip consome menos que o mínimo mensalmente,
+se uma ip consome 15 , ela vai pagar 30 9que nesse exemplo é o minimop)
+mas isso não deve acontecer pra IP, ela deve pagar só os 15

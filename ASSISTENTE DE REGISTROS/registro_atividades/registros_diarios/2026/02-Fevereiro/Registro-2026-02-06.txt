@@ -1,0 +1,3 @@
+Registro-2026-02-06
+
+Continuando de onde parei ontem hoje quero fazer as coisas mais devagar para não acabar no final do expediente com a cabeça saindo fumaça, vamos de levinho e bonitinho, quero terminar de fazer a limpeza de informações das planilhas, hoje o foco foi em refinar a planilha e não o texto, posso considerar o código que gera o texto concluído, e toda a parte que resta é refinar a planilha, isso é um pouco mais difícil em alguns sentidos mas mais fácil em outros, mas o fato é que demora bem mais do que editar apenas o texto, emfim, eu pretendo terminar essa versão e dpois elaborar uma focada apenas em texto prar reduzir a velocidade de processamento.

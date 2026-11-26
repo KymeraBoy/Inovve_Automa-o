@@ -1,0 +1,62 @@
+Registro-2026-04-16
+
+Hoje eu vou ficar 3 horas a mais, não estou nem um pouco afim de fritar meus neurônios, vou seguir o meu pomodoro bem direitinho, aproveitar o tempo extra que eu vou ficar para me organizar e pegar o fluxo. Vou começar isso fazendo uma geral nos meus arquivos. Certo agora meus arquivos estão um pouco mais organizados.
+Eu tive uma ideia quando ontem para um problema que eu tenho que é ficar me esquecendo algumas particularidades das minhas atividades, por sorte eu escrevo sobre elas, o problema é a consulta e organização, a ideia aqui é uma AI que possa usar como referência os arquivos do meu diário, além de usar a internet, vou fazer um prompt para saber se tem.
+
+Promt - Ferramenta AI de consulta
+
+Chat eu estágio em uma empresa que faz consultoria para prefeituras e escrevo um diário de trabalho, que cvontem diversas informações que eu anoto para revisitar depois, o problema é que a forma como eu faço isso da muito trabalho, quero saber se existe alguma forma de usar uma AI para usar como consulta, sendo que essa AI usa minhas anotações e a própria internet como referência. 
+
+Não foi gerado nenhuma novidade, a partir de hoje eu vou começar a usar o notebook LM como ferramenta de trabalho para consultar minhas anotações e outros documentos também. Essa primeira parte do meu dia está sendo focada mais em organização, 
+
+
+A primeira atividade que eu vou fazer hoje vai ser uma análise, no caso análise de QIP de Lucena, eu preciso ver se o valor de faturamento do QIP coincide com o das faturas. eu aproveitei minha pausa de pomodoro para pensar no processo e uma coisa que eu tenho que definir é a melhor organização para as pastas de municípios, já que eu estou responsável por elas e não tem nenhuma regra ou protocolo para como eu tenho que organizar elas eu vou fazer da forma  que eu achar melhor, eu posso começar apenas com uma cidade e depois eu aplico a todas as que eu for manipulando, para fazer a analise do QIP eu tenho que ir na pasta da HLA dos municípios de fora do Ceará que a empresa que toma de conta de Lucena, em seguida eu tenho que ir na pasta do estado da Paraíba, que é onde fica Lucena, sendo que a HLA além do Ceará toma de conta de municípios de mais dois estados, Paraíba e Mato Grosso do Sul, dentro da pasta de Lucena eu tenho que ir atras do QIP e das faturas, os QIPs apresentam uma formatação que varia dependendo da concessionária e do estado, e é importante eu começar a entender os elementos dela pois assim eu vou ser capaz de dizer quando um QIP é suficiente para analise ou não, me tornando apto a dizer se um requerimento de QIP foi respondido por completo ou parcialmente, já as faturas eu vou precisa do histórico de faturamento da IP estimada, felizmente meu código já é capaz de gerar isso.
+
+Eu preciso da seguinte automação, é besteira mas vai me poupar bastante tempo, sempre que eu começo uma atividade eu tenho que registrar o horário na planilha de acompanhamento de tarefas, e isso apesar de ser pequeno, é repetido bastante ao longo do dia então no final das contas consome bastante não só do meu tempo mas também me causa um cansaço mentalç, eu quero uma forma simples de registrar na planilha a data e horário atual, e eu quero que seja feito com o mínimo de comando possível, quero que seja selecionar a uma célula e apertar um botão, existe alguma forma de fazer isso no Excel?
+
+Que maravilha, conseguir fazer a automação acontecer, agora toda vez que eu for inserir o horário de inicio e fim de um atividade eu posso usar o atalho "ctrl + shift + T" para registrar na célula selecionada. Enfim de volta a análise de QIP, um coisa aqui que eu percebi é que a atividade junta tanto a analise de perda nos reatores quanto a de QIPxFatura que é a análise em que eu tenho que comparar os valores de faturamento de ambos documentos, Vou fazer essa separação.
+
+Na questão de organização eu já me deparo com uma dúvida onde deve estar os documentos de QIP, na pasta de documento ou na pasta de requerimentos junto com o requerimento de aolicitação de QIP, vamos decidir isso agora.
+
+Prompt - Organização das pastas de município
+
+Chat como eu já falei estou estagiando em um empresa que presta consultoria para prefeituras no ramo de energia elétrica, e algo que eu estou querendo trabalhar agora é a organização das pastas dedicadas a cada município, atualmente elas estão compostas de 3 partes principias, os documentos, os requerimentos e as reclamações, a questão é qual seria a melhor maneira de organizar essas subpastas, alguns tipos de arquivos que trabalhamos com frequência são faturas, contratos, e-mails, as reclamações e requerimentos também são PDFs , os emaisl de resposta e comunicação também são salvos em pdf, docs em word, e muito em breve documentos em látex também (apesar de no momento ainda não termos nenhum), quero que você elabore uma forma de organizar esses tipos de documento, algumas dúvidas que eu tenho por exemplo são em onde colocar os documentos de resposta dos requerimentos, como dados de QIPS e memoriais de calculo de respostas de reclamações, histórico de consumos de resposta de requerimentos etc.
+
+Apesar de eu achar que essa preocupação é válida, a forma como eu estou tentando resolver não, vai ser algo mais fazendo e melhorando do que parar pra pensar e aplicar.
+
+Quando eu fui ver as possíveis pastas que poderiam conter o QIP (paste de QIP em documentos e a pasta do requerimento 004_2026) ambas possuíam arquivos porém diferentes. a que melhor se enquadra no que e necessito para análise é o conteúdo da pasta do requerimento, ela possui diversos documentos cada um de um mês, a analise vai ser a comparação desses valores totais com os da fatura.
+
+Eu quero transformar esses documentos PDFs em uma planilha organizada, para isso eu vou usar o Poppler pra extrair o texto
+
+Fazer relatório de pagamento, sempre quando chega comprovante de pagamento temos que fazer esse relatório, se for um valor muito baixo nos podemos esperar juntar uns maiores para fazer o relatório em conjunto.
+Certo eu fui parado das minhas atividades para executar a elaboração do relatório de pagamento referente a um recibo recebido ontem da cidade de Catolé da Rocha - PB, vai ser a primeira que realizo esse tipo de atividade, não parece ser difícil e eu não quero encarar como se fosse também, o único alerta que tive foi referente a deixar claro que o pagamento foi feito em duas instâncias e atual já é a segunda, além disso o outro cuidado que eu tenho que tomar é o de preencher corretamente as datas, e logo após atualizar a planilha de acompanhamento.
+
+Fui questionado quanto a minha planilha, então vou verificar aqui o que eu fiz cada dia, aqueles que não tem nenhuma atividade eu vou verificar.
+
+10/04
+07/04
+03/04 - Feriado
+
+Voltei a fazer a analise de QIP x Fatura e isso tá começando a me tirar do sério, mas eu vou conseguir fazer isso, vamos lá eu to tendo diversos problemas com o Excel, e com a extração de informações.
+
+Referente às análises do município de Lucena, informo que a amostragem atual de faturas é insuficiente para uma verificação de QIP versus Faturamento aproveitável, evidenciando-se ainda uma inconsistência onde todos os valores analisados apresentaram diferença negativa, contrariando a expectativa de valores de QIP menores que os faturados. Quanto à análise de perdas no reator, a tarefa já foi executada pelo João, restando apenas o aguardo do documento assinado para a formalização da reclamação. No que tange à análise da Resolução 2590, embora os QIPs omitam a carga horária, realizei o cálculo reverso para extrair o tempo de utilização e identifiquei um resultado atípico de 10,71 horas diárias em alguns casos, valor que diverge das 11h29min estipuladas para a localidade; portanto, a investigação retornou ao estágio inicial, sendo imprescindível solicitar novos históricos à concessionária e contestar o requerimento de QIP devido à ausência da memória de cálculo referente às horas utilizadas.
+
+Uma coisa aqui que eu pensei é que existe um número limitado de análise a serem feitas em cada município, então eu posso fazer uma checklist pra saber quais foram feitas em cada município, sendo elas
+
+1. Consumo Atípico: Identifica quando o consumo de um mês destoa significativamente da média histórica ou da curva de consumo da Unidade Consumidora (UC), o que pode indicar erro de medição da concessionária
+2. Faturamento por Média: Verifica se houve cobrança baseada na média de consumo por mais de três meses consecutivos, prática que é proibida por lei
+3. Enquadramento (IP ou SAE): Analisa se Unidades Consumidoras que possuem função de Iluminação Pública (IP) ou Saneamento (SAE) estão indevidamente classificadas em outras categorias, como "Poder Público" ou "Serviço Público", visando a correção da tarifa
+4. Abatimento de IR (Imposto de Renda): Confere se as faturas apresentam o desconto obrigatório de IR, que deve ser aplicado em todas as faturas a partir de março de 2022
+5. QIP x Fatura: Consiste em comparar se os valores de consumo registrados no Quadro de Iluminação Pública (QIP) são idênticos aos valores de IP estimada informados na fatura. O objetivo é identificar cobranças indevidas quando o valor no QIP é menor que o faturado
+6. Análise da Norma 2590: Verifica se a concessionária atualizou o valor de horas para o cálculo do faturamento do QIP conforme a tabela específica para cada cidade, após a entrada em vigor da norma em junho de 2019
+7. Custo de Disponibilidade: Analisa casos em que Unidades de IP são cobradas pelo valor mínimo mensal (30, 50 ou 100 kWh para sistemas mono, bi ou trifásicos). Por norma, a IP deve pagar apenas o que foi efetivamente consumido, mesmo que o valor seja inferior ao mínimo de disponibilidade
+8. Perdas nos Reatores: Verificar se as perdas condizem com as perdas dos reatores segundo as normas técnias do mesmo.
+
+Bem eu finalizei as análises, foi custoso, demorado, mas deu bastante raciocínio, próxima atividade que eu vou fazer vai ser atualizar na planilha que é preciso contstar o requerimento de qip, pois ele ta bem ruim.
+
+Pronto o requerimento foi respondido dia 24/03/2026, dúvidas primeiro como elaborar o documento, segundo anexos, terceiro enviar como resposta o passar pra ouvidoria.
+Minhas respostas, Elaborar 100% baseado em outras coisas e não criar nada, segundo, copiar o anexos, terceiro, responder no o email de resposta do requerimento
+
+python -m PyInstaller --onefile --windowed integralaiser.py
+
+Pronto já ta dando meu horário eu vou só anotar o que ficou aqui pra fazer amanhã, tenho que fazer o relatório de recibo de pagamanto pra Malta (rec 007/2025), tentar novamente fazer a analise de fatura x QIP com o hiastorico de b4a que ai vai da certo, e passar  pra frente as reclamações de lucena de cobrança do memorial de calculo.

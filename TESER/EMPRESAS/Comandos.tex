@@ -1,0 +1,103 @@
+% \newcommand{\Citacao}[1]{%
+%     \begin{list}{}{%
+%         \setlength{\leftmargin}{4cm}%
+%         \setlength{\rightmargin}{0cm}%
+%         \setlength{\topsep}{\baselineskip}%
+%         \setlength{\partopsep}{0pt}%
+%         \setlength{\parsep}{0pt}%
+%         \setlength{\itemsep}{0pt}%
+%     }%
+%         \item[]%
+%         {\begingroup
+%             \scriptsize
+%             \setstretch{1}%
+%             \selectfont
+%             #1%
+%         \endgroup}%
+%     \end{list}%
+% }
+
+\newcommand{\Citacao}[1]{%
+    \begin{list}{}{%
+        \setlength{\leftmargin}{4cm}%
+        \setlength{\rightmargin}{0cm}%
+        \setlength{\topsep}{\baselineskip}%
+        \setlength{\partopsep}{0pt}%
+        \setlength{\parsep}{0pt}%
+        \setlength{\itemsep}{0pt}%
+    }%
+        \item[]%
+        {\begingroup
+            \scriptsize
+            \setstretch{1}%
+            \selectfont
+            \sloppy
+            #1%
+        \endgroup}%
+    \end{list}%
+}
+
+\newcommand{\UC}[2]{%
+  \if\relax\detokenize{#1}\relax
+    % Primeiro argumento vazio: não faz nada
+  \else
+    #2%
+  \fi
+}
+
+\newcommand{\TESE}[4]{%
+  \ifthenelse{\equal{#1}{RECLAMAÇÃO}}{#2}{%
+    \ifthenelse{\equal{#1}{REQUERIMENTO}}{#3}{%
+      \ifthenelse{\equal{#1}{OFÍCIO}}{#4}{}%
+    }%
+  }%
+}
+
+\newcounter{aditivo}
+
+\newcommand{\ADITIVOS}[1]{%
+  \def\valor{#1}%
+  \def\marcador{<<ADITIVOS>>}%
+  %
+  \ifx\valor\marcador
+  % <<ADITIVOS>> = 0, não gera nada
+  \else
+  \setcounter{aditivo}{0}%
+  \ifnum#1>0
+  \ADITIVOSGERAR{#1}%
+  \fi
+  \fi
+  }
+
+\newcommand{\ADITIVOSGERAR}[1]{%
+  \stepcounter{aditivo}%
+  \item Anexo \Roman{aditivo} - Aditivo \arabic{aditivo}%
+  \ifnum\value{aditivo}<#1
+  \ADITIVOSGERAR{#1}%
+  \fi
+}
+
+
+\ExplSyntaxOn
+
+\NewDocumentCommand{\VAPOR}{mm}
+  {
+    \tl_if_in:nnT { #1 } { vapor }
+      {
+        \item #2
+      }
+  }
+
+\ExplSyntaxOff
+
+\ExplSyntaxOn
+
+\NewDocumentCommand{\FLUORESCENTE}{mm}
+  {
+    \tl_if_in:nnT { #1 } { fluorescente }
+      {
+        \item #2
+      }
+  }
+
+\ExplSyntaxOff

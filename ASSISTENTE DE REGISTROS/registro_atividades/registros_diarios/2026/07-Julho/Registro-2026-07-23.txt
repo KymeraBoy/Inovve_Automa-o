@@ -1,0 +1,33 @@
+Registro-2026-07-23
+
+Garrafas de água: 0/2
+
+Leitura de e-mails
+
+autorização de restituição - força o município a assinar - pra depois a gente não pode reclamar, tem que analisar o memorial de cálculo antes
+
+Como resolver a questão da nomenclatura dos ofícios
+
+Contexto: Certo existem 3 tipos de documentos que eu tenho que administrar e organizar, Recçlamações (REC), Requerimentos (REQ), Oficios(OFI), os principais são recs e reqs, eles já estão mais consolidados, porém recentemente surgiu a necessidade de consolidar o tipo ofi por exigência externa, os ofi são derivados dos rec e dos req, ou seja sempre vão existir atrelados a apenas um deles, mas um req ou rec pode ter mais de um ofi atrelado, o sistemas que usamos atualmente para nomear os reqs e recs é da seguinte forma:
+
+[TIPO] [COD] [MUNICÍPIO] [TESE] [UC]
+
+[TIPO] Pode ser REC ou REQ
+
+[COD] é o número único para cada documento, ele é composto de uma numeração crescente de 3 dígitos que vai aumentando conforme novos documentos são feito, e o ano de elaboração do documento, por exemplo: 001/2025, 002/2025 , 001/2026
+
+[MUNICÍPIO] - É O NOME DO MUNICIPIO da qual a reclamação se origina
+
+[TESE] - É o objeto de debate do documento, ele varia bastante e geralmente é longo, como exemplo: Ausência Benefício Tarifário, Ausência de Atualização de Demanda, Ausência de Medição, Ausência de Retenção do Imposto de Renda, Ausência parcela DIC/2, Ausência parcela DIC/2 no TOI censo, Bandeira Tarifária TOI censo, CNR x Follow UP, Condominios TOI censo, Consumo Atípico
+
+[UC] é a unidade consumidora do municipioo foco da reclamação, ou objeto, é um parâmetro que as vezes não é necessário devido a natureza do documento.
+
+A questão aqui principal é como Nomear os tipo OFI, pois elas possuem [TESE] diferente das rec e req, possuem [COD] com mesmo formato das rec e req, são atreladas ao mesmo município das rec e req atreladas, quero um formato compacto que de pra identificar qual o ofi e qual a rec ou req que ele esta atrelado o município e tese, pensei em um exemplo assim
+
+[OFI] [001_026] [POMBAL] [REC] [014_2025] [TESE]
+
+Fazer as seguinte adições no fluxo de geração de OFI:
+- Perguntar qual o tipo de documento está originando o OFI, ou seja se é um REC ou um REQ - Ele deve ser salvo como [TIPO]
+- Perguntar qual o código do documento de origem, formato XXX_XXXX - Ele deve ser salvo como [COD]
+- Utilizar o conteúdo da função \tese{} do subtipo escolhido na pasta OFI e salva-lo como [TESE]
+- Montar o nome do documento da seguinte maneira: [OFI] [NUMERO DO DOCUMENTO]-[MUNICIPIO]-[TIPO]-[COD]-[TESE]

@@ -1,0 +1,403 @@
+Registro-2026-05-29
+
+Hoje vou fazer algumas analises para Ribeirão
+
+LISTA DE POSSIVEI RECLAMAÇÕES POR ENQUADRAMENTO
+3317754	12/2025	B3 PODER PUBLICO -MUNICIPAL	SEM_FORNECIMENTO	PREFEITURA MUNICIPAL DE RIBEIRAO G ESC CLOVIS LAPA R MATAD
+3321817	12/2025	B3 PODER PUBLICO -MUNICIPAL	SEM_FORNECIMENTO	PREFEITURA MUNICIPAL DE RIBEIRAO QUADRA E CAMPO SOCIETY
+3330001	12/2025	B3 PODER PUBLICO -MUNICIPAL	SEM_FORNECIMENTO	PREFEITURA MUNICIPAL DE RIBEIRAO LAVANDERIA
+7133320	12/2025	B3 PODER PUBLICO -MUNICIPAL	SEM_FORNECIMENTO	PREFEITURA MUNICIPAL DE RIBEIRAO CAMPO DE FUTEBOL
+7133382	12/2025	B3 PODER PUBLICO -MUNICIPAL	SEM_FORNECIMENTO	PREFEITURA MUNICIPAL DE RIBEIRAO GINASIO
+7133593	12/2025	B3 PODER PUBLICO -MUNICIPAL	SEM_FORNECIMENTO	PREFEITURA MUNICIPAL DE RIBEIRAO QUADRA ESPORTIVA
+8132662	12/2025	B3 PODER PUBLICO -MUNICIPAL	SEM_FORNECIMENTO	PREFEITURA MUNICIPAL DE RIBEIRAO CAMPO DE FUTEBOL
+9133801	12/2025	B3 PODER PUBLICO -MUNICIPAL	SEM_FORNECIMENTO	PREFEITURA MUNICIPAL DE RIBEIRAO MINI CAMPO
+
+
+
+
+
+
+PROMPT PARA AUTOMAÇÃO DE RENOMEAÇÃO DE DOCUMENTOS
+
+Crie um script profissional em Python para automação de renomeação de documentos contratuais municipais.
+
+OBJETIVO:
+O script deve renomear arquivos automaticamente na mesma pasta onde ele estiver localizado.
+
+FUNCIONAMENTO GERAL:
+
+* O script deve listar todos os arquivos da pasta atual.
+* O usuário deve selecionar um arquivo por vez.
+* O sistema deve funcionar por etapas guiadas.
+* Em vez de digitação livre, utilizar menus numerados e opções pré-cadastradas.
+* O objetivo é padronizar os nomes dos documentos de forma rápida, profissional e consistente.
+
+PADRÃO OFICIAL DE NOMENCLATURA:
+[ANO]*[MUNICIPIO]*[TIPO_DOCUMENTO]*[NUMERO]*[OBJETO]*[INFORMACOES_COMPLEMENTARES]*[STATUS]
+
+EXEMPLO:
+2026_FORTALEZA_CONTRATO_014_LICENCA_SOFTWARE_ASSINADO.pdf
+
+OUTRO EXEMPLO:
+2026_FORTALEZA_KIT_PREF_JOAO_SILVA_MANDATO_2025-2028_CONTRATO_014.pdf
+
+REGRAS:
+
+* Utilizar apenas letras maiúsculas;
+* Remover acentos automaticamente;
+* Remover caracteres especiais;
+* Substituir espaços por underscore "_";
+* Utilizar extensão original do arquivo;
+* Evitar nomes duplicados;
+* Caso exista nome igual, adicionar "_REV01", "_REV02", etc;
+* Exibir preview do nome antes de confirmar;
+* Confirmar antes de renomear;
+* Criar log TXT ou CSV com:
+
+  * nome antigo
+  * nome novo
+  * data e hora da alteração
+
+TIPOS DE DOCUMENTO (menu numerado):
+1 - CONTRATO
+2 - ADITIVO
+3 - REL_ASSIN
+4 - EXTRATO
+5 - KIT_PREF
+6 - PROCURACAO
+7 - OFICIO
+8 - ATA
+9 - PARECER
+10 - TERMO_RECISAO
+11 - EMPENHO
+12 - ORDEM_SERVICO
+
+STATUS DISPONÍVEIS:
+1 - RASCUNHO
+2 - REV01
+3 - REV02
+4 - FINAL
+5 - ASSINADO
+6 - PUBLICADO
+7 - DIGITALIZADO
+8 - ARQUIVADO
+
+CAMPOS PERSONALIZADOS POR TIPO:
+
+SE FOR CONTRATO:
+
+* Número do contrato
+* Objeto
+* Ano
+* Município
+* Status
+
+SE FOR ADITIVO:
+
+* Número do aditivo
+* Número do contrato principal
+* Tipo do aditivo:
+
+  * PRAZO
+  * VALOR
+  * SUPRESSAO
+  * REAJUSTE
+  * PRORROGACAO
+* Ano
+* Status
+
+SE FOR REL_ASSIN:
+
+* Documento relacionado
+* Número do contrato/aditivo
+* Ano
+
+SE FOR EXTRATO:
+
+* Tipo do documento publicado:
+
+  * CONTRATO
+  * ADITIVO
+  * PROCURACAO
+* Número relacionado
+* Status PUBLICADO automático
+
+SE FOR KIT_PREF:
+
+* Nome do prefeito
+* Município
+* Mandato:
+
+  * 2021-2024
+  * 2025-2028
+* Número do contrato de prestação de serviço
+* Ano
+
+SE FOR PROCURACAO:
+
+* Nome da pessoa
+* Função/cargo
+* Município
+* Ano
+* Status
+
+FUNCIONALIDADES IMPORTANTES:
+
+* Interface de terminal organizada e bonita;
+* Utilizar cores no terminal;
+* Mostrar barra de progresso;
+* Permitir voltar etapa;
+* Permitir pular arquivos;
+* Permitir renomear em lote;
+* Detectar automaticamente PDFs, DOCX e imagens;
+* Mostrar quantidade de arquivos restantes;
+* Possuir modo "somente visualização";
+* Possuir modo "renomear automático" baseado em regras;
+* Salvar preferências do usuário em arquivo JSON;
+* Permitir cadastrar municípios fixos;
+* Permitir cadastrar objetos recorrentes;
+* Permitir histórico de contratos utilizados recentemente.
+
+MUNICÍPIOS CADASTRÁVEIS:
+O sistema deve permitir manter uma lista fixa de municípios para seleção rápida.
+
+OBJETOS RECORRENTES:
+O sistema deve permitir cadastrar objetos mais usados, como:
+
+* LICENCA_SOFTWARE
+* CONSULTORIA
+* SISTEMA_SAUDE
+* FOLHA_PAGAMENTO
+* GESTAO_DOCUMENTAL
+* PORTAL_TRANSPARENCIA
+
+ESTRUTURA TÉCNICA:
+
+* Utilizar Python 3;
+* Interface CLI profissional;
+* Modularizado;
+* Utilizar:
+
+  * os
+  * pathlib
+  * rich
+  * unidecode
+  * json
+  * csv
+  * datetime
+* Código limpo e bem comentado;
+* Fácil manutenção futura.
+
+FUNCIONALIDADE EXTRA IMPORTANTE:
+Criar um modo "renomeação inteligente" onde o sistema sugira automaticamente nomes com base:
+
+* no nome original do arquivo;
+* em palavras-chave;
+* no tipo documental selecionado.
+
+EXEMPLO:
+Arquivo original:
+"contrato assinado prefeitura.pdf"
+
+Sugestão:
+2026_FORTALEZA_CONTRATO_014_LICENCA_SOFTWARE_ASSINADO.pdf
+
+OBJETIVO FINAL:
+Criar um sistema rápido, seguro, padronizado e profissional para gestão documental contratual municipal.
+
+
+
+ADICIONE AO SISTEMA EXISTENTE UM NOVO MÓDULO CHAMADO:
+
+"GERADOR DE ANEXOS E SUMÁRIO PROCESSUAL"
+
+OBJETIVO:
+Criar uma funcionalidade capaz de:
+
+* selecionar múltiplos arquivos;
+* combinar esses arquivos em um único PDF;
+* gerar automaticamente um sumário paginado;
+* utilizar um arquivo .tex já existente como template oficial;
+* calcular automaticamente a página inicial de cada documento/anexo;
+* exportar o processo final em PDF.
+
+ESTRUTURA GERAL:
+O sistema deve possuir uma nova opção principal no menu:
+
+1 - Renomear documentos
+2 - Gerar anexos processuais
+3 - Gerar sumário automático
+4 - Exportar processo completo em PDF
+
+FUNCIONAMENTO DO GERADOR DE ANEXOS:
+
+O sistema deve:
+
+* listar todos os arquivos PDF disponíveis na pasta;
+* permitir selecionar arquivos por número;
+* permitir múltipla seleção;
+* permitir definir a ordem dos anexos;
+* permitir reordenar anexos antes da geração final.
+
+TIPOS DE ANEXO:
+Os anexos devem seguir numeração romana automática:
+
+ANEXO I - INSTRUMENTOS PROCURATÓRIOS
+ANEXO II - DOCUMENTOS CONTRATUAIS
+ANEXO III EM DIANTE - TERMOS ADITIVOS
+
+REGRAS:
+
+* O usuário pode adicionar múltiplos arquivos dentro de cada anexo;
+* O sistema deve combinar todos os arquivos do mesmo anexo;
+* Depois combinar todos os anexos em um único PDF final;
+* Cada novo anexo deve começar em nova página;
+* O sistema deve inserir automaticamente uma página de capa para cada anexo.
+
+EXEMPLO:
+
+ANEXO I
+
+* Procuração.pdf
+* Substabelecimento.pdf
+
+ANEXO II
+
+* Contrato.pdf
+* Extrato.pdf
+* Relatório de Assinaturas.pdf
+
+ANEXO III
+
+* 1º Termo Aditivo.pdf
+* Extrato do Aditivo.pdf
+
+SUMÁRIO AUTOMÁTICO:
+
+O sistema deve:
+
+* contar automaticamente o número de páginas de cada documento;
+* identificar em qual página começa cada novo anexo;
+* gerar um sumário automático no formato:
+
+SUMÁRIO
+
+ANEXO I – INSTRUMENTOS PROCURATÓRIOS ............ 01
+ANEXO II – DOCUMENTOS CONTRATUAIS .............. 05
+ANEXO III – PRIMEIRO TERMO ADITIVO ............. 17
+ANEXO IV – SEGUNDO TERMO ADITIVO ............... 29
+
+REGRAS IMPORTANTES:
+
+* O sumário deve ser gerado dinamicamente;
+* O sistema deve considerar:
+
+  * páginas de capa;
+  * páginas do sumário;
+  * quantidade real de páginas dos PDFs;
+* O cálculo das páginas deve ser automático;
+* O sistema deve evitar erros de paginação.
+
+INTEGRAÇÃO COM LATEX:
+
+Existe um arquivo .tex que acompanha o sistema e servirá como template oficial.
+Adapte o template do documento sumario.tex como base
+
+O sistema deve:
+
+* localizar automaticamente o arquivo .tex na pasta;
+* preencher dinamicamente:
+
+  * título;
+  * município;
+  * número do contrato;
+  * nome do prefeito;
+  * mandato;
+  * sumário;
+  * lista de anexos;
+* gerar um novo arquivo .tex final;
+* compilar automaticamente para PDF.
+
+REQUISITOS LATEX:
+
+* O template deve permitir placeholders;
+* Utilizar variáveis como:
+  {{SUMARIO}}
+  {{ANEXOS}}
+  {{MUNICIPIO}}
+  {{CONTRATO}}
+  {{PREFEITO}}
+
+O script deve substituir automaticamente os placeholders.
+
+FUNCIONALIDADE EXTRA:
+O sistema deve gerar automaticamente:
+
+* índice de anexos;
+* separadores visuais;
+* páginas de rosto;
+* cabeçalho padronizado;
+* rodapé com numeração.
+
+INTERFACE:
+A interface CLI deve:
+
+* ser organizada;
+* usar cores;
+* permitir navegação por menus;
+* mostrar prévia do processo;
+* mostrar quantidade total de páginas;
+* mostrar estrutura final antes da exportação.
+
+ESTRUTURA TÉCNICA:
+Utilizar:
+
+* PyPDF2
+* pypdf
+* reportlab
+* pathlib
+* rich
+* subprocess
+* tempfile
+* json
+
+FUNCIONALIDADES IMPORTANTES:
+
+* detectar automaticamente PDFs corrompidos;
+* impedir arquivos duplicados;
+* permitir remover anexos antes da exportação;
+* salvar configuração do processo;
+* exportar estrutura em JSON;
+* permitir reabrir processo depois.
+
+FUNCIONALIDADE AVANÇADA:
+Criar uma estrutura interna baseada em classes:
+
+* DocumentManager
+* AnnexManager
+* SummaryGenerator
+* LatexBuilder
+* PDFCompiler
+
+OBJETIVO FINAL:
+Criar um sistema profissional de montagem automática de processos administrativos municipais com:
+
+* padronização documental;
+* geração automática de anexos;
+* sumário paginado;
+* integração LaTeX;
+* compilação automática de processo final em PDF.
+
+Notas de atualização
+
+1. o sumario e os anexos devem ser documentos separados, ou seja, no final eu vou querer(um sumario, e pelo menos dois anexos, I e II)
+2. Cada sumario é particular de um núcipio, ou seja, cada município só vai possuir um único sumario, então retire as informações de contrato, preefieito e mandato dos sumários.
+3. Retirar qualquer inferência de que tanto os suamrios quanto os anexos foram feitos por um processo automatizado. a ideia é ser simples e não conter nenhuma informação desnecessária.
+4.Nos tópicos do sumario não listar o nome em si dos arquivos, mas apenas indicar o que eles representam, ou seja, basicamente dizer que tipo de aquivo ele é, por exemplo, se for a procuração, indicar apenas que é a procuração, se for o extrato do contrato, dizer apenas que é o extrato do contrato. e assim por diante.
+5. nem o sumario nem os anexos devem ter capas
+
+notas de atualização 2
+
+1. ao numerar no sumario, a contagem deve ser reiniciada para cada anexo e não continuada de uma anexo para o outro, dessa forma quando for listar os arquivos do anexo II por exemplo eles tem que começar pela página um em diante, e isso se repete em todos os anexos
+2. O programa pergunta a descrição de cada documento para por no sumario, eu não quero que seja perguntado, eu quero que ele se baseie no nome do documento, primeiro identificando se ele está no padrão de nome que o próprio programa já gera, e se não estiver ai sim ele pode perguntar a descrição, por exemplo se eu selecionar o documento de nome 2026_RIBEIRAO_REL_ASSIN_CONTRATO_0332026_ASSINADO, ele deve enterder que a descrição dele se trata de do relatório de assinaturas do contrato, ou se for o documento, 2026_RIBEIRAO_KIT_PREF_CAROL_JORDAO_MANDATO_2025-2028_CONTRATO_0332026, se trata simplemente do Kit prefeito,
+

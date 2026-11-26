@@ -1,0 +1,41 @@
+REGISTRO DO DIA
+2026-10-14
+
+==================================================
+INFORMAÇÕES
+==================================================
+
+Área destinada para:
+
+- REC REC 007/2025 - Conceição - Reabrir protocolo na ANEEL
+
+==================================================
+ATIVIDADES
+==================================================
+
+Nesta área ficarão armazenadas todas as atividades registradas automaticamente.
+
+08:39
+
+Leitura de e-mails:
+
+RUDA
+- REC 001/2025 - Lastro - Protocolo concluído na ANEEL - Indeferido
+- REC 007/2025 - Conceição - Protocolo concluído na ANEEL - Indeferido
+- REC 002/2025 - Catolé do Rocha - Protocolo concluído na ANEEL - Indeferido
+- 6 indeferimentos de Taxa CIP no primeiro nível (atrasados) - Coremas, Condado, Cacimbas, Conceição, Malta Jericó
+
+HLA
+- Nenhum e-mail novo
+
+Fim da leitura de e-mails
+
+--------------------------------------------------
+
+--------------------------------------------------
+NOVA ATIVIDADE
+--------------------------------------------------
+Elaboração do documento de processo administrativo
+
+A ideia é executar todos simultaneamente, cada município que teve o protocolo na ANEEL da reclamação de Taxa CIP concluído deve possuir um desses.
+Tendo noção do objetivo: Estamos falando de 17 municípios cuja as reclamações foram indeferidas na ANEEL. A entrega deve ser feita em formato .docx, porém não estou pensando em fazer nenhum macro no documento, estava pensando em gerar por meio de um script os 17 documentos de uma vez, isso é possível. Preciso saber quais as informações necessárias para preencher o documento.

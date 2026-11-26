@@ -1,0 +1,27 @@
+Registro-2026-07-02
+
+Reunião com o Sr. Junior e Dona Ana
+
+GD1 ou GD2 
+
+Gerar um documento, mais robusto e organizado
+
+Saber:
+- Como deve ser o produto final
+
+- O que precisa pra gerar ele
+
+- Entender o Processo
+
+- Agrupar todos os documentos necessários para embasar os dados e cálculos
+ - Resolução 3.574/2026 - valor correto da tarifa. Achar a de cada estado.
+
+
+Descrição:
+- O programa deve mostrar simulações de desconto para as classes GD1 e GD2, pois elas apresentam diferenças tarifárias em função da cobrança da taxa do fio B.
+- Formulário de entrada como input. 
+- Geração de documento para enviar para o cliente
+- Combinações de texto a depender do cliente
+- Formalizar o processo, definir as nomenclaturas
+
+Colocar

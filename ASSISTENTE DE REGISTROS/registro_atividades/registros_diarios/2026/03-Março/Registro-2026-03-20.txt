@@ -1,0 +1,48 @@
+Registro-2026-03-20
+
+Ontem foi feriado de São José, padroeiro do Ceará, por isso não teve registro.
+Vou manter a organização diária hoje focando nos municípios até a hora do almoço e no programa de automação logo após.
+Eu ainda estou com dúvidas quanto ao preenchimento da planilha de acompanhamento de tarefas da Larissa, vou fazer meus registros aqui, quando estiver faltando uns 10 minutos para o almoço eu colo do lado dela para bater essas informações e tirar umas dúvidas, quero não ter que ficar questionando mais sobre essa planilha.
+
+# ATUALIZAR PLANILHA - PINHÕES - ABEL CUNHA - 8:10
+
+O trabalho aqui é eu saber como está a situação das teses desse município, o problema é que isso deveria ser fácil já que a planilha de acompanhamento de teses serve exatamente para isso, mas é claro, nem ela, nem a pasta do munícipio estão atualizadas, então é isso que eu estou fazendo.
+No último dia de trabalho eu já descobri que do requerimento 006 para trás toda comunicação foi feita por meio do e-mail da assessoria, por isso eu não estava encontrando nada no e-mail dedicado aos clientes da Abel Cunha.
+O que eu estou fazendo aqui para confirmar a situação de todas as petições é criar a pasta de resposta em todas (que tiveram respostas) infelizmente eu ainda não tenho o discernimento de dizer quando um requerimento foi ou não respondido de forma satisfatória, é algo que eu vou ter que pegar com o tempo.
+Outra coisa que eu fiz foi atualizar nas pastas do drive os modelos de requerimentos e petições, providenciados pelo João.
+O sistema de resposta da Energisa apresentou algum tipo de erro que torna as respostas ilegíveis ao ponto de não retornarem nem sequer o protocolo, isso explica a falta desse dado na planilha.
+A atitude que eu tomei aqui foi baixar todos os e-mails de comunicação entre a concessionária e nós referente aos requerimentos, um estalo que eu tive foi o de passar a fazer análise deles por meio do PDF dos e-mails, além disso eu também baixei todo anexo de resposta, isso deve facilitar na hora de eu analisar a linha do tempo de cada requerimento, pois da forma como eu estava fazendo estava bem trabalhoso e confuso.
+
+PETIÇÕES
+001 Adesão a lista de e-mails: Ela aparentemente ficou sem ser resolvida, mas como houve a mudança no sistema de e-mails, não é um problema atual.
+002 Faturamento IP: Foi respondido pela ouvidoria
+003 Levantamento Cadastral IP: Foi respondido pela ouvidoria mas aparentemente parcial pelo que informa a planilha, tenho que investigar o por que.
+004 Dados da CIP: Foi respondido pela ouvidoria, a cidade até o momento não tinha nenhum contrato de arrecadação com a concessionária.
+005 Informações DIC, FIC, DMIC: Respondido pela ouvidoria
+006 Demanda IP: Respondido junto com a 003
+007 Adesão na lista de e-mails: Respondida pelo atendimento
+
+Com isso a gente tem os documentos das pastas de requerimentos atualizados, menos o da 006 que está dividido com o da 003, A partir daqui a análise passa a ser das reclamações que foram feitas toda comunicação no e-mail dedicado.
+
+RECLAMAÇÕES
+01 Enquadramento AES - Cobrança indevida - Concluída
+02 Enquadramento AES - Cobrança indevida já corrigido - Passar para a próxima instância
+
+Com isso eu terminei de atualizar as teses de Pinhão, ficando como única pendência passar a reclamação 002 para a próxima instância, o restante vai vir depois que eu analisar o conteúdo enviado.
+
+# ATUALIZAR PLANILHA - BURITI DOS LOPES - INOVVE - 10:05
+
+Nesse caso aqui eu baixei logo todos os e-mails e arquivos anexados que eu tinha referentes ao município, a partir daqui é só atualizar a planilha.
+
+Agora as teses de Buriti dos Lopes estão atualizadas, ficando pendente passar para a próxima instância o requerimento 005, por falta de resposta, e contestar as reclamações 01 e 02.
+
+# INTEGRALAISER - 11:35
+
+Da última vez que eu estava mexendo no código eu estava formatando as tabelas.
+A tabela com a descrição do faturamento está me dando trabalho, mas isso já era de se esperar, estou achando que a minha função de formatação não vai funcionara pra ela, por que a forma que ela funciona depende muito da quantidade de itens e da formatação que a tabela já vem, mas eu to pensando aqui em uma nova função
+
+
+DÚVIDAS
+- Na data de protocolo a gente coloca a data de solicitação ou que recebemos?
+
+

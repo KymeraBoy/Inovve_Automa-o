@@ -1,0 +1,82 @@
+Registro-2026-05-13
+
+Começar com: Cobrar o complementar do dobro, REC 014_2025 de Cacimbas.
+
+Essa reclamação foi feita no antigo e-mail (acessória) e foi deferido no 1º nível, ele não tem nenhuma entrada na ouvidoria da concessionária ou da ANEEL, então a cobrança deve ser feita no 2º nível, para fazer ela eu preciso do protocolo da reclamação, os anexos, a reclamação e o memorial de calculo, isso só por que eu vou estar trazendo a reclamação para o e-mail atual (Ruda), então só para fins de registro fica melhor se eu por todas as informações nesse novo e-mail.
+
+TEXTO DE COBRANÇA
+
+Prezado (a) Ouvidor(a)
+Após análise do memorial de cálculo recebido (Nº do chamado: 9645685), temos o seguinte apontamento:
+O valor em dobro não foi considerado durante todo o período. Conforme entendimento pacificado na ANEEL, em caso de condutas continuadas que alcancem períodos de vigência da REN nº 414/2010 e da REN nº 1.000/2021, e sendo a data da constatação na vigência da REN nº 1.000/2021, a devolução há de ser em dobro em todo o período conforme as disposições do § 2º do art. 323 da REN nº 1.000/2021. Segue precedente da ANEEL com esse entendimento: Nota Técnica nº 136/2024 – SMA/ANEEL.
+Dessa forma, solicita-se a revisão dos cálculos apresentados, tendo em vista que o período considerado foi de 04/2020 até 03/2025, contudo houve desconsideração indevida do período compreendido entre 03/2020 e 04/2015, o qual também deve integrar o recálculo com aplicação da devolução em dobro.
+
+Agora que eu vou dedicar o começo do trabalho a duas atividades que eu quero tornar rotina:
+1. Leitura de E-mails
+2. Atualizar a pasta de um município
+
+ANÁLISE PARA ORGANIZAÇÃO DAS PASTAS DE MUNICÍPIOS
+
+"Anexos",
+	"ANEXO I",
+  	"ANEXO II",
+  	"ANEXO III",
+"CIP",
+"QIP",
+"Censo",
+
+"Faturas",
+"Fatura",
+"FATURAS",
+
+"Outros",
+	"Padronização Nacional do Número de Identificação das UC - Aguiar",
+	"Padronização Nacional do Número de Identificação das UC - Desterro",
+	"Padronização Nacional do Número de Identificação das UC - Malta",
+	"Padronização Nacional do Número de Identificação das UC - Riacho dos Cavalos",
+	"Padronização Nacional do Número de Identificação das UC - Santa Cruz",
+	"Padronização Nacional do Número de Identificação das UC - São Bentinho",
+	"Padronização Nacional do Número de Identificação das UC - São José da Lagoa Tapada",
+	"Padronização Nacional do Número de Identificação das UC - São José de Espinharas",
+	"Padronização Nacional do Número de Identificação das UC - São José do Sabugi",
+
+"Documentos contratuais",
+"DOCUMENTOS CONTRATUAIS",
+"Contratuais",
+
+"Ofícios",
+
+"DOCUMENTOS ORIGINAIS - NÃO USAR",
+"ORIGINAIS - NÃO USAR",
+
+"DOCUMENTOS PARA INGRESSAR",
+"DOCUMENTOS PARA INGRESSO",
+
+"IR",  
+
+"ARQUIVO MORTO"
+
+NOVA ORGANIZAÇÃO
+
+"Anexos", 
+"Censo",
+"CIP",	
+"QIP",	
+"Documentos contratuais",
+"Faturas",
+"Outros",
+
+Pra analise
+    "Ofícios",  
+    "IR",
+
+   
+
+    
+
+
+
+
+
+
+

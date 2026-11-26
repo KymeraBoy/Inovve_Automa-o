@@ -1,0 +1,37 @@
+Registro-2026-04-06
+
+Preciso me organizar rapidinho
+o prazo que eu tenho para entregar a formatação automática da energisa é:  dia 15 de abril (me restam 9 dias)
+
+Vou fazer aqui uma pausa na automação de fazer docs por que ela é bem grande, maior do que eu posso fazer hoje.
+
+vamos fazer algumas atividades da minha planilha.
+
+Alterações:
+
+REC 13 -> APAGADA
+REC 16 -> REC 13
+REC 19 -> REC 16
+Os demais documentos não foram alterados
+
+Ficou falatando duas atividades na minha planilha de acompanhamento, que é ppreencher a planlinha de reclamações de buriti e fazer as reclamações de consumo atípico, eu vou fazer o seguinte, vou fazer a analise de faturas do Buriti e depois vou cobrar as assinaturas das reclamações de Bom Jardim, não quero esperar muito para poder fazer isso.
+
+Missão: FAZER ANALISES DE BURITI
+
+Mudei de ideia assim que eu vi que a maior parte das faturas é scaneada
+
+Na questão do automação pra energisa eu já coloquei todas as faturas de 2025 e 2024, fica faltando o restante até 2020
+
+fazer aqui um raciocínio por alto do programa de aut0_doc
+
+ele precisa escolher entre qual vai ser a empresa que vai mandar esse doc,
+-Inovve
+-Abel
+
+A fatura da Energisa tem 4 Layouts, pelos monos é essa a quantidade que nos temos acesso. o que eu preciso é uma forma de identificar cada um deles
+
+Layout 1 - ??? ATÉ FEV_20
+Layout 2 - MAR_20 ATÉ JAN_21
+Layout 3 - FEV_21 ATÉ AGO_22
+Layout 4 - SET_22 ATÉ HOJE
+Layout 5 - Não identificado

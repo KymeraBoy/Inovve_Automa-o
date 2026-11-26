@@ -1,0 +1,21 @@
+Registro-2026-03-09
+
+Nova semana mesmas atividades. Hoje vou continuar fazendo a formatação das faturas de Juazeiro do Norte que tem a particularidade de que o texto de identificação não é rastreável, apenas as informações, o que apesar de ser um inconveniente está longe de ser um problema de verdade. Antes disso eu vou fazer uma revisão em todas as planilhas já concluídas para saber se existe algo a ser corrigido, para fins de entrega, pretendo entregar todas juntas mas caso haja cobrança delas antes eu já vou ter o que entregar com segurança. A situação das planilhas no momento está assim:
+
+SITUAÇÃO DAS PLANILHAS
+
+Fortaleza 	 	ENTREGUE
+Sobral			EM REVISÃO
+Caucaia			EM REVISÃO
+Juazeiro do Norte	PENDENTE
+
+Isso aqui é o que pode ser feito ainda nas planilhas em revisão:
+1. Organizar o cabeçalho (principalmente na parte do histórico de consumo)
+2. Fator multiplicador apresenta alguns dados errados
+3. Energia fornecida tem valores fora de index
+
+Reunião sobre cargo de coordenador:
+entender as funções do cargo
+saber mais sobre reclamações e qips
+
+Pronto o Integralaiser roda agora também para as faturas de Juazeiro do Norte, mas assim como as demais ele ainda tem alguns bugs, eu não quero mal dizer o meu resultado, em parte por que ele foi muito bem e também por que a fonte de dados é muito muito inconstante. Independente disso eu estou feliz com o resultado mas ainda insatisfeito, quero corrigir todos os bugs e tornar a planilha final mais agradável, o que é uma atividade muito condizente com esse momento em que eu vou ter que começar a dar atenção para outras atividades, posso focar incialmente agora só em tornar o código utilizável pelos outros colaboradores e ir atualizando ele mediante notificações de bugs e erros. e dando suporte, fazer um manual.

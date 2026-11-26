@@ -1,0 +1,102 @@
+REGISTRO DO DIA
+2026-09-30
+
+==================================================
+INFORMAÇÕES
+==================================================
+
+Área destinada para:
+
+- observações
+- respostas
+- lembretes
+- correções
+- comunicados
+- qualquer anotação geral
+
+==================================================
+ATIVIDADES
+==================================================
+
+Nesta área ficarão armazenadas todas as atividades registradas automaticamente.
+
+08:42
+
+Leitura de e-mails:
+
+RUDA
+
+- as reclamações que foram encaminhadas ontem para a ANEEL (Pombal 004/2025 e Riacho dos Cavalos 008/2025) tiveram os protocolos concluídos por falta de provas concretas. Esse tipo de conclusão está bem comum, depois investigar como rebater isso.
+- REC 002/2026 - Riacho dos Cavalos - Recebemos o memorial de cálculo
+- REC 003/2026 - Condado - Recebemos apenas uma confirmação de que a reclamação foi recebida, beeeeem tarde.
+
+HLA
+
+Recebemos apenas faturas de Miranda
+
+--------------------------------------------------
+
+08:54
+
+Respondendo mensagens no Teams
+
+--------------------------------------------------
+
+--------------------------------------------------
+NOVA ATIVIDADE
+--------------------------------------------------
+
+
+
+\unidadeConsumidora{} 
+
+\nomeConcessionaria{}	
+
+\cnpjConcessionaria{}  
+
+\nomeMunicipioMaisculo{}  
+
+\nomeEstado{}
+
+\cnpjMunicipio{}
+
+\sedePrefeitura{}
+
+\generoPrefeitura{}
+
+\nomePrefeito{}
+
+=====
+
+
+\unidadeConsumidora{}		<<UNIDADE CONSUMIDORA>>
+
+\nomeConcessionaria{}		<<NOME DA CONCESSIONÁRIA>>
+
+\cnpjConcessionaria{}		<<CNPJ DA CONCESSIONÁRIA>>
+
+\nomeMunicipioMaisculo{}	\MakeUppercase{<<NOME DO MUNICÍPIO>>}
+
+\nomeEstado{}			<<NOME DO ESTADO>>
+
+\cnpjMunicipio{}		<<CNPJ DA PREFEITURA>>
+
+\sedePrefeitura{}		<<SEDE DA PREFEITURA>>
+
+\generoPrefeitura{}		<<GENERO DO REPRESENTANTE>>
+
+\nomePrefeito{}			<<NOME DO REPRESENTANTE>>
+
+\siglaEstado{}			<<SIGLA DO ESTADO>>
+
+\nomeMunicipio{}		<<NOME DO MUNICÍPIO>>
+
+\tituloDocumento{}		<<TESE>>
+
+\presidenteConcessionaria{}	<<PRESIDENTE DA CONCESSIONÁRIA>>
+
+C:\Users\Usuário 1\Documents\Inovve_Automação\TESER\EMPRESAS\ABEL\intro.tex
+
+
+Vapor e fluorescente
+Sódio, Mercúrio, Metálica

@@ -1,0 +1,39 @@
+Registro-2026-04-22
+
+Vou começar logo o dia fazendo a atualização da planilha de checklist de reclamações que é uma atividade que tem que ser feita todo dia, vou fazer para 4 cidades e partir pra próxima atividade.
+
+Cidades que serão atualizadas hoje
+CONCEIÇÃO - Atualizada
+LASTRO - Atualizada
+LUCENA - Atualizada
+MIRANDA - Atualizada
+
+A Larissa está mexendo na minha planilha de tarefas agora então eu vou só deixar aqui registrado o horário que eu finalizei a atualização da planilha de checklist das reclamações 22/04/2026 09:46, e um resumo para as observações:
+
+Atualizei a planilha de checklist de reclamação de quatro cidades (Conceição, Lastro, Lucena e Miranda). As que já possuíam algum registro foram atualizadas, enquanto aquelas que ainda não tinham foram cadastradas. Não foi realizada a inclusão de análises que ainda não foram feitas, como, por exemplo, a análise de QIP x Fatura. Por isso, a ausência de uma reclamação deve ser interpretada como uma análise ainda não realizada; quando ela for feita, será registrada na planilha, mesmo que o resultado não aponte nenhuma reclamação a ser feita.
+
+Próxima atividade que eu vou fazer vai ser a correção dos requerimentos iniciais de Ribeirão, primeir eu vou ler as correções que ela me passou:
+
+1. Adição do CNPJ da Concessionária
+2. Excluir a frase que solicita envio dos documentos pelo e-mail específico
+3. Adicionar no REQ_001/2026 o seguinte ponto como último parágrafo:
+	"7) o envio, para o e-mail mencionado no item 5, dos últimos e-mails encaminhados ao município, contendo informações sobre o Quadro de Iluminação Pública (QIP), os valores recadados pela Contribuição de Iluminação Pública (CIP) e as Faturas de Energia, referentes aos últimos 3 meses."
+4. Alterar os itens do tópico 3 da REQ_001/2026 para:
+	a) Instrumento de Procuração que confere poderes à Sra. Ana Lívia F. Dias para representar o município contratante perante a Distribuidora de Energia Elétrica e a ANEEL, acompanhado dos documentos complementares, tais como o kit prefeito, o contrato social da empresa contratada e o documento de identificação do representante legal (Anexo I).
+	b) Contrato de Prestação de Serviços (Contrato de Mandato) celebrado entre o município e a empresa HLA Serviços e Soluções LTDA, bem como a respectiva publicação no Diário Oficial dos Municípios do Estado de Pernambuco (Anexo II). 
+5. Alterar contagem de meses para 112 (ao invés de 109)
+
+Essas foram as únicas alterações que ela pediu, a ideia aqui é deixar isso organizado utilizando o Latex, eu vou ser mais objtivo aqui, não quero criar a solução para todos os requerimentos, apenas fazer isso aqui mais rápido
+
+Estrutura dos requerimentos
+
+Introdução > Legitimidade > 
+
+legenda da tabela do requerimento 008
+
+Período de referência (mês/ano)	Montante arrecadado da CIP/COSIP (R$)	Montante cobrado para a arrecadação da CIP/COSIP (%)	Lesgilação que contém previsão de encontro de contas (número da lei e dispositivo)	Meio de cobrança utilizado (fatura de energia, nota fiscal, boleto, etc)	Realizado encontro de contas (sim ou não)
+
+Finalização da revisão dos requerimentos inciais de ribeirão as 13:33
+Estou atualizando agora minha planilha de atividades, eu já tenho agora um caminho meio andado para fazer a automação de alguns requerimentos.
+
+Bem agora já ta muito tarde pra eu começar a fazer qualquer coisa, mas pelo menos meu acompanhamento de tarefas ta indo legal, acho que algumas atividades podem ser resolvidas com uma mesma automação,

@@ -1,0 +1,844 @@
+Registro-2026-06-01
+
+Antes de fazer a faxina na pasta de algum município eu vou antes afazer as atividades que eu já listei, se não vai ficar muita coisa acumulada.
+ 1. Fazer a lista de municípios que eu tomo de conta
+
+Município, Estado, Empresa/contrato, Parceiro
+
+Prompt para gerar um sistema de geração de documentos (reclamações e requerimentos) mais robusto
+
+Chat elabore um prompt para a criação de um sistema de geração de documentos com base em Python.
+O sistema deve gerar dois tipos de documentos, Reclamações e Requerimentos, cada um deles possuem subtipos variados e numerosos.
+Os documentos devem ser feitos usando Latex.
+Cada documento possui um município ao qual ele é referente, uma empresa a qual o formato do documento bem como algumas informações devem se adequar e um objetivo ou tese.
+
+Todo o sistema deve funcionar em uma pasta e deve ter uma estrutura hierárquica que siga o seguinte:
+Uma pasta para salvar os documentos que contem as informações de cada município
+Uma pasta para salvar os templates de cada reclamação
+Uma pasta para salvar os templates de cada requerimento
+uma pasta para salvar a base do documento, um documento tex, que ira ser modificado de acordo com as necessidades do coumento que vai ser criado, esse documento.tex deve simples a penas ir importando os outros documento de template, configurações e informações.
+Uma pasta para salvar os documentos de cconfiguração por empresa, essa pasta deve conter uma subpasta para cada empresa, contendo o preambulo que configura a formatação do documento e imagens como logos ous cabeçalhos que serão usados na formatação dessa empresa.
+
+O que eu quero no momento é a base de automação que permitar gerar os documentos, eu ainda não possuo o template de todas as reclamações por exemplo, mas conforme eu for confeccionando elas eu vou adicionado-as, 
+
+o fluxo do programa oferecer as opções de documento, municípios, empresas ... necessárias para fazer o documento.
+
+pontos específicos:
+- Alguns documentos exigem o numero da unidade consumidora, todas as reclamações exigem e alguns requerimentos também
+- toda documentação posssui um código simples exemplo: 001/2026, ele deve ser inserido pelo usuário
+- por uma opção de criação de reclamações em lote, para varias unidades consumidoras de um mesmo município, no caso desse modo o código das reclamações deve ser crescente: 001/2026, 002/2026, 003/2026...
+
+
+
+---
+
+Registro-2026-06-02
+
+1. Checagem de E-mails rotineira
+
+Hoje quando eu fui checar os e-mails da HLA eu me deparo com 200 e-mails de fatura da Energisa-MS, cada um com uma fatura de Miranda, salvar cada um seria uma tarefa inviável, ent~~ao eu sou forçado a elaborar uma forma de trabalhar com essa quantidade de e-mails, pois mês que vem eu vou ter que lidar com isso novamente.
+
+I - O presente mntrato tem seu respectivo fundamento e Íinalidade na Contratação de pes§oa
+jurídica especializada na prestaçâo de serviços técnicos, com expertise nas Resoluçôes
+Normattvas da ANEEL, voltados à recuperação de valores pagos indevidamente a maior nas
+faturas de energia eléúica de titularidade do ilunícípio, ahrangendo unidades consumidoras
+ünculadas a prédios públicos e ao sistema de iluminação pública. Os serviços contratados
+deverâo compreender a análise das faturas de energia elétrica ou qualquer outro tipo de
+cobrança emitido pela distribuidora de energia elétrica, atuando em representação ao Município
+perante a concessionária locat, Neoenergia Pernambuco, a Agência Nacionalde Energia Elélrica-ANEEL e a Agência de Regulação dos §erviços Públicos Delegados do Estado de Pernambuco-ARPE.
+
+---
+
+Registro-2026-06-03
+
+Quantidade de água bebida hoje: 3 Garrafa
+
+105/0001-00
+183/0001-40
+315470-2021-10-8
+662729-2021-10-6
+825339-2021-10-8
+
+5/313813-8 (caso l5 com corte errado)
+
+5/315667-6
+5/4078395-3
+5/4150041-4
+5/4184196-6
+5/4456997-8
+5/4457126-3
+5/578204-0
+
+
+
+
+O foco principal deve ser a clareza visual, a facilidade de interpretação dos dados e uma aparência moderna e agradável.
+
+Diretrizes Gerais de Design
+
+* Utilize uma identidade visual limpa e profissional, com predominância de tons de azul, cinza e branco.
+* Evite excesso de cores; use cores apenas para destacar informações importantes.
+* Adote uma fonte moderna e legível, como Calibri, Aptos ou Segoe UI.
+* Mantenha alinhamento consistente em todas as abas.
+* Utilize bordas suaves e discretas para separar áreas de informação.
+* Congele a primeira linha e a primeira coluna em todas as abas para facilitar a navegação.
+* Aplique filtros automáticos em todas as tabelas.
+* Destaque cabeçalhos com fundo colorido e texto em negrito.
+* Utilize formatação condicional para evidenciar valores atípicos, inconsistências ou mudanças relevantes.
+* Mantenha espaçamento adequado entre colunas para evitar poluição visual.
+* Priorize a leitura rápida e a comparação entre unidades consumidoras.
+
+Estrutura das Abas
+
+A planilha deve ser dividida em dois tipos de abas:
+
+1. Abas Gerais
+
+As abas gerais têm o objetivo de consolidar informações básicas e resumidas de todas as unidades consumidoras do município.
+
+Estrutura
+
+* A primeira coluna deve sempre conter a lista completa das unidades consumidoras.
+* As demais colunas devem apresentar informações consolidadas, como:
+
+  * Classe de consumo;
+  * Subclasse;
+  * Grupo tarifário;
+  * Modalidade tarifária;
+  * Tensão de fornecimento;
+  * Distribuidora;
+  * Município;
+  * Situação da unidade;
+  * Consumo médio;
+  * Demanda contratada;
+  * Outros indicadores relevantes.
+
+Aparência
+
+* Cabeçalhos com fundo azul escuro e texto branco.
+* Linhas alternadas em tons suaves (zebrado) para facilitar a leitura horizontal.
+* Indicadores importantes podem receber ícones ou destaque visual discreto.
+* Colunas de identificação devem permanecer fixas durante a rolagem.
+
+2. Abas de Histórico
+
+As abas de histórico devem apresentar a evolução temporal de uma única informação específica ao longo dos meses.
+
+Exemplos:
+
+* Enquadramento tarifário;
+* Modalidade tarifária;
+* Classe de consumo;
+* Demanda contratada;
+* Consumo faturado;
+* Consumo reativo;
+* Bandeira tarifária;
+* Valor faturado;
+* Qualquer outro atributo presente nas faturas.
+
+Estrutura
+
+* A primeira coluna deve conter a lista completa das unidades consumidoras.
+* A primeira linha deve conter os meses e anos abrangidos pelo conjunto de faturas analisadas.
+* Cada coluna após a primeira representa um mês específico.
+* Cada linha representa uma unidade consumidora.
+* Cada célula contém o valor daquela informação para a unidade consumidora no respectivo mês.
+
+Exemplo:
+
+| Unidade Consumidora | Jan/2023 | Fev/2023 | Mar/2023 | Abr/2023 |
+| ------------------- | -------- | -------- | -------- | -------- |
+| UC 001              | A4 Verde | A4 Verde | A4 Verde | A4 Azul  |
+| UC 002              | B3       | B3       | B3       | B3       |
+
+Aparência
+
+* Cabeçalho dos meses em azul médio.
+* Primeira coluna com destaque visual permanente.
+* Utilizar cores suaves para facilitar a identificação de alterações ao longo do tempo.
+* Aplicar formatação condicional para destacar mudanças de valor entre meses consecutivos.
+* Quando aplicável, utilizar escalas de cores para demonstrar evolução ou variação de indicadores numéricos.
+* Manter largura uniforme para as colunas de meses, facilitando comparações temporais.
+
+Navegação e Usabilidade
+
+* Todas as abas devem seguir exatamente o mesmo padrão visual.
+* Criar uma sensação de continuidade entre as abas.
+* Facilitar a localização de qualquer unidade consumidora por meio de filtros e pesquisa.
+* Garantir que a visualização permaneça confortável mesmo com centenas ou milhares de unidades consumidoras.
+* A aparência final deve transmitir organização, confiabilidade técnica e facilidade de análise, permitindo que gestores municipais identifiquem rapidamente padrões, inconsistências e oportunidades de otimização dos contratos e consumos de energia elétrica.
+
+
+---
+
+Registro-2026-06-05
+
+CONTADOR DE GARRAFAS: 5
+
+Tarefas de rotina diária logo do começo do dia
+- Checar os e-mails
+- Checar o Teams
+
+CHECAGEM DE E-MAILS
+Quarta feira eu mandei o requerimento de Ribeirão solicitando a cópia de um oficio de ligação de uma unidade consumidora que é residencial, porém eu recebi uma resposta que da a entender que eles pensaram que eu estava solicitando uma ligação nova. Eu vou responder no e-mail que esse não era o conteúdo da solicitação que foi enviada.
+
+E-MAIL:
+Prezados,
+Em atenção à resposta encaminhada, venho esclarecer que houve uma interpretação equivocada do requerimento 011/2026 de Ribeirão, protocolado em 03/06/2026.
+O que foi requerido, de forma expressa, foi o fornecimento de cópia do ofício de ligação referente à Unidade Consumidora nº 9170342, e não uma solicitação de uma nova ligação
+Dessa forma, solicito que meu requerimento seja reanalisado considerando seu real objeto.
+Atenciosamente,
+
+Como verifiquei os documentos, atualizando as datas da seguinte maneira
+- DATA DE ENVIO PARA A ENERGIA: Imagino que seja a data que o setor de licitação tenha enviado os documentos para a gente.
+- CONTRATO: Data de vencimento do contrato.
+- EXTRATO DO CONTRATO: Data de publicação.
+- PROCURAÇÃO: Data de assinatura
+- KIT PREFEITO: Data de posse acrescida de 4 anos de mandato
+
+15.413.826/0001-50
+
+Situação das reclamações de Miranda
+
+Tive retorno de 3 reclamações pela ouvidoria, houve uma confusão ns resposta pois uma veio repetida, vamos organizar são apenas duas respsotas
+
+Protocolo	UC	Anexos	Drive	Reclamação	E-mail
+2012979991	83645	16	OK	REC 003/2026	Coerente
+2012980002	83665	15	OK	REC 004/2026	Repetido
+
+Prezados,
+
+Em análise à resposta encaminhada referente à reclamação registrada sob o protocolo nº 2012980002, vinculada à Unidade Consumidora nº 83665, constatei uma inconsistência comprometedora.
+
+Verifiquei que o corpo do texto da resposta recebida é idêntico ao conteúdo encaminhado em outro processo, referente ao protocolo nº 2012979991, vinculado à Unidade Consumidora nº 83645. Embora os números de protocolo, as unidades consumidoras e os anexos sejam distintos, o texto da resposta foi reproduzido integralmente, o que indica possível equívoco no tratamento da reclamação.
+
+Dessa forma, solicito a revisão do atendimento e o envio da resposta correta e específica para a reclamação registrada sob o protocolo nº 2012980002.
+
+Atenciosamente,
+
+
+
+---
+
+Registro-2026-06-08
+
+Garrafas de água: 5
+
+Poço de José de Moura tem muitas reclamações, a maioria já foi concluída, porém que suspeito que elas estão com pagamento incompleto, tendo em vista a quantidade de deferimentos, para conferir o que falta é ver se todos os documentos estão nas pastas, em casos de deferimento conferir o memorial de cálculo, em casos de indeferimentos analisar as respostas
+
+PENDÊNCIAS DE POÇO DE JOSÉ DE MOURA
+
+			PENDENTE	NIVEL
+REABERTURA NA ANEEL
+RECLAMAÇÃO 001/2025	2.106,26	3 (REABRIR POIS NÃO RESOLVEU)
+RECLAMAÇÃO 035/2025	CONTESTAR 	3 (REABIR POR FALTA DE SUMÁRIO)
+	
+
+CONTESTAÇÃO NA OUVIDORIA DA CONCESSIONÁRIA
+RECLAMAÇÃO 002/2025	1.367,35	1 OK
+RECLAMAÇÃO 003/2025	1.266,28	1 OK
+RECLAMAÇÃO 011/2025	1.758,15	1 OK
+RECLAMAÇÃO 014/2025	1.377,27	1 OK
+RECLAMAÇÃO 005/2025	896,94		1 OK
+RECLAMAÇÃO 029/2025	1.261,25	1 
+RECLAMAÇÃO 010/2025	CONTESTAR	1 OK
+
+NADA PRA FAZER POR ENQUANTO
+RECLAMAÇÃO 004/2025	4.496,87	3 (EM ANÁLISE)
+			14.530,37
+
+UNIDADES CONSUMIDORAS DE RIBEIRÃO PARA FAZER RECLAMAÇÃO: 3316233, 3317759, 3319609, 3321817, 3330001, 7133320, 7133382, 7133593, 8132662, 9133801
+
+
+
+---
+
+Registro-2026-06-09
+
+Garrafas de água: 4
+
+Nada de novo na caixa de entrada dos e-mails
+Organização geral de pombal feita, ela tem muitas pendências e felizmente a maioria está entre o nível 1 e 2, o que quer dizer que u posso dar seguimento sem nenhum problema
+Fazer reclamações para Ribeirão
+
+3317759	IP
+3321817	IP
+7133320	IP
+7133382	IP
+7133593	IP
+8132662	IP
+9133801	IP
+3330001	AES
+
+3317759
+3321817
+7133320
+7133382
+7133593
+8132662
+9133801
+3330001
+
+3317759,3321817,7133320,7133382,7133593,8132662,9133801
+
+fazendo reclamação de perdas nos reatores
+
+Trata-se de reclamação em face de valores cobrados a maior (cobrança indevida) por 
+parte da Energisa no que se refere às perdas nos reatores das lâmpadas fluorescentes. 
+
+Trata-se de reclamação em face de valores cobrados a maior (cobrança indevida) por 
+parte da Enel-CE no que se refere às perdas nos reatores das lâmpadas fluorescentes e 
+vapor de sódio.
+
+Trata-se de reclamação administrativa interposta com vistas à restituição de valores 
+indevidamente faturados devido a cobrança indevida realizada pela Concessionária, 
+consistente na inclusão de valores referentes a “perdas em reatores” de lâmpadas 
+fluorescentes, vapor de sódio, vapor metálico e vapor de mercúrio, no faturamento do 
+parque de iluminação pública do Município, apurado exclusivamente por estimativa
+
+Trata-se de reclamação em face de valores cobrados a maior (cobrança indevida) por 
+parte da Enel-CE no que se refere às perdas nos reatores das lâmpadas fluorescentes e 
+vapor de sódio. 
+
+Organizando minha planilha de atividades
+
+01/04/2026 08:00	01/04/2026 09:26
+01/04/2026 11:31	01/04/2026 12:17
+01/04/2026 10:19	01/04/2026 13:02
+01/04/2026 13:34	01/04/2026 13:42
+02/04/2026 08:08	02/04/2026 08:15
+06/04/2026 08:20	06/04/2026 08:38
+06/04/2026 08:53	06/04/2026 09:03
+06/04/2026 09:09	06/04/2026 09:41
+06/04/2026 10:08	06/04/2026 10:12
+07/04/2026 09:06	07/04/2026 09:45
+08/04/2026 08:39	08/04/2026 11:03
+08/04/2026 11:29	08/04/2026 11:53
+08/04/2026 12:23	08/04/2026 12:27
+09/04/2026 11:29	09/04/2026 14:00
+10/04/2026 08:02	10/04/2026 10:29
+14/04/2026 11:39	14/04/2026 11:55
+15/04/2026 08:25	15/04/2026 12:35
+15/04/2026 12:35	15/04/2026 13:08
+16/04/2026 10:48	16/04/2026 11:35
+16/04/2026 11:35	16/04/2026 11:47
+16/04/2026 11:50	16/04/2026 15:03
+16/04/2026 15:04	16/04/2026 15:05
+16/04/2026 15:17	16/04/2026 15:46
+16/04/2026 15:47	16/04/2026 16:25
+17/04/2026 10:16	17/04/2026 12:04
+17/04/2026 14:25	17/04/2026 15:25
+17/04/2026 15:25	17/04/2026 15:35
+17/04/2026 15:35	17/04/2026 15:45
+22/04/2026 08:04	22/04/2026 08:29
+22/04/2026 08:29	22/04/2026 09:19
+22/04/2026 09:19	22/04/2026 09:39
+22/04/2026 09:39	22/04/2026 09:46
+22/04/2026 09:46	22/04/2026 13:33
+22/04/2026 13:33	22/04/2026 14:00
+23/04/2026 08:00	23/04/2026 08:49
+23/04/2026 08:53	23/04/2026 09:14
+23/04/2026 09:36	23/04/2026 12:44
+23/04/2026 12:44	23/04/2026 14:00
+24/04/2026 08:15	24/04/2026 08:49
+24/04/2026 08:53	24/04/2026 09:00
+24/04/2026 09:06	24/04/2026 09:26
+24/04/2026 09:26	24/04/2026 10:01
+24/04/2026 11:47	24/04/2026 12:44
+24/04/2026 11:25	24/04/2026 13:17
+24/04/2026 12:44	24/04/2026 14:00
+27/04/2026 08:06	27/04/2026 10:28
+27/04/2026 11:27	27/04/2026 12:38
+27/04/2026 13:38	27/04/2026 14:00
+27/04/2026 12:38	28/04/2026 08:31
+28/04/2026 08:34	28/04/2026 08:48
+28/04/2026 08:50	28/04/2026 13:42
+28/04/2026 13:42	28/04/2026 13:55
+28/04/2026 08:01	29/04/2026 09:05
+29/04/2026 09:05	29/04/2026 09:52
+29/04/2026 09:52	29/04/2026 13:53
+30/04/2026 08:08	30/04/2026 13:03
+30/04/2026 13:03	30/04/2026 13:37
+30/04/2026 08:03	05/04/2026 11:52
+05/04/2026 11:52	05/04/2026 13:44
+05/04/2026 13:44	05/05/2026 08:10
+
+---
+
+Registro-2026-06-10
+
+Garrafas de água: 5
+
+IP estimada de Salgado de São Félix: 5/255456-6
+
+---
+
+Registro-2026-06-11
+
+Garrafas de água: 6
+
+1 - Fazer a avaliação de estágio vai ser a minha primeira atividade, eu tenho que ir no meu e-mail baixar ela, ou eu posso mandar o pdf pelo Whatsapp, mais fácil logar nele no computador do que o Gmail. Eu vou ter que assinar e mandar para a agência de estágios para eles assinarem.
+Relatório feito e enviado para assinatura pela agência de estágios, vamos continuar com as atividades de hoje.
+
+Estou com algumas atividades na fila, gostaria de zerar elas hoje, para isso eu faria organização geral de alguma cidade só depois de finaliza-las, vou organizar a fila e ver o que da pra ser feito. Além disso tenho as atividades de rotina que é a leitura de e-mails e ver o Teams.
+
+Nada no Teams
+Na HLA não houve atualizações. No Ruda, há 3 e-mails novos: duas faturas de municípios e uma atualização de protocolo da ANEEL. Ainda preciso fazer o relatório referente ao comprovante de correção monetária da REC 004/2025 (Poço de José de Moura), pois os outros relatórios já foram feitos. A atualização da REC 020/2025 (Pombal) apenas concluiu o protocolo, já que o pagamento complementar havia sido realizado. Já a reclamação 035/2025 (Poço de José de Moura) foi concluída por documentação faltante; por isso, mantive a atividade de reabertura. 
+
+As atividades de rotina foram finalizadas, posso organizar minha fila de atividades que eu deixei e ver quais eu consigo fazer de rapidamente.
+
+Iniciei a automação de um documento Word para o relatório de pagamento de correção monetária de Poço de José de Moura, já automatizando município, estado e concessionária. Falta automatizar a tabela e os valores, sendo essa a parte mais complexa. Como o caso é específico, finalizei apenas o preenchimento básico e pretendo evoluir para puxar os dados diretamente da planilha de acompanhamento.
+
+DÚVIDA SOBRE A REC 001/2025 DE POÇO DE JOSÉ DE MOURA
+O protocolo dela na ANEEEL é de 04/09/2025, foi concluído em 12/2025, porém a reclamação que era cobrando o complementar do dobro não foi atendida, a concessionária esta devendo mais de 2.000 reais ainda, a questão é, repetir a reclamação, ou passar para processo administrativo logo, eu pessoalmente acho que não vale a pena pelo montante, então sobra repetir a reclamação. tenho que confirmar
+
+CLÁUSULA NONA - DAS OBRIGAÇÕES DO CONTRATADO:
+a - Executar devidamente o serviço descrito na cláusula correspondente do presente contrato, dentro dos melhores parâmetros de qualidade estabelecidos para o ramo de atividade relacionado ao objeto contratual, com observância aos prazos estipulados;
+b - Responsabilizar-se por todos os ônus e obrigações concernentes à legislação fiscal, civil, tributária e trabalhista, bem como por todas as despesas e compromissos assumidos, a qualquer título, perante seus fornecedores ou terceiros em razão da execução do objeto contratado;
+c - Manter preposto capacitado e idôneo, aceito pelo Contratante, quando da execução do contrato, que o represente integralmente em todos os seus atos;
+d - Permitir e facilitar a fiscalização do Contratante, devendo prestar os informes e esclarecimentos solicitados;
+e - Será responsável pelos danos causados diretamente ao Contratante ou a terceiros, decorrentes de sua culpa ou dolo na execução do contrato, não excluindo ou reduzindo essa responsabilidade a fiscalização ou o acompanhamento pelo órgão interessado;
+f - Não ceder, transferir ou subcontratar, no todo ou em parte, o objeto deste instrumento, sem o conhecimento e a devida autorização expressa do Contratante;
+g - Manter, durante a vigência do contrato, em compatibilidade com as obrigações assumidas, todas as condições de regularidade e qualificação exigidas no respectivo processo de contratação direta, apresentando ao Contratante os documentos necessários, sempre que solicitado;
+h - Cumprir a reserva de cargos prevista em lei para pessoa com deficiência, para reabilitado da Previdência Social ou para aprendiz, bem como as reservas de cargos previstas em outras normas específicas, ao longo de toda a execução do contrato, e, sempre que solicitado pelo Contratante, deverá comprovar o cumprimento dessa reserva de cargos, com a indicação dos empregados que preencherem as referidas vagas;
+i - Observar, em compatibilidade com o objeto deste contrato, as disposições dos arts. 115 a 123 da Lei 14.133/21;
+j - O CONTRATADO fica expressamente investido de poderes para representar o Município CONTRATANTE, ativa e passivamente, perante a Distribuidora de Energia Elétrica local, ENERGISA, a Agência Nacional de Energia Elétrica — ANEEL e a Agência Reguladora do Estado da Paraíba - ARPB, para a prática de todos os atos necessários à execução do objeto contratual, nos exatos termos previstos no Edital e no Termo de Referência. Tal autorização abrange, exemplificativamente, a elaboração, assinatura, apresentação e protocolo de petições, requerimentos, solicitações de informações, bem como quaisquer outras manifestações administrativas pertinentes ao adequado desempenho das atividades contratadas.
+
+---
+
+Registro-2026-06-12
+
+Garrafas de água: 2
+
+Mudanças a serem feitas no fluxo de geração da reclamação de perdas nos reatores
+- Separar cada tipo de lâmpada de vapor
+ - perguntar se tever perda em lâmpadas de vapor, depois perguntar quais lâmpadas a vapor (mercúrio, metálicas ou sódio)
+
+LEITURA DE EMAILS DIÁRIA
+RUDA
+- Atualização de protocolo na ANEEL, o Protocolo é referente a reclamação 002/2025 de Marizópolis, o que é estranho é que essa reclamação não aparece na planilha de acompanhamento, mas tenho a pasta dela no drive, outra coisa estranha é que ela me passou desapercebida, pois eu já fiz a faxina desse município e não percebi que estava faltando essa reclamação na planilha. Já atualizei a planilha com as informações que eu consegui obter pelos e-mails, e essa reclamação parece ser caso de processo administrativo mesmo.
+- Ainda em ruda parece que eu cometi uma gafe de mandar reclamações para ribeiraõ um muncipio da HLA pelo Email da Ruda, contudo algumas solicitações foram protocolados então acho que isso não vai gerar um problema, de qualquer modo vou encaminhar os e-mails para a HLA para manter o controle lá, agora entendi o motivo do erro, eu mandei apenas dois e-mails pelo ruda, deve ter sido quando eu criei as abas de e-mails, para fazer uma fila, por lagum motivo os 2 últimos forma enviados pelo ruda, mas a maioria foi enviado pelo HLA.
+
+REABRIR PROTOCOLO DA ANEL - REC 002/21025 MARIZOPOLIS
+Essa reclamação foi indeferida pela ANEEL, devo reabrir dessa ves perguntando qual a carga que impede o enquadramento da UC como IP, e observar a resposta, se eles responderem rápido provavelmente vai ser por que a gente não tem nada de novo para adicionar, se demorarem pode ser que seja que estajm indo atras de realmente ver o que que impede.
+Processo de abrir protocolo na ANEEL, ele ta bem chato, como eu posso melhorar.
+
+
+
+Prezado(a) Ouvidor(a)
+
+Em referência à resposta apresentada para a Reclamação nº 002/2025-MARIZOPOLIS, venho requerer a reabertura e reanálise do processo, tendo em vista que a decisão proferida não esclarece de forma objetiva e fundamentada o motivo do indeferimento do enquadramento da Unidade Consumidora nº 1418455-0 na classe de Iluminação Pública.
+
+Na manifestação encaminhada pela distribuidora e acolhida por esta Agência, foi informado apenas que “as cargas não estão separadas”, conforme exigência regulamentar, razão pela qual a unidade não atenderia aos critérios para caracterização como Poder Público/Iluminação Pública.
+
+Entretanto, a decisão não identifica quais cargas, equipamentos ou instalações existentes na unidade consumidora impedem o seu enquadramento na classe de Iluminação Pública. Tal informação é indispensável para a adequada compreensão da decisão administrativa e para o exercício do contraditório por parte do interessado.
+
+Dessa forma, requer-se que a distribuidora seja instada a informar expressamente:
+
+Quais são as cargas ou equipamentos identificados na vistoria técnica que não se destinam à atividade de iluminação pública;
+
+Ressalta-se que as fotografias produzidas pela própria distribuidora durante a vistoria demonstram a existência de luminárias e refletores destinados à iluminação de bem público, não tendo sido apresentado, até o presente momento, qualquer registro fotográfico, relatório técnico ou descrição detalhada de carga incompatível com a classificação pleiteada.
+
+Assim, considerando que a fundamentação apresentada limita-se a afirmar genericamente que “as cargas não estão separadas”, sem indicar quais cargas seriam essas, solicita-se a complementação da análise técnica e a apresentação dos elementos concretos que embasaram a decisão, garantindo a transparência, a motivação dos atos administrativos e o pleno exercício do direito de defesa.
+
+Atenciosamente,
+
+---
+
+Registro-2026-06-15
+
+Garrafas de água: 2
+
+CHECAGEM DE E-MAILS
+
+1. ATUALIZAÇÃO DE PROTOCOLO: 0106098662622 - REC 018/2025 DE POÇO DE JOSÉ DE MOURA - Apenas a conclusão do protocolo, a reclamação já esta concluída
+2. ATUALIZAÇÃO DE PROTOCOLO: 
+
+
+---
+
+Registro-2026-06-16
+
+Garrafas de água: 3
+
+	O documento foi devolvido para ajustes pelos motivos listados abaixo. Ressaltamos que, após a correção, faz-se necessário realizar todo o trâmite novamente. Lembramos que todas as informações preenchidas no sistema devem ser as mesmas apresentadas no PDF.
+
+1 - Os períodos de avaliação incluídos no sistema (02/03/2026 a 12/06/2026) são diferentes dos períodos que constam no documento anexado em PDF (02/03/2026 a 02/07/2026). Assim, os períodos do sistema e do documento devem ser os mesmos, realize a unificação.
+
+2 - Verificamos que, no documento anexado em PDF, não consta a assinatura da concedente (HLA SERVICOS E SOLUCOES LTDA). Realize a correção.
+
+3 - Para um relatório de atividades de estágio, é essencial incluir a avaliação do seu supervisor. Realize a inclusão das informações.
+
+Estamos sem a assinatura do RUDA, e sem acesso ao e-mail da aennergia. 
+
+uma função, que receba como entrada o endereço de um pdf, E o endereço de onde o arquivo txt deve ser salvoo (endereço da passta+nome do documento txt). A função deve extrair o texto  em cada pagina do pdf e entre o texto de cada página ela deve por uma marcação divisória assim ========== PAGE 1 =======
+
+---
+
+Registro-2026-06-17
+
+Casos
+
+========== PAGE 4 ==========
+CLASSIFICAÇÃO: B4a ILUMINAÇÃO PÚBLICA -ILUMINACAO PÚBL
+
+========== PAGE 4 ==========
+CLASSIFICAÇÃO
+B3 PODER PUBLICO - MUNICIPAL
+
+pyinstaller --onefile --windowed Integralaiser.py
+
+git remote add origin https://github.com/INTEGRALAISER.git
+
+git remote add origin https://https://github.com/KymeraBoy/Integralaiser
+
+Unidades consumidoras de Ribeirão para fazer reclamação de custo de disponibilidade, são 22
+
+3315795
+3315835
+3315965
+3316090
+3316232
+3316503
+3316504
+3317459
+3317741
+3317749
+3318220
+3320737
+3321145
+6819353
+6819377
+6819381
+6819408
+6819418
+8056418
+8056421
+9057068
+9061471
+
+3315795, 3315835, 3315965, 3316090, 3316232, 3316503, 3316504, 3317459, 3317741, 3317749, 3318220, 3320737, 3321145, 6819353, 6819377, 6819381, 6819408, 6819418, 8056418, 8056421, 9057068, 9061471
+
+
+---
+
+Registro-2026-06-18
+
+Garrafas de água: 1
+
+Prefeitura Municipal de Araruna - PB
+gabpref@araruna.pb.gov.br
+08.927.105/0001-00
+(83) 3373-1666
+
+Prefeitura Municipal de Lucena - PB
+gabinete@lucena.pb.gov.br
+08.924.813/0001-80
+(83) 32931-352
+
+HLA
+85999139742
+
+
+4190
+6091
+5928
+5477
+5537
+5836
+4881
+6575
+6906
+7790
+6670
+6616
+
+
+ 5181 
+ 4787 
+ 5521 
+ 6653 
+ 6455 
+ 5828 
+ 6033 
+ 4190 
+ 6091 
+ 5928 
+ 5477 
+ 5537 
+
+set25 -5118- 32
+AGO25 -5181- 31
+JUL25 -4787 -32
+JUN25 -5521 -29
+MAI25 -6653 -32
+ABR25 -6455 -28
+MAR25 -5828 -30
+FEV25 -6033 -30
+JAN25 -4190 -28
+DEZ24 -6091 -33
+NOV24 -5928 -30
+OUT24 -5477 -29
+SET24 -5537 -33
+
+---
+
+Registro-2026-06-19
+
+Garrafas de água: 1
+
+Hoje tem bastante coisa nos e-mails
+
+Hoje fazer automação de relatório de pagamento
+e de cadastro de novo município
+e de organização de pasta de município
+
+Hora de fazer a automação de relatório de pagamento
+
+Raciocínio, O relatório de pagamento é um documento que possui a exigência de ser entregue em .docx, o que torna as automações dele mais difíceis, na verdade menos familiares. 
+Vou me preocupar por partes, a primeira é a tabela de Desenvolvimento de ação, ela possui variações, e são essas que vão dar mais trabalho, alguns dos elementos dela:
+
+o elemento base para a elaboração de um relatório de pagamento é um comprovante de pagamento, cada comprovante é oriundo de pelo menos uma reclamação. ele pode ser normal, complementar e de ajuste. Ele vai ter um valor, cada comprovante é atrelado a um único município. Dependendo do tipo pode ser que ele seja atrelado a outro (se ele for de ajuste ou complementar), pode acontecer de haver um pagamento complementar de uma reclamação cujo pagamento inicial foi feito em conjunto com outras. nesse caso deve-se por na tabela apenas os evento relativos a reclamação que esta recebendo pagamento complementar
+
+A tabela de desenvolvimento de ação lista de forma cronológica os eventos que deram origem a esse pagamento. Alguns eventos são particulares de cada reclamação envolvida no pagamento. 
+
+Elaboração da Reclamação XXX/XXX. (Dependendo do pagamento esse item pode aparecer mais de uma vez, caso ele seja feito para mais de uma reclamação)
+Envio da Reclamação XXX/XXX para a Concessionária.
+Deferimento da Reclamação XXX/XXX pela Concessionária.
+Recebimento do memorial de cálculo da reclamação XXX/XXX
+
+Devolução do valor deferido referente a reclamação XXX/XXX em conta corrente.
+
+Recebimento do comprovante de pagamento do valor deferido
+Devolução do valor complementar ao deferido em conta corrente
+Devolução da correção monetária em conta corrente.
+Recebimento do comprovante do pagamento complementar e da correção monetária.
+
+Primeiro: Pagamento Comum, Agrupado ou Isolado
+
+Chat estou configurando um modelo de relatório de pagamento no Word utilizando macros. a ideia é agilizar o processo de confecção deles, o desafio atual está sendo a automação do preenchimento da tabela de Desenvolvimento de ações, ela é um conjunto de todas as ações que levaram a esse pagamento ou são pertinentes a ele. ela possui duas colunas, a primeira corresponde as datas e a segunda as ações. Para começar eu quero saber como preencher a coluna de datas automaticamente a partir das informações de uma planilha que já possui as datas.
+
+
+========================================
+Prefeitura Municipal de Pedras de Fogo
+gabinete@pedrasdefogo.pb.gov.br
+09.072.455/0001-97
+(81) 3635-1081
+
+HLA
+85999139742
+
+Solicitação de Memorial da Cálculo
+
+Prezados,
+
+Esta manifestação é destinada a Energisa Paraíba
+
+Solicito o envio do memorial de cálculo referente à reclamação nº 001/2026, registrada junto à concessionária e já deferida, referente à unidade consumidora localizada no município de Pedras de Fogo.
+
+Até o momento, foi informado o deferimento da reclamação, porém não foi disponibilizado o detalhamento dos cálculos que fundamentaram o valor apurado. Dessa forma, requeiro o encaminhamento do respectivo memorial de cálculo, contendo a discriminação dos critérios, parâmetros e valores utilizados na apuração.
+
+Solicito que a resposta seja encaminhada pelos canais de contato cadastrados no protocolo.
+
+Atenciosamente
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+---
+
+Registro-2026-06-22
+
+Garrafas de água: 6/6
+
+O município possui bastantes TOIs
+Com o Histórico de consumo B4A já é possível comparar os valores dele como das faturas para verificar se houve alguma cobrança indevida.
+
+Terminei as demandas mais Grossas e que eu tava devendo mais, eu to querendo da um jeito definitova na questão da organização do drive, o documentaiser me servia muito bem, porém eu perdi ele, vou ter que refazer.
+
+Vamos fazer a parte de renomeação dos documentos contratuais
+
+PReciso de um botão para renomeação dos documentos contratuais, exitem uma serie de tipos de documentos, cada um é nomeado com um conjunto de informações
+
+MUNICIPIO
+CONTRATO, ADITIVO, RELATORIO DE ASSINATURAS, PUBLICAÇÃO, PROCURAÇÃO, KIT PREFEITO, 
+O relatório de assinaturas pode ser de contrato aditivo ou procuração, 
+publicação pode ser do contrato ou do aditivo
+o aditivo pode ser mais de um e são numerados
+
+MUNICIPIO TERMO TERMO TERMO
+
+Levantamento de deferimentos que aguardam pagamentos
+
+
+CACIMBA DE DENTRO		PB	RECLAMAÇÃO 017/2025	Cobrança indevida - Ausência parcela DIC/2
+CAPIM				PB	RECLAMAÇÃO 012/2025	Cobrança indevida - Ausência parcela DIC/2
+CATOLÉ DO ROCHA			PB	RECLAMAÇÃO 008/2026	Cobrança indevida - Enquadramento IP já corrigido
+PAULISTA			PB	RECLAMAÇÃO 001/2026	Cobrança indevida - Perdas nos reatores
+RIACHO DOS CAVALOS		PB	RECLAMAÇÃO 002/2025	Cobrança indevida - Enquadramento AES
+RIACHO DOS CAVALOS		PB	RECLAMAÇÃO 002/2026	Cobrança indevida - Ausência parcela DIC/2
+SÃO JOÃO DO RIO DO PEIXE	PB	RECLAMAÇÃO 016/2025	Cobrança indevida - Ausência parcela DIC/2
+SÃO MAMEDE			PB	RECLAMAÇÃO 038/2025	Cobrança indevida - Ausência parcela DIC/2
+SERRA NEGRA DO NORTE		RN	RECLAMAÇÃO 004/2025	Cobrança indevida - Enquadramento AES
+SERRA NEGRA DO NORTE		RN	RECLAMAÇÃO 005/2025	Cobrança indevida - Enquadramento AES
+
+---
+
+Registro-2026-06-23
+
+Garrafas de água: 2/6
+
+---
+
+Registro-2026-06-24
+
+Garrafas de água: 6/6
+
+E-mails:
+- atualização de protocolo: 0105970842519  
+- atualização de protocolo: 0105970802568 
+
+Enviar requerimentos inciais de Itaíba para a Neoenergia PE: 10
+
+Resolver o problema da compressão de arquivos depois - Consegui resolver
+
+Organizando o gerador de Anexos e de Sumario
+
+---
+
+Registro-2026-06-25
+
+Garrafas de água: 4/6
+
+Processo administrativo de Pombal Oficio 001/2026 - Enquadramento AES - Concluído na ANEEL
+
+Funcionamento da CONCERN
+-Fazer as reclamações aqui: https://clientescorporativos.neoenergiacosern.com.br/servicos/Paginas/orientacoes-gerais-contestacao-do-valor-da-fatura.aspx
+-Avisar nesse E-mail que uma reclamação foi protocolado: pedro.junior@neoenergia.com
+
+SITUAÇÃO DAS RECLAMAÇÕES DE SERRA GRANDE DO NORTE
+Não abrir nenhum protocolo na ANEEL que seja direcionado a COSERN
+
+1- Contestar - Solicitar provas e descrição das cargas
+2- Contestar - Solicitar provas e descrição das cargas
+3- Contestar - Solicitar provas e descrição das cargas
+4- Cobrar - Memorial de Cálculo e Pagamento (alegaram que enviaram dia 01/04/2026 o memorial junto com a solicitação de pagamento)
+5- Cobrar - Memorial de Cálculo e Pagamento (alegaram que enviaram dia 22/05/2026 o memorial) - Pagamento em faturas?
+6- Em analise na ANEEL
+
+Reabrindo o protocolo da REC 035/2025 de Poço de José de Moura
+Motivo da conclusão: Procuração não assinada
+Prezado(a) Ouvidor(a),
+
+No que se refere à justificativa apresentada na CE nº 0350/2025, observa-se que ela carece de qualquer fundamento técnico e prova material.
+
+A distribuidora afirma que a unidade atende a um quiosque com equipamentos eletroeletrônicos. Contudo, as imagens anexadas ao relatório limitam-se a mostrar fotos distintas da praça e do interior de um quiosque, sem apresentar qualquer registro técnico ou fotográfico que comprove que o referido quiosque está efetivamente conectado à rede de medição da UC 1220063-0.
+
+Diante disso, solicita-se que a concessionária apresente a comprovação técnica inequívoca da derivação elétrica para o quiosque.
+
+Atenciosamente,  
+
+
+(83) 3564-1001
+
+813223875
+
+113439100000193
+
+---
+
+Registro-2026-06-26
+
+Garrafas de água: 1/6
+Pomodoros: 1
+
+Atualização de e-mails
+- Protocolo 0105970912584 - REC 017/025 Conceição
+- REQ 001/2026 ITAÍBA - DEFERIMENTO E PROTOCOLO
+- REC 01/2026 - RIBEIRÃO - PROTOCOLO
+- REC 013/2026 - RIBEIRRÃO - PROTOCOLO
+
+
+RELATÓRIOS DE PAGAMENTO MAIS COMPLEXOS: EMPRESAS DE CASA
+
+Resolver questão de contestação na ANEEL
+Raciocínio:
+Estou bolando uma nova forma de enviar reclamações na ouvidoria da ANEEL
+A questão aqui é evitar por informações técnicas de contestação no resumo da manifestação, ela deve dizer apenas para qual concessionária ela é dedicada e informar que a argumentação esta no documento tal nos anexos.
+Escreva um resumo de contestação simples e genérico que possa ser usado em qualquer tipo de reclamação que vá ser feita na ANEEL
+
+ARGUMENTAÇÃO - REC 003/2026 - MIRANDA
+
+Preciso de uma argumentação contra um indeferimento feito pela concessionar
+o contexto é que a UC que estamos tratando esta enquandrade me poder publico, e nos fizemso uma reclamação pedindo a correção do enquadramento dela para IP, pois ela se trata de uma quadra de esportes, além do ressarcimento em dobro dos valores cobrados erronamentos em razação do enquadramento incorreto.
+A concessionária realizou a vistoria e cotastou que a carga era composta de 37 refletores, e apesar disso ela indeferieu a reclamação:
+"Esclarecemos que, na referência 01/2026 foi realizada visita in loco, onde identificamos que o local atende um campo de futebol e uma
+quadra de esportes, contendo 37 refletores, fato este confirmado mediante levantamento realizado in loco e com registro fotográfico.
+Diante do exposto e em conformidade com o disposto no artigo 189 da Resolução Normativa nº 1.000/2021 da Agência Nacional de Energia
+Elétrica, o exercício realizado não habilita a unidade para classificação de iluminação pública."
+Esse argumento deles não é suficiente , por isso estamos exigindo da aneel que avaie a situação.
+
+regras para fazer a argumentação, ela deve ser feita em um enumerate de látex
+deve se referir a concessionária, apenas como concession´ria
+os itens devem ser simples e curtos
+
+
+---
+
+Registro-2026-06-29
+
+Garrafas de água: 0/6
+
+Atualização de e-mails
+- Comprovante de pagaemento - REC 017/2025 - Conceição
+- REQ 005/2026 - Itaíba
+
+Reabrir protocolo na aneel - REC 036/2025 SÃO MAMEDE
+
+DADOS
+Prefeitura Municipal de São Mamede - PB
+ouvidoria@saomamede.pb.gov.br
+(83) 3462-1238
+08.922.718/0001-47
+
+ABRIR PROTOCOLO NA ANEEL - REC 003 E 005 DE 2026 MIRANDA
+
+Prefeitura Municipal de Miranda - MS
+prefeitura@miranda.ms.gov.br
+(67)3242-1508
+03.452.315/0001-68
+
+MAIS E-MAILS
+
+REQ 009/2026 Itaíba - OK
+Deferimentos e indeferimentos de reclamações de ribeirão
+005 - deferida
+001 - indeferida
+
+Reclamação em função de cobrança indevida de custo de disponibilidade
+
+---
+
+Registro-2026-06-30
+
+Garrafas de água: 6/6
+
+Leitura de E-mails: Nenhum e-mail novo pela manhã
+
+Contestação REC 003/2026 RIBEIRÃO 
+
+Contexto: A REC 003/2026 é de ENQUADRAMENTO IP. Só tínhamos acesso a faturas de 2025. A concessionária deu como resposta que a UC já estava enquadrada em B4A (Provavelmente isso ocorreu em 2026) A contestação passou a ser para IP já corrigida.
+
+Sem comunicação com a ANEEL

@@ -1,0 +1,32 @@
+Registro-2026-07-09
+
+Garrafas de água: 1/6
+
+Leitura de e-mails
+- Nenhum e-mail novo
+
+Controle da solicitação de documentos e informações sobreo faturamento de energia dos municípios. Arquivamento de documentações. Auditoria da fatura de energia. Análise, elaboração e ingresso de reclamações nas concessionárias. Alimentação das informações em planilha. 
+
+Atualização para os contratos, se o município
+Não tiver aditivio de representatividade, ou não estiver no contrato, cortar esse tópico do documento
+
+SE o município não tiver algo que prove poderes de representação, ele não deve ter o tópico de legitimidade
+Eu preciso de um indicador em cada arquivo de dado de município e um verificador na montagem do documento para esse tópico, Primeiro, fazer a checagem de quais municípios realmente não tem representatividade
+
+Situação da legitimidade
+
+não haver - retira o tópico de legitimidade
+ter no contrato - fica como já está
+ter no aditivo - modifica como já está para dizer em qual aditivo ele esta e em qual clausula
+
+A CONTRATADA encontra-se expressamente autorizada a representar a
+CONTRATANTE, perante a Agência Nacional de Energia Elétrica- ANEEL, a Agência Reguladora do Estado Da
+Paraíba- ARPB, bem como perante a concessionária local de distribuição de energia elétrica (atualmente
+denominada ENERGISA ou qualquer outra empresa que venha a sucedê-la), para todos os fins administrativos e
+regulatórios relacionados ao objeto deste contrato.
+
+	O documento foi devolvido para ajustes pelos motivos abaixo, não sendo necessário cancelar o cadastro, apenas editar. Após a correção, os trâmites devem ser realizados novamente, inclusive a emissão do documento, caso seja modelo UFC. Ressaltamos que todas as informações no sistema devem ser as mesmas do PDF.
+
+1. Os períodos de avaliação incluídos no sistema devem constar também no documento anexado em PDF, especificando o dia, mês e ano. Como isso não ocorreu, faça a inclusão do período (02/03/2026 a 02/07/2026) no PDF;
+2. Para um relatório de atividades de estágio, é essencial incluir a avaliação do seu supervisor. Realize a inclusão das informações.
+3. Verificamos que, no documento anexado em PDF, não consta a assinatura do(a) supervisor(a). Realize a correção.

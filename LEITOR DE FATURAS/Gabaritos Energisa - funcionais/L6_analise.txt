@@ -1,0 +1,1985 @@
+======================================================================
+ANÁLISE DETALHADA DE BLOCOS DE PDF
+======================================================================
+Arquivo          : C:\Users\Usuário 1\Documents\Inovve_Automação\LEITOR DE FATURAS\Gabaritos Energisa - funcionais\L6.pdf
+Data da análise  : 13/10/2026 11:19:38
+Total de páginas : 2
+Páginas analisadas: [1]
+
+Metadados:
+  title          : Conta Grupo Horo
+  author         : bocs2
+  creator        : PScript5.dll Version 5.2.2
+  producer       : GPL Ghostscript 10.04.0
+  format         : PDF 1.7
+  creationDate   : D:20250910134923-03'00'
+
+======================================================================
+📃 PÁGINA 1
+======================================================================
+  Dimensões        : 595.0 x 842.0 pts
+  Rotação          : 0°
+  Total de blocos  : 43
+    - Texto        : 41
+    - Imagem       : 2
+    - Outros       : 0
+  Texto bruto      : 1981 caracteres
+
+  🗺️  MAPA VISUAL DA PÁGINA (cada caractere = 1 bloco)
+     Dígitos 0-9 = blocos #0 a #9 | Letras A-Z = blocos #10 a #35 | * = #36+
+
+  ┌──────────────────────────────────────────────────────────────────────┐
+  │    111111111111111    WWWWWWWWWWWWWWWWW                              │
+  │    XXXXXXXXXXXXXXXXXXXWWWWWWWWWWWWWWWWWRRRRRRRRRRRRRRRRRRRRRRR       │
+  │    XXXXXXXXXXXXXXXXXXX SSSSSSSSSSSSSRRRRRRRRRRRRRRRRRRRRRRRRRR       │
+  │    4444LUUUUU          TTTTTTTTSSSSS               KKKKKKKKKKK       │
+  │    444444           HHHTTTTTTTTHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHH       │
+  │      666666666666666HHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHH       │
+  │    IIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIII        │
+  │   OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO        │
+  │   OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO        │
+  │   PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP        │
+  │   PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP        │
+  │                                                                      │
+  │                                                                      │
+  │    JJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJ        │
+  │    JJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJ        │
+  │    FFFFFFFFFF 889AAAA GGGGGGGGGGGGGGGGGGGGGGGGGGGG                   │
+  │    FFFFFFFFFF 88EEEEE GGGGGGGGGGGGGGGGGGGGGGGGGGGG                   │
+  │    FFFFFFFFFF777EEEEE                                                │
+  │    77777777777777777                                                 │
+  │                                                                      │
+  │                                                                      │
+  │                    YYYYYYYYYYYYYYYYYYYYYYY                           │
+  │                    YYYYYYYYYYYYYYYYYYYYYYY                           │
+  │       ********     *******   *****************                       │
+  │     ******************************************                       │
+  │     *************************                                        │
+  │                                                                      │
+  │                                                                      │
+  │                                                                      │
+  │                                                                      │
+  └──────────────────────────────────────────────────────────────────────┘
+
+  🔍 DETALHAMENTO DE CADA BLOCO
+
+┌────────────────────────────────────────────────────────────────────
+│ BLOCO #0 [IMAGEM]
+│ bbox = (0.0, 0.0, 559.3, 788.8)
+│ dimensões = 559.3 x 788.8 pts
+│ resolução = 1241 x 1750 px
+│ bits por componente = 8
+│ cores = 3
+└────────────────────────────────────────────────────────────────────
+
+┌────────────────────────────────────────────────────────────────────
+│ BLOCO #1 [TEXTO]
+│ bbox = (38.5, 9.1, 158.1, 30.2)
+│ linhas = 3  |  spans = 3
+├────────────────────────────────────────────────────────────────────
+│ LINHA 0  bbox=(38.5, 24.8, 85.9, 30.2)  dir=(1.0, 0.0)
+│   SPAN 0: "RUA SIMAO DIAS S/N"
+│     fonte      = Helvetica
+│     tamanho    = 4.68pt
+│     formatação = serifada
+│     cor        = #000000
+│     bbox       = (38.5, 24.8, 85.9, 30.2)
+│     origem     = (38.5, 29.2)
+│ LINHA 1  bbox=(38.5, 16.5, 158.1, 24.1)  dir=(1.0, 0.0)
+│   SPAN 0: "BARRACAO MUNICIPAL DE CULTURA"
+│     fonte      = Helvetica-Bold
+│     tamanho    = 6.60pt
+│     formatação = serifada, negrito
+│     cor        = #000000
+│     bbox       = (38.5, 16.5, 158.1, 24.1)
+│     origem     = (38.5, 22.7)
+│ LINHA 2  bbox=(38.5, 9.1, 106.5, 16.7)  dir=(1.0, 0.0)
+│   SPAN 0: "Domicílio de Entrega:"
+│     fonte      = Helvetica-Bold
+│     tamanho    = 6.60pt
+│     formatação = serifada, negrito
+│     cor        = #000000
+│     bbox       = (38.5, 9.1, 106.5, 16.7)
+│     origem     = (38.5, 15.2)
+├────────────────────────────────────────────────────────────────────
+│ TEXTO COMPLETO:
+│   RUA SIMAO DIAS S/N
+│   BARRACAO MUNICIPAL DE CULTURA
+│   Domicílio de Entrega:
+└────────────────────────────────────────────────────────────────────
+
+┌────────────────────────────────────────────────────────────────────
+│ BLOCO #2 [TEXTO]
+│ bbox = (37.1, 78.2, 72.0, 84.8)
+│ linhas = 1  |  spans = 1
+├────────────────────────────────────────────────────────────────────
+│ LINHA 0  bbox=(37.1, 78.2, 72.0, 84.8)  dir=(1.0, 0.0)
+│   SPAN 0: "MATRÍCULA:"
+│     fonte      = Helvetica-Bold
+│     tamanho    = 5.64pt
+│     formatação = serifada, negrito
+│     cor        = #000000
+│     bbox       = (37.1, 78.2, 72.0, 84.8)
+│     origem     = (37.1, 83.5)
+├────────────────────────────────────────────────────────────────────
+│ TEXTO COMPLETO:
+│   MATRÍCULA:
+└────────────────────────────────────────────────────────────────────
+
+┌────────────────────────────────────────────────────────────────────
+│ BLOCO #3 [TEXTO]
+│ bbox = (37.1, 53.6, 120.7, 75.9)
+│ linhas = 4  |  spans = 4
+├────────────────────────────────────────────────────────────────────
+│ LINHA 0  bbox=(61.9, 61.8, 120.7, 68.3)  dir=(1.0, 0.0)
+│   SPAN 0: "015 - 0140 - 420 - 0153"
+│     fonte      = Helvetica
+│     tamanho    = 5.64pt
+│     formatação = serifada
+│     cor        = #000000
+│     bbox       = (61.9, 61.8, 120.7, 68.3)
+│     origem     = (61.9, 67.1)
+│ LINHA 1  bbox=(37.1, 69.4, 77.0, 75.9)  dir=(1.0, 0.0)
+│   SPAN 0: "Nº do Medidor:"
+│     fonte      = Helvetica-Bold
+│     tamanho    = 5.64pt
+│     formatação = serifada, negrito
+│     cor        = #000000
+│     bbox       = (37.1, 69.4, 77.0, 75.9)
+│     origem     = (37.1, 74.6)
+│ LINHA 2  bbox=(37.1, 61.9, 58.8, 68.4)  dir=(1.0, 0.0)
+│   SPAN 0: "Roteiro:"
+│     fonte      = Helvetica-Bold
+│     tamanho    = 5.64pt
+│     formatação = serifada, negrito
+│     cor        = #000000
+│     bbox       = (37.1, 61.9, 58.8, 68.4)
+│     origem     = (37.1, 67.2)
+│ LINHA 3  bbox=(37.1, 53.6, 78.7, 60.2)  dir=(1.0, 0.0)
+│   SPAN 0: "Classe/Subcls.:"
+│     fonte      = Helvetica-Bold
+│     tamanho    = 5.64pt
+│     formatação = serifada, negrito
+│     cor        = #000000
+│     bbox       = (37.1, 53.6, 78.7, 60.2)
+│     origem     = (37.1, 58.9)
+├────────────────────────────────────────────────────────────────────
+│ TEXTO COMPLETO:
+│   015 - 0140 - 420 - 0153
+│   Nº do Medidor:
+│   Roteiro:
+│   Classe/Subcls.:
+└────────────────────────────────────────────────────────────────────
+
+┌────────────────────────────────────────────────────────────────────
+│ BLOCO #4 [TEXTO]
+│ bbox = (37.1, 86.9, 81.4, 93.4)
+│ linhas = 1  |  spans = 3
+├────────────────────────────────────────────────────────────────────
+│ LINHA 0  bbox=(37.1, 86.9, 81.4, 93.4)  dir=(1.0, 0.0)
+│   SPAN 0: "DOM.  ENT.:"
+│     fonte      = Helvetica-Bold
+│     tamanho    = 5.64pt
+│     formatação = serifada, negrito
+│     cor        = #000000
+│     bbox       = (37.1, 86.9, 69.1, 93.4)
+│     origem     = (37.1, 92.2)
+│   SPAN 1: " "
+│     fonte      = Helvetica-Bold
+│     tamanho    = 5.64pt
+│     formatação = serifada, negrito
+│     cor        = #000000
+│     bbox       = (69.1, 86.9, 72.0, 93.4)
+│     origem     = (69.1, 92.2)
+│   SPAN 2: "140"
+│     fonte      = Helvetica-Bold
+│     tamanho    = 5.64pt
+│     formatação = serifada, negrito
+│     cor        = #000000
+│     bbox       = (72.0, 86.9, 81.4, 93.4)
+│     origem     = (72.0, 92.2)
+├────────────────────────────────────────────────────────────────────
+│ TEXTO COMPLETO:
+│   DOM.  ENT.: 140
+└────────────────────────────────────────────────────────────────────
+
+┌────────────────────────────────────────────────────────────────────
+│ BLOCO #5 [IMAGEM]
+│ bbox = (0.0, 837.1, 559.3, 842.0)
+│ dimensões = 559.3 x 4.9 pts
+│ resolução = 1241 x 1750 px
+│ bits por componente = 8
+│ cores = 3
+└────────────────────────────────────────────────────────────────────
+
+┌────────────────────────────────────────────────────────────────────
+│ BLOCO #6 [TEXTO]
+│ bbox = (51.6, 146.2, 503.2, 163.6)
+│ linhas = 4  |  spans = 4
+├────────────────────────────────────────────────────────────────────
+│ LINHA 0  bbox=(51.6, 149.0, 120.7, 162.2)  dir=(1.0, 0.0)
+│   SPAN 0: "Janeiro/2020"
+│     fonte      = Helvetica-Bold
+│     tamanho    = 11.40pt
+│     formatação = serifada, negrito
+│     cor        = #000000
+│     bbox       = (51.6, 149.0, 120.7, 162.2)
+│     origem     = (51.6, 159.7)
+│ LINHA 1  bbox=(182.0, 149.0, 239.1, 162.2)  dir=(1.0, 0.0)
+│   SPAN 0: "31/01/2020"
+│     fonte      = Helvetica-Bold
+│     tamanho    = 11.40pt
+│     formatação = serifada, negrito
+│     cor        = #000000
+│     bbox       = (182.0, 149.0, 239.1, 162.2)
+│     origem     = (182.0, 159.7)
+│ LINHA 2  bbox=(303.5, 149.0, 360.6, 162.2)  dir=(1.0, 0.0)
+│   SPAN 0: "21/02/2020"
+│     fonte      = Helvetica-Bold
+│     tamanho    = 11.40pt
+│     formatação = serifada, negrito
+│     cor        = #000000
+│     bbox       = (303.5, 149.0, 360.6, 162.2)
+│     origem     = (303.5, 159.7)
+│ LINHA 3  bbox=(426.7, 146.2, 503.2, 163.6)  dir=(1.0, 0.0)
+│   SPAN 0: "3/391852-1"
+│     fonte      = Helvetica-Bold
+│     tamanho    = 15.12pt
+│     formatação = serifada, negrito
+│     cor        = #000000
+│     bbox       = (426.7, 146.2, 503.2, 163.6)
+│     origem     = (426.7, 160.3)
+├────────────────────────────────────────────────────────────────────
+│ TEXTO COMPLETO:
+│   Janeiro/2020
+│   31/01/2020
+│   21/02/2020
+│   3/391852-1
+└────────────────────────────────────────────────────────────────────
+
+┌────────────────────────────────────────────────────────────────────
+│ BLOCO #7 [TEXTO]
+│ bbox = (35.6, 479.4, 174.5, 485.9)
+│ linhas = 1  |  spans = 1
+├────────────────────────────────────────────────────────────────────
+│ LINHA 0  bbox=(35.6, 479.4, 174.5, 485.9)  dir=(1.0, 0.0)
+│   SPAN 0: "- Valor Encargo Uso Sist. Distr. (Ref 11/2019): R$ 14,24"
+│     fonte      = Helvetica
+│     tamanho    = 5.64pt
+│     formatação = serifada
+│     cor        = #000000
+│     bbox       = (35.6, 479.4, 174.5, 485.9)
+│     origem     = (35.6, 484.7)
+├────────────────────────────────────────────────────────────────────
+│ TEXTO COMPLETO:
+│   - Valor Encargo Uso Sist. Distr. (Ref 11/2019): R$ 14,24
+└────────────────────────────────────────────────────────────────────
+
+┌────────────────────────────────────────────────────────────────────
+│ BLOCO #8 [TEXTO]
+│ bbox = (133.1, 427.6, 176.6, 433.0)
+│ linhas = 2  |  spans = 2
+├────────────────────────────────────────────────────────────────────
+│ LINHA 0  bbox=(172.4, 427.6, 176.6, 433.0)  dir=(1.0, 0.0)
+│   SPAN 0: "%"
+│     fonte      = Helvetica
+│     tamanho    = 4.68pt
+│     formatação = serifada
+│     cor        = #000000
+│     bbox       = (172.4, 427.6, 176.6, 433.0)
+│     origem     = (172.4, 432.0)
+│ LINHA 1  bbox=(133.1, 427.6, 159.0, 433.0)  dir=(1.0, 0.0)
+│   SPAN 0: "VALOR (R$)"
+│     fonte      = Helvetica
+│     tamanho    = 4.68pt
+│     formatação = serifada
+│     cor        = #000000
+│     bbox       = (133.1, 427.6, 159.0, 433.0)
+│     origem     = (133.1, 432.0)
+├────────────────────────────────────────────────────────────────────
+│ TEXTO COMPLETO:
+│   %
+│   VALOR (R$)
+└────────────────────────────────────────────────────────────────────
+
+┌────────────────────────────────────────────────────────────────────
+│ BLOCO #9 [TEXTO]
+│ bbox = (150.6, 433.6, 181.6, 445.7)
+│ linhas = 4  |  spans = 4
+├────────────────────────────────────────────────────────────────────
+│ LINHA 0  bbox=(153.2, 433.6, 162.4, 439.0)  dir=(1.0, 0.0)
+│   SPAN 0: "9,93"
+│     fonte      = Helvetica
+│     tamanho    = 4.68pt
+│     formatação = serifada
+│     cor        = #000000
+│     bbox       = (153.2, 433.6, 162.4, 439.0)
+│     origem     = (153.2, 438.0)
+│ LINHA 1  bbox=(169.8, 433.6, 181.6, 439.0)  dir=(1.0, 0.0)
+│   SPAN 0: "27,09"
+│     fonte      = Helvetica
+│     tamanho    = 4.68pt
+│     formatação = serifada
+│     cor        = #000000
+│     bbox       = (169.8, 433.6, 181.6, 439.0)
+│     origem     = (169.8, 438.0)
+│ LINHA 2  bbox=(169.8, 440.3, 181.6, 445.7)  dir=(1.0, 0.0)
+│   SPAN 0: "39,13"
+│     fonte      = Helvetica
+│     tamanho    = 4.68pt
+│     formatação = serifada
+│     cor        = #000000
+│     bbox       = (169.8, 440.3, 181.6, 445.7)
+│     origem     = (169.8, 444.7)
+│ LINHA 3  bbox=(150.6, 440.3, 162.4, 445.7)  dir=(1.0, 0.0)
+│   SPAN 0: "14,34"
+│     fonte      = Helvetica
+│     tamanho    = 4.68pt
+│     formatação = serifada
+│     cor        = #000000
+│     bbox       = (150.6, 440.3, 162.4, 445.7)
+│     origem     = (150.6, 444.7)
+├────────────────────────────────────────────────────────────────────
+│ TEXTO COMPLETO:
+│   9,93
+│   27,09
+│   39,13
+│   14,34
+└────────────────────────────────────────────────────────────────────
+
+┌────────────────────────────────────────────────────────────────────
+│ BLOCO #10 [TEXTO]
+│ bbox = (153.2, 446.8, 181.6, 452.2)
+│ linhas = 2  |  spans = 2
+├────────────────────────────────────────────────────────────────────
+│ LINHA 0  bbox=(172.4, 446.8, 181.6, 452.2)  dir=(1.0, 0.0)
+│   SPAN 0: "2,65"
+│     fonte      = Helvetica
+│     tamanho    = 4.68pt
+│     formatação = serifada
+│     cor        = #000000
+│     bbox       = (172.4, 446.8, 181.6, 452.2)
+│     origem     = (172.4, 451.2)
+│ LINHA 1  bbox=(153.2, 446.8, 162.4, 452.2)  dir=(1.0, 0.0)
+│   SPAN 0: "0,97"
+│     fonte      = Helvetica
+│     tamanho    = 4.68pt
+│     formatação = serifada
+│     cor        = #000000
+│     bbox       = (153.2, 446.8, 162.4, 452.2)
+│     origem     = (153.2, 451.2)
+├────────────────────────────────────────────────────────────────────
+│ TEXTO COMPLETO:
+│   2,65
+│   0,97
+└────────────────────────────────────────────────────────────────────
+
+┌────────────────────────────────────────────────────────────────────
+│ BLOCO #11 [TEXTO]
+│ bbox = (153.2, 452.9, 181.6, 458.3)
+│ linhas = 2  |  spans = 2
+├────────────────────────────────────────────────────────────────────
+│ LINHA 0  bbox=(172.4, 452.9, 181.6, 458.3)  dir=(1.0, 0.0)
+│   SPAN 0: "5,40"
+│     fonte      = Helvetica
+│     tamanho    = 4.68pt
+│     formatação = serifada
+│     cor        = #000000
+│     bbox       = (172.4, 452.9, 181.6, 458.3)
+│     origem     = (172.4, 457.3)
+│ LINHA 1  bbox=(153.2, 452.9, 162.4, 458.3)  dir=(1.0, 0.0)
+│   SPAN 0: "1,98"
+│     fonte      = Helvetica
+│     tamanho    = 4.68pt
+│     formatação = serifada
+│     cor        = #000000
+│     bbox       = (153.2, 452.9, 162.4, 458.3)
+│     origem     = (153.2, 457.3)
+├────────────────────────────────────────────────────────────────────
+│ TEXTO COMPLETO:
+│   5,40
+│   1,98
+└────────────────────────────────────────────────────────────────────
+
+┌────────────────────────────────────────────────────────────────────
+│ BLOCO #12 [TEXTO]
+│ bbox = (153.2, 459.3, 181.6, 464.7)
+│ linhas = 2  |  spans = 2
+├────────────────────────────────────────────────────────────────────
+│ LINHA 0  bbox=(169.8, 459.3, 181.6, 464.7)  dir=(1.0, 0.0)
+│   SPAN 0: "25,73"
+│     fonte      = Helvetica
+│     tamanho    = 4.68pt
+│     formatação = serifada
+│     cor        = #000000
+│     bbox       = (169.8, 459.3, 181.6, 464.7)
+│     origem     = (169.8, 463.7)
+│ LINHA 1  bbox=(153.2, 459.3, 162.4, 464.7)  dir=(1.0, 0.0)
+│   SPAN 0: "9,43"
+│     fonte      = Helvetica
+│     tamanho    = 4.68pt
+│     formatação = serifada
+│     cor        = #000000
+│     bbox       = (153.2, 459.3, 162.4, 464.7)
+│     origem     = (153.2, 463.7)
+├────────────────────────────────────────────────────────────────────
+│ TEXTO COMPLETO:
+│   25,73
+│   9,43
+└────────────────────────────────────────────────────────────────────
+
+┌────────────────────────────────────────────────────────────────────
+│ BLOCO #13 [TEXTO]
+│ bbox = (153.2, 466.0, 181.6, 471.4)
+│ linhas = 2  |  spans = 2
+├────────────────────────────────────────────────────────────────────
+│ LINHA 0  bbox=(172.4, 466.0, 181.6, 471.4)  dir=(1.0, 0.0)
+│   SPAN 0: "0,00"
+│     fonte      = Helvetica
+│     tamanho    = 4.68pt
+│     formatação = serifada
+│     cor        = #000000
+│     bbox       = (172.4, 466.0, 181.6, 471.4)
+│     origem     = (172.4, 470.4)
+│ LINHA 1  bbox=(153.2, 466.0, 162.4, 471.4)  dir=(1.0, 0.0)
+│   SPAN 0: "0,00"
+│     fonte      = Helvetica
+│     tamanho    = 4.68pt
+│     formatação = serifada
+│     cor        = #000000
+│     bbox       = (153.2, 466.0, 162.4, 471.4)
+│     origem     = (153.2, 470.4)
+├────────────────────────────────────────────────────────────────────
+│ TEXTO COMPLETO:
+│   0,00
+│   0,00
+└────────────────────────────────────────────────────────────────────
+
+┌────────────────────────────────────────────────────────────────────
+│ BLOCO #14 [TEXTO]
+│ bbox = (150.6, 472.4, 181.8, 477.8)
+│ linhas = 2  |  spans = 2
+├────────────────────────────────────────────────────────────────────
+│ LINHA 0  bbox=(167.3, 472.4, 181.8, 477.8)  dir=(1.0, 0.0)
+│   SPAN 0: "100,00"
+│     fonte      = Helvetica
+│     tamanho    = 4.68pt
+│     formatação = serifada
+│     cor        = #000000
+│     bbox       = (167.3, 472.4, 181.8, 477.8)
+│     origem     = (167.3, 476.8)
+│ LINHA 1  bbox=(150.6, 472.4, 162.4, 477.8)  dir=(1.0, 0.0)
+│   SPAN 0: "36,65"
+│     fonte      = Helvetica
+│     tamanho    = 4.68pt
+│     formatação = serifada
+│     cor        = #000000
+│     bbox       = (150.6, 472.4, 162.4, 477.8)
+│     origem     = (150.6, 476.8)
+├────────────────────────────────────────────────────────────────────
+│ TEXTO COMPLETO:
+│   100,00
+│   36,65
+└────────────────────────────────────────────────────────────────────
+
+┌────────────────────────────────────────────────────────────────────
+│ BLOCO #15 [TEXTO]
+│ bbox = (36.4, 427.6, 115.1, 477.8)
+│ linhas = 8  |  spans = 8
+├────────────────────────────────────────────────────────────────────
+│ LINHA 0  bbox=(61.7, 427.6, 99.4, 433.0)  dir=(1.0, 0.0)
+│   SPAN 0: "DISCRIMINAÇÃO"
+│     fonte      = Helvetica
+│     tamanho    = 4.68pt
+│     formatação = serifada
+│     cor        = #000000
+│     bbox       = (61.7, 427.6, 99.4, 433.0)
+│     origem     = (61.7, 432.0)
+│ LINHA 1  bbox=(36.4, 433.6, 93.0, 439.0)  dir=(1.0, 0.0)
+│   SPAN 0: "SERVIÇO DISTRIBUIÇÃO "
+│     fonte      = Helvetica
+│     tamanho    = 4.68pt
+│     formatação = serifada
+│     cor        = #000000
+│     bbox       = (36.4, 433.6, 93.0, 439.0)
+│     origem     = (36.4, 438.0)
+│ LINHA 2  bbox=(36.4, 440.3, 86.8, 445.7)  dir=(1.0, 0.0)
+│   SPAN 0: "COMPRA DE ENERGIA"
+│     fonte      = Helvetica
+│     tamanho    = 4.68pt
+│     formatação = serifada
+│     cor        = #000000
+│     bbox       = (36.4, 440.3, 86.8, 445.7)
+│     origem     = (36.4, 444.7)
+│ LINHA 3  bbox=(36.4, 446.8, 100.2, 452.2)  dir=(1.0, 0.0)
+│   SPAN 0: "SERVIÇO DE TRANSMISSÃO"
+│     fonte      = Helvetica
+│     tamanho    = 4.68pt
+│     formatação = serifada
+│     cor        = #000000
+│     bbox       = (36.4, 446.8, 100.2, 452.2)
+│     origem     = (36.4, 451.2)
+│ LINHA 4  bbox=(36.4, 452.9, 89.0, 458.3)  dir=(1.0, 0.0)
+│   SPAN 0: "ENCARGOS SETORIAIS"
+│     fonte      = Helvetica
+│     tamanho    = 4.68pt
+│     formatação = serifada
+│     cor        = #000000
+│     bbox       = (36.4, 452.9, 89.0, 458.3)
+│     origem     = (36.4, 457.3)
+│ LINHA 5  bbox=(36.4, 459.3, 115.1, 464.7)  dir=(1.0, 0.0)
+│   SPAN 0: "IMPOSTOS DIRETOS E ENCARGOS"
+│     fonte      = Helvetica
+│     tamanho    = 4.68pt
+│     formatação = serifada
+│     cor        = #000000
+│     bbox       = (36.4, 459.3, 115.1, 464.7)
+│     origem     = (36.4, 463.7)
+│ LINHA 6  bbox=(36.4, 466.0, 81.5, 471.4)  dir=(1.0, 0.0)
+│   SPAN 0: "OUTROS SERVIÇOS"
+│     fonte      = Helvetica
+│     tamanho    = 4.68pt
+│     formatação = serifada
+│     cor        = #000000
+│     bbox       = (36.4, 466.0, 81.5, 471.4)
+│     origem     = (36.4, 470.4)
+│ LINHA 7  bbox=(73.3, 472.4, 87.7, 477.8)  dir=(1.0, 0.0)
+│   SPAN 0: "TOTAL"
+│     fonte      = Helvetica
+│     tamanho    = 4.68pt
+│     formatação = serifada
+│     cor        = #000000
+│     bbox       = (73.3, 472.4, 87.7, 477.8)
+│     origem     = (73.3, 476.8)
+├────────────────────────────────────────────────────────────────────
+│ TEXTO COMPLETO:
+│   DISCRIMINAÇÃO
+│   SERVIÇO DISTRIBUIÇÃO 
+│   COMPRA DE ENERGIA
+│   SERVIÇO DE TRANSMISSÃO
+│   ENCARGOS SETORIAIS
+│   IMPOSTOS DIRETOS E ENCARGOS
+│   OUTROS SERVIÇOS
+│   TOTAL
+└────────────────────────────────────────────────────────────────────
+
+┌────────────────────────────────────────────────────────────────────
+│ BLOCO #16 [TEXTO]
+│ bbox = (203.8, 422.9, 425.5, 439.1)
+│ linhas = 2  |  spans = 2
+├────────────────────────────────────────────────────────────────────
+│ LINHA 0  bbox=(371.3, 422.9, 425.5, 438.3)  dir=(1.0, 0.0)
+│   SPAN 0: "R$ 36,65"
+│     fonte      = Helvetica-Bold
+│     tamanho    = 13.32pt
+│     formatação = serifada, negrito
+│     cor        = #000000
+│     bbox       = (371.3, 422.9, 425.5, 438.3)
+│     origem     = (371.3, 435.4)
+│ LINHA 1  bbox=(203.8, 423.7, 270.7, 439.1)  dir=(1.0, 0.0)
+│   SPAN 0: "21/02/2020"
+│     fonte      = Helvetica-Bold
+│     tamanho    = 13.32pt
+│     formatação = serifada, negrito
+│     cor        = #000000
+│     bbox       = (203.8, 423.7, 270.7, 439.1)
+│     origem     = (203.8, 436.2)
+├────────────────────────────────────────────────────────────────────
+│ TEXTO COMPLETO:
+│   R$ 36,65
+│   21/02/2020
+└────────────────────────────────────────────────────────────────────
+
+┌────────────────────────────────────────────────────────────────────
+│ BLOCO #17 [TEXTO]
+│ bbox = (183.8, 116.3, 527.3, 125.0)
+│ linhas = 3  |  spans = 3
+├────────────────────────────────────────────────────────────────────
+│ LINHA 0  bbox=(478.6, 116.3, 527.3, 125.0)  dir=(1.0, 0.0)
+│   SPAN 0: "0000391852-1"
+│     fonte      = Helvetica
+│     tamanho    = 7.56pt
+│     formatação = serifada
+│     cor        = #000000
+│     bbox       = (478.6, 116.3, 527.3, 125.0)
+│     origem     = (478.6, 123.4)
+│ LINHA 1  bbox=(342.7, 116.3, 467.3, 125.0)  dir=(1.0, 0.0)
+│   SPAN 0: "Identificador para Débito Automático:"
+│     fonte      = Helvetica
+│     tamanho    = 7.56pt
+│     formatação = serifada
+│     cor        = #000000
+│     bbox       = (342.7, 116.3, 467.3, 125.0)
+│     origem     = (342.7, 123.4)
+│ LINHA 2  bbox=(183.8, 116.3, 255.2, 125.0)  dir=(1.0, 0.0)
+│   SPAN 0: "Emissão: 24/01/2020"
+│     fonte      = Helvetica
+│     tamanho    = 7.56pt
+│     formatação = serifada
+│     cor        = #000000
+│     bbox       = (183.8, 116.3, 255.2, 125.0)
+│     origem     = (183.8, 123.4)
+├────────────────────────────────────────────────────────────────────
+│ TEXTO COMPLETO:
+│   0000391852-1
+│   Identificador para Débito Automático:
+│   Emissão: 24/01/2020
+└────────────────────────────────────────────────────────────────────
+
+┌────────────────────────────────────────────────────────────────────
+│ BLOCO #18 [TEXTO]
+│ bbox = (35.0, 185.9, 520.2, 201.3)
+│ linhas = 20  |  spans = 22
+├────────────────────────────────────────────────────────────────────
+│ LINHA 0  bbox=(35.0, 193.1, 75.3, 199.6)  dir=(1.0, 0.0)
+│   SPAN 0: "CCI"
+│     fonte      = Helvetica-Bold
+│     tamanho    = 5.64pt
+│     formatação = serifada, negrito
+│     cor        = #000000
+│     bbox       = (35.0, 193.1, 44.8, 199.6)
+│     origem     = (35.0, 198.4)
+│   SPAN 1: " "
+│     fonte      = Helvetica-Bold
+│     tamanho    = 5.64pt
+│     formatação = serifada, negrito
+│     cor        = #000000
+│     bbox       = (44.8, 193.1, 48.5, 199.6)
+│     origem     = (44.8, 198.4)
+│   SPAN 2: "Descrição"
+│     fonte      = Helvetica-Bold
+│     tamanho    = 5.64pt
+│     formatação = serifada, negrito
+│     cor        = #000000
+│     bbox       = (48.5, 193.1, 75.3, 199.6)
+│     origem     = (48.5, 198.4)
+│ LINHA 1  bbox=(171.2, 193.1, 202.5, 199.6)  dir=(1.0, 0.0)
+│   SPAN 0: "Quantidade"
+│     fonte      = Helvetica-Bold
+│     tamanho    = 5.64pt
+│     formatação = serifada, negrito
+│     cor        = #000000
+│     bbox       = (171.2, 193.1, 202.5, 199.6)
+│     origem     = (171.2, 198.4)
+│ LINHA 2  bbox=(460.0, 185.9, 481.5, 192.4)  dir=(1.0, 0.0)
+│   SPAN 0: "PIS (R$)"
+│     fonte      = Helvetica-Bold
+│     tamanho    = 5.64pt
+│     formatação = serifada, negrito
+│     cor        = #000000
+│     bbox       = (460.0, 185.9, 481.5, 192.4)
+│     origem     = (460.0, 191.2)
+│ LINHA 3  bbox=(487.9, 185.9, 520.2, 192.4)  dir=(1.0, 0.0)
+│   SPAN 0: "COFINS(R$)"
+│     fonte      = Helvetica-Bold
+│     tamanho    = 5.64pt
+│     formatação = serifada, negrito
+│     cor        = #000000
+│     bbox       = (487.9, 185.9, 520.2, 192.4)
+│     origem     = (487.9, 191.2)
+│ LINHA 4  bbox=(455.5, 193.1, 481.5, 199.6)  dir=(1.0, 0.0)
+│   SPAN 0: "(0,7074%)"
+│     fonte      = Helvetica-Bold
+│     tamanho    = 5.64pt
+│     formatação = serifada, negrito
+│     cor        = #000000
+│     bbox       = (455.5, 193.1, 481.5, 199.6)
+│     origem     = (455.5, 198.4)
+│ LINHA 5  bbox=(494.2, 193.1, 520.2, 199.6)  dir=(1.0, 0.0)
+│   SPAN 0: "(3,2584%)"
+│     fonte      = Helvetica-Bold
+│     tamanho    = 5.64pt
+│     formatação = serifada, negrito
+│     cor        = #000000
+│     bbox       = (494.2, 193.1, 520.2, 199.6)
+│     origem     = (494.2, 198.4)
+│ LINHA 6  bbox=(213.0, 188.2, 234.4, 194.7)  dir=(1.0, 0.0)
+│   SPAN 0: "Tarifa s/"
+│     fonte      = Helvetica-Bold
+│     tamanho    = 5.64pt
+│     formatação = serifada, negrito
+│     cor        = #000000
+│     bbox       = (213.0, 188.2, 234.4, 194.7)
+│     origem     = (213.0, 193.4)
+│ LINHA 7  bbox=(211.9, 194.8, 234.4, 201.3)  dir=(1.0, 0.0)
+│   SPAN 0: "Tributos"
+│     fonte      = Helvetica-Bold
+│     tamanho    = 5.64pt
+│     formatação = serifada, negrito
+│     cor        = #000000
+│     bbox       = (211.9, 194.8, 234.4, 201.3)
+│     origem     = (211.9, 200.0)
+│ LINHA 8  bbox=(252.4, 188.2, 273.7, 194.7)  dir=(1.0, 0.0)
+│   SPAN 0: "Tarifa c/"
+│     fonte      = Helvetica-Bold
+│     tamanho    = 5.64pt
+│     formatação = serifada, negrito
+│     cor        = #000000
+│     bbox       = (252.4, 188.2, 273.7, 194.7)
+│     origem     = (252.4, 193.4)
+│ LINHA 9  bbox=(251.3, 194.8, 273.7, 201.3)  dir=(1.0, 0.0)
+│   SPAN 0: "Tributos"
+│     fonte      = Helvetica-Bold
+│     tamanho    = 5.64pt
+│     formatação = serifada, negrito
+│     cor        = #000000
+│     bbox       = (251.3, 194.8, 273.7, 201.3)
+│     origem     = (251.3, 200.0)
+│ LINHA 10  bbox=(284.3, 188.2, 312.8, 194.7)  dir=(1.0, 0.0)
+│   SPAN 0: "Valor Total"
+│     fonte      = Helvetica-Bold
+│     tamanho    = 5.64pt
+│     formatação = serifada, negrito
+│     cor        = #000000
+│     bbox       = (284.3, 188.2, 312.8, 194.7)
+│     origem     = (284.3, 193.4)
+│ LINHA 11  bbox=(301.8, 194.8, 312.8, 201.3)  dir=(1.0, 0.0)
+│   SPAN 0: "(R$)"
+│     fonte      = Helvetica-Bold
+│     tamanho    = 5.64pt
+│     formatação = serifada, negrito
+│     cor        = #000000
+│     bbox       = (301.8, 194.8, 312.8, 201.3)
+│     origem     = (301.8, 200.0)
+│ LINHA 12  bbox=(322.2, 188.2, 350.6, 194.7)  dir=(1.0, 0.0)
+│   SPAN 0: "Base Calc."
+│     fonte      = Helvetica-Bold
+│     tamanho    = 5.64pt
+│     formatação = serifada, negrito
+│     cor        = #000000
+│     bbox       = (322.2, 188.2, 350.6, 194.7)
+│     origem     = (322.2, 193.4)
+│ LINHA 13  bbox=(325.6, 194.8, 350.6, 201.3)  dir=(1.0, 0.0)
+│   SPAN 0: "ICMS(R$)"
+│     fonte      = Helvetica-Bold
+│     tamanho    = 5.64pt
+│     formatação = serifada, negrito
+│     cor        = #000000
+│     bbox       = (325.6, 194.8, 350.6, 201.3)
+│     origem     = (325.6, 200.0)
+│ LINHA 14  bbox=(352.7, 188.2, 371.2, 194.7)  dir=(1.0, 0.0)
+│   SPAN 0: "% Aliq."
+│     fonte      = Helvetica-Bold
+│     tamanho    = 5.64pt
+│     formatação = serifada, negrito
+│     cor        = #000000
+│     bbox       = (352.7, 188.2, 371.2, 194.7)
+│     origem     = (352.7, 193.4)
+│ LINHA 15  bbox=(354.8, 194.8, 368.9, 201.3)  dir=(1.0, 0.0)
+│   SPAN 0: "ICMS"
+│     fonte      = Helvetica-Bold
+│     tamanho    = 5.64pt
+│     formatação = serifada, negrito
+│     cor        = #000000
+│     bbox       = (354.8, 194.8, 368.9, 201.3)
+│     origem     = (354.8, 200.0)
+│ LINHA 16  bbox=(390.0, 188.2, 404.1, 194.7)  dir=(1.0, 0.0)
+│   SPAN 0: "ICMS"
+│     fonte      = Helvetica-Bold
+│     tamanho    = 5.64pt
+│     formatação = serifada, negrito
+│     cor        = #000000
+│     bbox       = (390.0, 188.2, 404.1, 194.7)
+│     origem     = (390.0, 193.4)
+│ LINHA 17  bbox=(391.4, 194.8, 404.0, 201.3)  dir=(1.0, 0.0)
+│   SPAN 0: " (R$)"
+│     fonte      = Helvetica-Bold
+│     tamanho    = 5.64pt
+│     formatação = serifada, negrito
+│     cor        = #000000
+│     bbox       = (391.4, 194.8, 404.0, 201.3)
+│     origem     = (391.4, 200.0)
+│ LINHA 18  bbox=(415.3, 188.2, 443.8, 194.7)  dir=(1.0, 0.0)
+│   SPAN 0: "Base Calc."
+│     fonte      = Helvetica-Bold
+│     tamanho    = 5.64pt
+│     formatação = serifada, negrito
+│     cor        = #000000
+│     bbox       = (415.3, 188.2, 443.8, 194.7)
+│     origem     = (415.3, 193.4)
+│ LINHA 19  bbox=(407.4, 194.8, 451.8, 201.3)  dir=(1.0, 0.0)
+│   SPAN 0: "PIS/COFINS (R$)"
+│     fonte      = Helvetica-Bold
+│     tamanho    = 5.64pt
+│     formatação = serifada, negrito
+│     cor        = #000000
+│     bbox       = (407.4, 194.8, 451.8, 201.3)
+│     origem     = (407.4, 200.0)
+├────────────────────────────────────────────────────────────────────
+│ TEXTO COMPLETO:
+│   CCI Descrição
+│   Quantidade
+│   PIS (R$)
+│   COFINS(R$)
+│   (0,7074%)
+│   (3,2584%)
+│   Tarifa s/
+│   Tributos
+│   Tarifa c/
+│   Tributos
+│   Valor Total
+│   (R$)
+│   Base Calc.
+│   ICMS(R$)
+│   % Aliq.
+│   ICMS
+│   ICMS
+│    (R$)
+│   Base Calc.
+│   PIS/COFINS (R$)
+└────────────────────────────────────────────────────────────────────
+
+┌────────────────────────────────────────────────────────────────────
+│ BLOCO #19 [TEXTO]
+│ bbox = (34.2, 390.7, 520.2, 397.2)
+│ linhas = 8  |  spans = 8
+├────────────────────────────────────────────────────────────────────
+│ LINHA 0  bbox=(34.2, 390.7, 127.5, 397.2)  dir=(1.0, 0.0)
+│   SPAN 0: "CCI: Código de Classificação do Item"
+│     fonte      = Helvetica
+│     tamanho    = 5.64pt
+│     formatação = serifada
+│     cor        = #000000
+│     bbox       = (34.2, 390.7, 127.5, 397.2)
+│     origem     = (34.2, 396.0)
+│ LINHA 1  bbox=(241.1, 390.7, 254.4, 397.2)  dir=(1.0, 0.0)
+│   SPAN 0: "Total:"
+│     fonte      = Helvetica
+│     tamanho    = 5.64pt
+│     formatação = serifada
+│     cor        = #000000
+│     bbox       = (241.1, 390.7, 254.4, 397.2)
+│     origem     = (241.1, 396.0)
+│ LINHA 2  bbox=(509.3, 390.7, 520.2, 397.2)  dir=(1.0, 0.0)
+│   SPAN 0: "1,13"
+│     fonte      = Helvetica
+│     tamanho    = 5.64pt
+│     formatação = serifada
+│     cor        = #000000
+│     bbox       = (509.3, 390.7, 520.2, 397.2)
+│     origem     = (509.3, 396.0)
+│ LINHA 3  bbox=(470.6, 390.7, 481.6, 397.2)  dir=(1.0, 0.0)
+│   SPAN 0: "0,24"
+│     fonte      = Helvetica
+│     tamanho    = 5.64pt
+│     formatação = serifada
+│     cor        = #000000
+│     bbox       = (470.6, 390.7, 481.6, 397.2)
+│     origem     = (470.6, 396.0)
+│ LINHA 4  bbox=(438.4, 390.7, 452.4, 397.2)  dir=(1.0, 0.0)
+│   SPAN 0: "34,86"
+│     fonte      = Helvetica
+│     tamanho    = 5.64pt
+│     formatação = serifada
+│     cor        = #000000
+│     bbox       = (438.4, 390.7, 452.4, 397.2)
+│     origem     = (438.4, 396.0)
+│ LINHA 5  bbox=(393.0, 390.7, 403.9, 397.2)  dir=(1.0, 0.0)
+│   SPAN 0: "6,27"
+│     fonte      = Helvetica
+│     tamanho    = 5.64pt
+│     formatação = serifada
+│     cor        = #000000
+│     bbox       = (393.0, 390.7, 403.9, 397.2)
+│     origem     = (393.0, 396.0)
+│ LINHA 6  bbox=(336.5, 390.7, 350.5, 397.2)  dir=(1.0, 0.0)
+│   SPAN 0: "34,86"
+│     fonte      = Helvetica
+│     tamanho    = 5.64pt
+│     formatação = serifada
+│     cor        = #000000
+│     bbox       = (336.5, 390.7, 350.5, 397.2)
+│     origem     = (336.5, 396.0)
+│ LINHA 7  bbox=(298.8, 390.7, 312.9, 397.2)  dir=(1.0, 0.0)
+│   SPAN 0: "36,65"
+│     fonte      = Helvetica
+│     tamanho    = 5.64pt
+│     formatação = serifada
+│     cor        = #000000
+│     bbox       = (298.8, 390.7, 312.9, 397.2)
+│     origem     = (298.8, 396.0)
+├────────────────────────────────────────────────────────────────────
+│ TEXTO COMPLETO:
+│   CCI: Código de Classificação do Item
+│   Total:
+│   1,13
+│   0,24
+│   34,86
+│   6,27
+│   34,86
+│   36,65
+└────────────────────────────────────────────────────────────────────
+
+┌────────────────────────────────────────────────────────────────────
+│ BLOCO #20 [TEXTO]
+│ bbox = (445.1, 61.6, 528.7, 74.1)
+│ linhas = 2  |  spans = 2
+├────────────────────────────────────────────────────────────────────
+│ LINHA 0  bbox=(486.0, 67.5, 528.0, 74.1)  dir=(1.0, 0.0)
+│   SPAN 0: "Nº.: 020.662.667"
+│     fonte      = Helvetica
+│     tamanho    = 5.64pt
+│     formatação = serifada
+│     cor        = #000000
+│     bbox       = (486.0, 67.5, 528.0, 74.1)
+│     origem     = (486.0, 72.8)
+│ LINHA 1  bbox=(445.1, 61.6, 528.7, 67.0)  dir=(1.0, 0.0)
+│   SPAN 0: "Nota Fiscal/Conta de Energia Elétrica"
+│     fonte      = Helvetica-Bold
+│     tamanho    = 4.68pt
+│     formatação = serifada, negrito
+│     cor        = #000000
+│     bbox       = (445.1, 61.6, 528.7, 67.0)
+│     origem     = (445.1, 66.0)
+├────────────────────────────────────────────────────────────────────
+│ TEXTO COMPLETO:
+│   Nº.: 020.662.667
+│   Nota Fiscal/Conta de Energia Elétrica
+└────────────────────────────────────────────────────────────────────
+
+┌────────────────────────────────────────────────────────────────────
+│ BLOCO #21 [TEXTO]
+│ bbox = (75.5, 78.2, 118.7, 84.7)
+│ linhas = 1  |  spans = 1
+├────────────────────────────────────────────────────────────────────
+│ LINHA 0  bbox=(75.5, 78.2, 118.7, 84.7)  dir=(1.0, 0.0)
+│   SPAN 0: "391852-2020-1-5"
+│     fonte      = Helvetica
+│     tamanho    = 5.64pt
+│     formatação = serifada
+│     cor        = #000000
+│     bbox       = (75.5, 78.2, 118.7, 84.7)
+│     origem     = (75.5, 83.5)
+├────────────────────────────────────────────────────────────────────
+│ TEXTO COMPLETO:
+│   391852-2020-1-5
+└────────────────────────────────────────────────────────────────────
+
+┌────────────────────────────────────────────────────────────────────
+│ BLOCO #22 [TEXTO]
+│ bbox = (33.5, 203.3, 520.2, 209.8)
+│ linhas = 8  |  spans = 10
+├────────────────────────────────────────────────────────────────────
+│ LINHA 0  bbox=(33.5, 203.3, 110.5, 209.8)  dir=(1.0, 0.0)
+│   SPAN 0: "0601"
+│     fonte      = Helvetica
+│     tamanho    = 5.64pt
+│     formatação = serifada
+│     cor        = #000000
+│     bbox       = (33.5, 203.3, 46.0, 209.8)
+│     origem     = (33.5, 208.6)
+│   SPAN 1: " "
+│     fonte      = Helvetica
+│     tamanho    = 5.64pt
+│     formatação = serifada
+│     cor        = #000000
+│     bbox       = (46.0, 203.3, 48.5, 209.8)
+│     origem     = (46.0, 208.6)
+│   SPAN 2: "Custo de Disponibilidade"
+│     fonte      = Helvetica
+│     tamanho    = 5.64pt
+│     formatação = serifada
+│     cor        = #000000
+│     bbox       = (48.5, 203.3, 110.5, 209.8)
+│     origem     = (48.5, 208.6)
+│ LINHA 1  bbox=(336.5, 203.3, 350.5, 209.8)  dir=(1.0, 0.0)
+│   SPAN 0: "34,00"
+│     fonte      = Helvetica
+│     tamanho    = 5.64pt
+│     formatação = serifada
+│     cor        = #000000
+│     bbox       = (336.5, 203.3, 350.5, 209.8)
+│     origem     = (336.5, 208.6)
+│ LINHA 2  bbox=(362.2, 203.3, 368.4, 209.8)  dir=(1.0, 0.0)
+│   SPAN 0: "18"
+│     fonte      = Helvetica
+│     tamanho    = 5.64pt
+│     formatação = serifada
+│     cor        = #000000
+│     bbox       = (362.2, 203.3, 368.4, 209.8)
+│     origem     = (362.2, 208.6)
+│ LINHA 3  bbox=(470.6, 203.3, 481.6, 209.8)  dir=(1.0, 0.0)
+│   SPAN 0: "0,24"
+│     fonte      = Helvetica
+│     tamanho    = 5.64pt
+│     formatação = serifada
+│     cor        = #000000
+│     bbox       = (470.6, 203.3, 481.6, 209.8)
+│     origem     = (470.6, 208.6)
+│ LINHA 4  bbox=(509.3, 203.3, 520.2, 209.8)  dir=(1.0, 0.0)
+│   SPAN 0: "1,10"
+│     fonte      = Helvetica
+│     tamanho    = 5.64pt
+│     formatação = serifada
+│     cor        = #000000
+│     bbox       = (509.3, 203.3, 520.2, 209.8)
+│     origem     = (509.3, 208.6)
+│ LINHA 5  bbox=(436.3, 203.3, 450.4, 209.8)  dir=(1.0, 0.0)
+│   SPAN 0: "34,00"
+│     fonte      = Helvetica
+│     tamanho    = 5.64pt
+│     formatação = serifada
+│     cor        = #000000
+│     bbox       = (436.3, 203.3, 450.4, 209.8)
+│     origem     = (436.3, 208.6)
+│ LINHA 6  bbox=(298.8, 203.3, 312.9, 209.8)  dir=(1.0, 0.0)
+│   SPAN 0: "34,00"
+│     fonte      = Helvetica
+│     tamanho    = 5.64pt
+│     formatação = serifada
+│     cor        = #000000
+│     bbox       = (298.8, 203.3, 312.9, 209.8)
+│     origem     = (298.8, 208.6)
+│ LINHA 7  bbox=(393.0, 203.3, 403.9, 209.8)  dir=(1.0, 0.0)
+│   SPAN 0: "6,12"
+│     fonte      = Helvetica
+│     tamanho    = 5.64pt
+│     formatação = serifada
+│     cor        = #000000
+│     bbox       = (393.0, 203.3, 403.9, 209.8)
+│     origem     = (393.0, 208.6)
+├────────────────────────────────────────────────────────────────────
+│ TEXTO COMPLETO:
+│   0601 Custo de Disponibilidade
+│   34,00
+│   18
+│   0,24
+│   1,10
+│   34,00
+│   34,00
+│   6,12
+└────────────────────────────────────────────────────────────────────
+
+┌────────────────────────────────────────────────────────────────────
+│ BLOCO #23 [TEXTO]
+│ bbox = (33.5, 251.0, 520.2, 257.5)
+│ linhas = 7  |  spans = 9
+├────────────────────────────────────────────────────────────────────
+│ LINHA 0  bbox=(33.5, 251.0, 117.0, 257.5)  dir=(1.0, 0.0)
+│   SPAN 0: "0804"
+│     fonte      = Helvetica
+│     tamanho    = 5.64pt
+│     formatação = serifada
+│     cor        = #000000
+│     bbox       = (33.5, 251.0, 46.0, 257.5)
+│     origem     = (33.5, 256.3)
+│   SPAN 1: " "
+│     fonte      = Helvetica
+│     tamanho    = 5.64pt
+│     formatação = serifada
+│     cor        = #000000
+│     bbox       = (46.0, 251.0, 48.5, 257.5)
+│     origem     = (46.0, 256.3)
+│   SPAN 2: "JUROS DE MORA 12/2019"
+│     fonte      = Helvetica
+│     tamanho    = 5.64pt
+│     formatação = serifada
+│     cor        = #000000
+│     bbox       = (48.5, 251.0, 117.0, 257.5)
+│     origem     = (48.5, 256.3)
+│ LINHA 1  bbox=(301.9, 251.0, 312.9, 257.5)  dir=(1.0, 0.0)
+│   SPAN 0: "0,01"
+│     fonte      = Helvetica
+│     tamanho    = 5.64pt
+│     formatação = serifada
+│     cor        = #000000
+│     bbox       = (301.9, 251.0, 312.9, 257.5)
+│     origem     = (301.9, 256.3)
+│ LINHA 2  bbox=(365.3, 251.0, 368.4, 257.5)  dir=(1.0, 0.0)
+│   SPAN 0: "0"
+│     fonte      = Helvetica
+│     tamanho    = 5.64pt
+│     formatação = serifada
+│     cor        = #000000
+│     bbox       = (365.3, 251.0, 368.4, 257.5)
+│     origem     = (365.3, 256.3)
+│ LINHA 3  bbox=(393.0, 251.0, 403.9, 257.5)  dir=(1.0, 0.0)
+│   SPAN 0: "0,00"
+│     fonte      = Helvetica
+│     tamanho    = 5.64pt
+│     formatação = serifada
+│     cor        = #000000
+│     bbox       = (393.0, 251.0, 403.9, 257.5)
+│     origem     = (393.0, 256.3)
+│ LINHA 4  bbox=(470.6, 251.0, 481.6, 257.5)  dir=(1.0, 0.0)
+│   SPAN 0: "0,00"
+│     fonte      = Helvetica
+│     tamanho    = 5.64pt
+│     formatação = serifada
+│     cor        = #000000
+│     bbox       = (470.6, 251.0, 481.6, 257.5)
+│     origem     = (470.6, 256.3)
+│ LINHA 5  bbox=(509.3, 251.0, 520.2, 257.5)  dir=(1.0, 0.0)
+│   SPAN 0: "0,00"
+│     fonte      = Helvetica
+│     tamanho    = 5.64pt
+│     formatação = serifada
+│     cor        = #000000
+│     bbox       = (509.3, 251.0, 520.2, 257.5)
+│     origem     = (509.3, 256.3)
+│ LINHA 6  bbox=(439.4, 251.0, 450.4, 257.5)  dir=(1.0, 0.0)
+│   SPAN 0: "0,00"
+│     fonte      = Helvetica
+│     tamanho    = 5.64pt
+│     formatação = serifada
+│     cor        = #000000
+│     bbox       = (439.4, 251.0, 450.4, 257.5)
+│     origem     = (439.4, 256.3)
+├────────────────────────────────────────────────────────────────────
+│ TEXTO COMPLETO:
+│   0804 JUROS DE MORA 12/2019
+│   0,01
+│   0
+│   0,00
+│   0,00
+│   0,00
+│   0,00
+└────────────────────────────────────────────────────────────────────
+
+┌────────────────────────────────────────────────────────────────────
+│ BLOCO #24 [TEXTO]
+│ bbox = (33.5, 211.5, 520.2, 249.4)
+│ linhas = 31  |  spans = 37
+├────────────────────────────────────────────────────────────────────
+│ LINHA 0  bbox=(33.5, 211.5, 89.8, 218.1)  dir=(1.0, 0.0)
+│   SPAN 0: "0601"
+│     fonte      = Helvetica
+│     tamanho    = 5.64pt
+│     formatação = serifada
+│     cor        = #000000
+│     bbox       = (33.5, 211.5, 46.0, 218.1)
+│     origem     = (33.5, 216.8)
+│   SPAN 1: " "
+│     fonte      = Helvetica
+│     tamanho    = 5.64pt
+│     formatação = serifada
+│     cor        = #000000
+│     bbox       = (46.0, 211.5, 48.5, 218.1)
+│     origem     = (46.0, 216.8)
+│   SPAN 2: "Adic. B. Amarela"
+│     fonte      = Helvetica
+│     tamanho    = 5.64pt
+│     formatação = serifada
+│     cor        = #000000
+│     bbox       = (48.5, 211.5, 89.8, 218.1)
+│     origem     = (48.5, 216.8)
+│ LINHA 1  bbox=(301.9, 211.5, 312.9, 218.1)  dir=(1.0, 0.0)
+│   SPAN 0: "0,86"
+│     fonte      = Helvetica
+│     tamanho    = 5.64pt
+│     formatação = serifada
+│     cor        = #000000
+│     bbox       = (301.9, 211.5, 312.9, 218.1)
+│     origem     = (301.9, 216.8)
+│ LINHA 2  bbox=(339.6, 211.5, 350.5, 218.1)  dir=(1.0, 0.0)
+│   SPAN 0: "0,86"
+│     fonte      = Helvetica
+│     tamanho    = 5.64pt
+│     formatação = serifada
+│     cor        = #000000
+│     bbox       = (339.6, 211.5, 350.5, 218.1)
+│     origem     = (339.6, 216.8)
+│ LINHA 3  bbox=(362.2, 211.5, 368.4, 218.1)  dir=(1.0, 0.0)
+│   SPAN 0: "18"
+│     fonte      = Helvetica
+│     tamanho    = 5.64pt
+│     formatação = serifada
+│     cor        = #000000
+│     bbox       = (362.2, 211.5, 368.4, 218.1)
+│     origem     = (362.2, 216.8)
+│ LINHA 4  bbox=(393.0, 211.5, 403.9, 218.1)  dir=(1.0, 0.0)
+│   SPAN 0: "0,15"
+│     fonte      = Helvetica
+│     tamanho    = 5.64pt
+│     formatação = serifada
+│     cor        = #000000
+│     bbox       = (393.0, 211.5, 403.9, 218.1)
+│     origem     = (393.0, 216.8)
+│ LINHA 5  bbox=(470.6, 211.5, 481.6, 218.1)  dir=(1.0, 0.0)
+│   SPAN 0: "0,00"
+│     fonte      = Helvetica
+│     tamanho    = 5.64pt
+│     formatação = serifada
+│     cor        = #000000
+│     bbox       = (470.6, 211.5, 481.6, 218.1)
+│     origem     = (470.6, 216.8)
+│ LINHA 6  bbox=(509.3, 211.5, 520.2, 218.1)  dir=(1.0, 0.0)
+│   SPAN 0: "0,03"
+│     fonte      = Helvetica
+│     tamanho    = 5.64pt
+│     formatação = serifada
+│     cor        = #000000
+│     bbox       = (509.3, 211.5, 520.2, 218.1)
+│     origem     = (509.3, 216.8)
+│ LINHA 7  bbox=(439.4, 211.5, 450.4, 218.1)  dir=(1.0, 0.0)
+│   SPAN 0: "0,86"
+│     fonte      = Helvetica
+│     tamanho    = 5.64pt
+│     formatação = serifada
+│     cor        = #000000
+│     bbox       = (439.4, 211.5, 450.4, 218.1)
+│     origem     = (439.4, 216.8)
+│ LINHA 8  bbox=(48.5, 219.7, 126.8, 226.2)  dir=(1.0, 0.0)
+│   SPAN 0: " LANÇAMENTOS E SERVIÇOS"
+│     fonte      = Helvetica
+│     tamanho    = 5.64pt
+│     formatação = serifada
+│     cor        = #000000
+│     bbox       = (48.5, 219.7, 126.8, 226.2)
+│     origem     = (48.5, 225.0)
+│ LINHA 9  bbox=(48.5, 227.1, 142.9, 233.7)  dir=(1.0, 0.0)
+│   SPAN 0: "ATUALIZAÇÃO MONETÁRIA 11/2019"
+│     fonte      = Helvetica
+│     tamanho    = 5.64pt
+│     formatação = serifada
+│     cor        = #000000
+│     bbox       = (48.5, 227.1, 142.9, 233.7)
+│     origem     = (48.5, 232.4)
+│ LINHA 10  bbox=(301.9, 227.1, 312.9, 233.7)  dir=(1.0, 0.0)
+│   SPAN 0: "0,22"
+│     fonte      = Helvetica
+│     tamanho    = 5.64pt
+│     formatação = serifada
+│     cor        = #000000
+│     bbox       = (301.9, 227.1, 312.9, 233.7)
+│     origem     = (301.9, 232.4)
+│ LINHA 11  bbox=(365.3, 227.1, 368.4, 233.7)  dir=(1.0, 0.0)
+│   SPAN 0: "0"
+│     fonte      = Helvetica
+│     tamanho    = 5.64pt
+│     formatação = serifada
+│     cor        = #000000
+│     bbox       = (365.3, 227.1, 368.4, 233.7)
+│     origem     = (365.3, 232.4)
+│ LINHA 12  bbox=(393.0, 227.1, 403.9, 233.7)  dir=(1.0, 0.0)
+│   SPAN 0: "0,00"
+│     fonte      = Helvetica
+│     tamanho    = 5.64pt
+│     formatação = serifada
+│     cor        = #000000
+│     bbox       = (393.0, 227.1, 403.9, 233.7)
+│     origem     = (393.0, 232.4)
+│ LINHA 13  bbox=(470.6, 227.1, 481.6, 233.7)  dir=(1.0, 0.0)
+│   SPAN 0: "0,00"
+│     fonte      = Helvetica
+│     tamanho    = 5.64pt
+│     formatação = serifada
+│     cor        = #000000
+│     bbox       = (470.6, 227.1, 481.6, 233.7)
+│     origem     = (470.6, 232.4)
+│ LINHA 14  bbox=(509.3, 227.1, 520.2, 233.7)  dir=(1.0, 0.0)
+│   SPAN 0: "0,00"
+│     fonte      = Helvetica
+│     tamanho    = 5.64pt
+│     formatação = serifada
+│     cor        = #000000
+│     bbox       = (509.3, 227.1, 520.2, 233.7)
+│     origem     = (509.3, 232.4)
+│ LINHA 15  bbox=(439.4, 227.1, 450.4, 233.7)  dir=(1.0, 0.0)
+│   SPAN 0: "0,00"
+│     fonte      = Helvetica
+│     tamanho    = 5.64pt
+│     formatação = serifada
+│     cor        = #000000
+│     bbox       = (439.4, 227.1, 450.4, 233.7)
+│     origem     = (439.4, 232.4)
+│ LINHA 16  bbox=(33.5, 227.1, 46.0, 233.7)  dir=(1.0, 0.0)
+│   SPAN 0: "0899"
+│     fonte      = Helvetica
+│     tamanho    = 5.64pt
+│     formatação = serifada
+│     cor        = #000000
+│     bbox       = (33.5, 227.1, 46.0, 233.7)
+│     origem     = (33.5, 232.4)
+│ LINHA 17  bbox=(33.5, 234.7, 88.2, 241.2)  dir=(1.0, 0.0)
+│   SPAN 0: "0805"
+│     fonte      = Helvetica
+│     tamanho    = 5.64pt
+│     formatação = serifada
+│     cor        = #000000
+│     bbox       = (33.5, 234.7, 46.0, 241.2)
+│     origem     = (33.5, 240.0)
+│   SPAN 1: " "
+│     fonte      = Helvetica
+│     tamanho    = 5.64pt
+│     formatação = serifada
+│     cor        = #000000
+│     bbox       = (46.0, 234.7, 48.5, 241.2)
+│     origem     = (46.0, 240.0)
+│   SPAN 2: "MULTA 12/2019"
+│     fonte      = Helvetica
+│     tamanho    = 5.64pt
+│     formatação = serifada
+│     cor        = #000000
+│     bbox       = (48.5, 234.7, 88.2, 241.2)
+│     origem     = (48.5, 240.0)
+│ LINHA 18  bbox=(301.9, 234.7, 312.9, 241.2)  dir=(1.0, 0.0)
+│   SPAN 0: "0,71"
+│     fonte      = Helvetica
+│     tamanho    = 5.64pt
+│     formatação = serifada
+│     cor        = #000000
+│     bbox       = (301.9, 234.7, 312.9, 241.2)
+│     origem     = (301.9, 240.0)
+│ LINHA 19  bbox=(365.3, 234.7, 368.4, 241.2)  dir=(1.0, 0.0)
+│   SPAN 0: "0"
+│     fonte      = Helvetica
+│     tamanho    = 5.64pt
+│     formatação = serifada
+│     cor        = #000000
+│     bbox       = (365.3, 234.7, 368.4, 241.2)
+│     origem     = (365.3, 240.0)
+│ LINHA 20  bbox=(393.0, 234.7, 403.9, 241.2)  dir=(1.0, 0.0)
+│   SPAN 0: "0,00"
+│     fonte      = Helvetica
+│     tamanho    = 5.64pt
+│     formatação = serifada
+│     cor        = #000000
+│     bbox       = (393.0, 234.7, 403.9, 241.2)
+│     origem     = (393.0, 240.0)
+│ LINHA 21  bbox=(470.6, 234.7, 481.6, 241.2)  dir=(1.0, 0.0)
+│   SPAN 0: "0,00"
+│     fonte      = Helvetica
+│     tamanho    = 5.64pt
+│     formatação = serifada
+│     cor        = #000000
+│     bbox       = (470.6, 234.7, 481.6, 241.2)
+│     origem     = (470.6, 240.0)
+│ LINHA 22  bbox=(509.3, 234.7, 520.2, 241.2)  dir=(1.0, 0.0)
+│   SPAN 0: "0,00"
+│     fonte      = Helvetica
+│     tamanho    = 5.64pt
+│     formatação = serifada
+│     cor        = #000000
+│     bbox       = (509.3, 234.7, 520.2, 241.2)
+│     origem     = (509.3, 240.0)
+│ LINHA 23  bbox=(439.4, 234.7, 450.4, 241.2)  dir=(1.0, 0.0)
+│   SPAN 0: "0,00"
+│     fonte      = Helvetica
+│     tamanho    = 5.64pt
+│     formatação = serifada
+│     cor        = #000000
+│     bbox       = (439.4, 234.7, 450.4, 241.2)
+│     origem     = (439.4, 240.0)
+│ LINHA 24  bbox=(33.5, 242.9, 87.9, 249.4)  dir=(1.0, 0.0)
+│   SPAN 0: "0805"
+│     fonte      = Helvetica
+│     tamanho    = 5.64pt
+│     formatação = serifada
+│     cor        = #000000
+│     bbox       = (33.5, 242.9, 46.0, 249.4)
+│     origem     = (33.5, 248.2)
+│   SPAN 1: " "
+│     fonte      = Helvetica
+│     tamanho    = 5.64pt
+│     formatação = serifada
+│     cor        = #000000
+│     bbox       = (46.0, 242.9, 48.5, 249.4)
+│     origem     = (46.0, 248.2)
+│   SPAN 2: "MULTA 11/2019"
+│     fonte      = Helvetica
+│     tamanho    = 5.64pt
+│     formatação = serifada
+│     cor        = #000000
+│     bbox       = (48.5, 242.9, 87.9, 249.4)
+│     origem     = (48.5, 248.2)
+│ LINHA 25  bbox=(301.9, 242.9, 312.9, 249.4)  dir=(1.0, 0.0)
+│   SPAN 0: "0,74"
+│     fonte      = Helvetica
+│     tamanho    = 5.64pt
+│     formatação = serifada
+│     cor        = #000000
+│     bbox       = (301.9, 242.9, 312.9, 249.4)
+│     origem     = (301.9, 248.2)
+│ LINHA 26  bbox=(365.3, 242.9, 368.4, 249.4)  dir=(1.0, 0.0)
+│   SPAN 0: "0"
+│     fonte      = Helvetica
+│     tamanho    = 5.64pt
+│     formatação = serifada
+│     cor        = #000000
+│     bbox       = (365.3, 242.9, 368.4, 249.4)
+│     origem     = (365.3, 248.2)
+│ LINHA 27  bbox=(393.0, 242.9, 403.9, 249.4)  dir=(1.0, 0.0)
+│   SPAN 0: "0,00"
+│     fonte      = Helvetica
+│     tamanho    = 5.64pt
+│     formatação = serifada
+│     cor        = #000000
+│     bbox       = (393.0, 242.9, 403.9, 249.4)
+│     origem     = (393.0, 248.2)
+│ LINHA 28  bbox=(470.6, 242.9, 481.6, 249.4)  dir=(1.0, 0.0)
+│   SPAN 0: "0,00"
+│     fonte      = Helvetica
+│     tamanho    = 5.64pt
+│     formatação = serifada
+│     cor        = #000000
+│     bbox       = (470.6, 242.9, 481.6, 249.4)
+│     origem     = (470.6, 248.2)
+│ LINHA 29  bbox=(509.3, 242.9, 520.2, 249.4)  dir=(1.0, 0.0)
+│   SPAN 0: "0,00"
+│     fonte      = Helvetica
+│     tamanho    = 5.64pt
+│     formatação = serifada
+│     cor        = #000000
+│     bbox       = (509.3, 242.9, 520.2, 249.4)
+│     origem     = (509.3, 248.2)
+│ LINHA 30  bbox=(439.4, 242.9, 450.4, 249.4)  dir=(1.0, 0.0)
+│   SPAN 0: "0,00"
+│     fonte      = Helvetica
+│     tamanho    = 5.64pt
+│     formatação = serifada
+│     cor        = #000000
+│     bbox       = (439.4, 242.9, 450.4, 249.4)
+│     origem     = (439.4, 248.2)
+├────────────────────────────────────────────────────────────────────
+│ TEXTO COMPLETO:
+│   0601 Adic. B. Amarela
+│   0,86
+│   0,86
+│   18
+│   0,15
+│   0,00
+│   0,03
+│   0,86
+│    LANÇAMENTOS E SERVIÇOS
+│   ATUALIZAÇÃO MONETÁRIA 11/2019
+│   0,22
+│   0
+│   0,00
+│   0,00
+│   0,00
+│   0,00
+│   0899
+│   0805 MULTA 12/2019
+│   0,71
+│   0
+│   0,00
+│   0,00
+│   0,00
+│   0,00
+│   0805 MULTA 11/2019
+│   0,74
+│   0
+│   0,00
+│   0,00
+│   0,00
+│   0,00
+└────────────────────────────────────────────────────────────────────
+
+┌────────────────────────────────────────────────────────────────────
+│ BLOCO #25 [TEXTO]
+│ bbox = (33.5, 258.5, 520.2, 265.0)
+│ linhas = 7  |  spans = 9
+├────────────────────────────────────────────────────────────────────
+│ LINHA 0  bbox=(33.5, 258.5, 116.7, 265.0)  dir=(1.0, 0.0)
+│   SPAN 0: "0804"
+│     fonte      = Helvetica
+│     tamanho    = 5.64pt
+│     formatação = serifada
+│     cor        = #000000
+│     bbox       = (33.5, 258.5, 46.0, 265.0)
+│     origem     = (33.5, 263.8)
+│   SPAN 1: " "
+│     fonte      = Helvetica
+│     tamanho    = 5.64pt
+│     formatação = serifada
+│     cor        = #000000
+│     bbox       = (46.0, 258.5, 48.5, 265.0)
+│     origem     = (46.0, 263.8)
+│   SPAN 2: "JUROS DE MORA 11/2019"
+│     fonte      = Helvetica
+│     tamanho    = 5.64pt
+│     formatação = serifada
+│     cor        = #000000
+│     bbox       = (48.5, 258.5, 116.7, 265.0)
+│     origem     = (48.5, 263.8)
+│ LINHA 1  bbox=(302.3, 258.5, 312.9, 265.0)  dir=(1.0, 0.0)
+│   SPAN 0: "0,11"
+│     fonte      = Helvetica
+│     tamanho    = 5.64pt
+│     formatação = serifada
+│     cor        = #000000
+│     bbox       = (302.3, 258.5, 312.9, 265.0)
+│     origem     = (302.3, 263.8)
+│ LINHA 2  bbox=(365.3, 258.5, 368.4, 265.0)  dir=(1.0, 0.0)
+│   SPAN 0: "0"
+│     fonte      = Helvetica
+│     tamanho    = 5.64pt
+│     formatação = serifada
+│     cor        = #000000
+│     bbox       = (365.3, 258.5, 368.4, 265.0)
+│     origem     = (365.3, 263.8)
+│ LINHA 3  bbox=(393.0, 258.5, 403.9, 265.0)  dir=(1.0, 0.0)
+│   SPAN 0: "0,00"
+│     fonte      = Helvetica
+│     tamanho    = 5.64pt
+│     formatação = serifada
+│     cor        = #000000
+│     bbox       = (393.0, 258.5, 403.9, 265.0)
+│     origem     = (393.0, 263.8)
+│ LINHA 4  bbox=(470.6, 258.5, 481.6, 265.0)  dir=(1.0, 0.0)
+│   SPAN 0: "0,00"
+│     fonte      = Helvetica
+│     tamanho    = 5.64pt
+│     formatação = serifada
+│     cor        = #000000
+│     bbox       = (470.6, 258.5, 481.6, 265.0)
+│     origem     = (470.6, 263.8)
+│ LINHA 5  bbox=(509.3, 258.5, 520.2, 265.0)  dir=(1.0, 0.0)
+│   SPAN 0: "0,00"
+│     fonte      = Helvetica
+│     tamanho    = 5.64pt
+│     formatação = serifada
+│     cor        = #000000
+│     bbox       = (509.3, 258.5, 520.2, 265.0)
+│     origem     = (509.3, 263.8)
+│ LINHA 6  bbox=(439.4, 258.5, 450.4, 265.0)  dir=(1.0, 0.0)
+│   SPAN 0: "0,00"
+│     fonte      = Helvetica
+│     tamanho    = 5.64pt
+│     formatação = serifada
+│     cor        = #000000
+│     bbox       = (439.4, 258.5, 450.4, 265.0)
+│     origem     = (439.4, 263.8)
+├────────────────────────────────────────────────────────────────────
+│ TEXTO COMPLETO:
+│   0804 JUROS DE MORA 11/2019
+│   0,11
+│   0
+│   0,00
+│   0,00
+│   0,00
+│   0,00
+└────────────────────────────────────────────────────────────────────
+
+┌────────────────────────────────────────────────────────────────────
+│ BLOCO #26 [TEXTO]
+│ bbox = (431.8, 39.2, 527.3, 50.7)
+│ linhas = 2  |  spans = 2
+├────────────────────────────────────────────────────────────────────
+│ LINHA 0  bbox=(433.3, 45.3, 527.2, 50.7)  dir=(1.0, 0.0)
+│   SPAN 0: "Rua Min Apolonio Sales, 81 - Inacio Barbosa"
+│     fonte      = Helvetica
+│     tamanho    = 4.68pt
+│     formatação = serifada
+│     cor        = #000000
+│     bbox       = (433.3, 45.3, 527.2, 50.7)
+│     origem     = (433.3, 49.7)
+│ LINHA 1  bbox=(431.8, 39.2, 527.3, 44.6)  dir=(1.0, 0.0)
+│   SPAN 0: "ENERGISA SERGIPE-DISTRIB.ENERGIA SA"
+│     fonte      = Helvetica
+│     tamanho    = 4.68pt
+│     formatação = serifada
+│     cor        = #000000
+│     bbox       = (431.8, 39.2, 527.3, 44.6)
+│     origem     = (431.8, 43.6)
+├────────────────────────────────────────────────────────────────────
+│ TEXTO COMPLETO:
+│   Rua Min Apolonio Sales, 81 - Inacio Barbosa
+│   ENERGISA SERGIPE-DISTRIB.ENERGIA SA
+└────────────────────────────────────────────────────────────────────
+
+┌────────────────────────────────────────────────────────────────────
+│ BLOCO #27 [TEXTO]
+│ bbox = (205.2, 50.2, 527.2, 75.9)
+│ linhas = 5  |  spans = 5
+├────────────────────────────────────────────────────────────────────
+│ LINHA 0  bbox=(463.3, 50.2, 527.2, 55.6)  dir=(1.0, 0.0)
+│   SPAN 0: "Aracaju / SE - CEP 49040-150"
+│     fonte      = Helvetica
+│     tamanho    = 4.68pt
+│     formatação = serifada
+│     cor        = #000000
+│     bbox       = (463.3, 50.2, 527.2, 55.6)
+│     origem     = (463.3, 54.6)
+│ LINHA 1  bbox=(420.2, 54.9, 527.2, 60.3)  dir=(1.0, 0.0)
+│   SPAN 0: "CNPJ 13.017.462/0001-63    Insc.Est. 270.767.436"
+│     fonte      = Helvetica
+│     tamanho    = 4.68pt
+│     formatação = serifada
+│     cor        = #000000
+│     bbox       = (420.2, 54.9, 527.2, 60.3)
+│     origem     = (420.2, 59.3)
+│ LINHA 2  bbox=(235.8, 61.9, 262.3, 68.4)  dir=(1.0, 0.0)
+│   SPAN 0: "BIFASICO"
+│     fonte      = Helvetica-Bold
+│     tamanho    = 5.64pt
+│     formatação = serifada, negrito
+│     cor        = #000000
+│     bbox       = (235.8, 61.9, 262.3, 68.4)
+│     origem     = (235.8, 67.2)
+│ LINHA 3  bbox=(205.2, 69.4, 242.6, 75.9)  dir=(1.0, 0.0)
+│   SPAN 0: "DOM.  BANC.:"
+│     fonte      = Helvetica-Bold
+│     tamanho    = 5.64pt
+│     formatação = serifada, negrito
+│     cor        = #000000
+│     bbox       = (205.2, 69.4, 242.6, 75.9)
+│     origem     = (205.2, 74.6)
+│ LINHA 4  bbox=(205.2, 61.9, 233.1, 68.4)  dir=(1.0, 0.0)
+│   SPAN 0: "LIGAÇÃO:"
+│     fonte      = Helvetica-Bold
+│     tamanho    = 5.64pt
+│     formatação = serifada, negrito
+│     cor        = #000000
+│     bbox       = (205.2, 61.9, 233.1, 68.4)
+│     origem     = (205.2, 67.2)
+├────────────────────────────────────────────────────────────────────
+│ TEXTO COMPLETO:
+│   Aracaju / SE - CEP 49040-150
+│   CNPJ 13.017.462/0001-63    Insc.Est. 270.767.436
+│   BIFASICO
+│   DOM.  BANC.:
+│   LIGAÇÃO:
+└────────────────────────────────────────────────────────────────────
+
+┌────────────────────────────────────────────────────────────────────
+│ BLOCO #28 [TEXTO]
+│ bbox = (205.2, 78.2, 307.9, 84.8)
+│ linhas = 1  |  spans = 1
+├────────────────────────────────────────────────────────────────────
+│ LINHA 0  bbox=(205.2, 78.2, 307.9, 84.8)  dir=(1.0, 0.0)
+│   SPAN 0: "CNPJ/CPF/RANI: 1X.XXX.XXX/XXX1-67"
+│     fonte      = Helvetica-Bold
+│     tamanho    = 5.64pt
+│     formatação = serifada, negrito
+│     cor        = #000000
+│     bbox       = (205.2, 78.2, 307.9, 84.8)
+│     origem     = (205.2, 83.5)
+├────────────────────────────────────────────────────────────────────
+│ TEXTO COMPLETO:
+│   CNPJ/CPF/RANI: 1X.XXX.XXX/XXX1-67
+└────────────────────────────────────────────────────────────────────
+
+┌────────────────────────────────────────────────────────────────────
+│ BLOCO #29 [TEXTO]
+│ bbox = (205.2, 86.9, 264.9, 93.4)
+│ linhas = 1  |  spans = 1
+├────────────────────────────────────────────────────────────────────
+│ LINHA 0  bbox=(205.2, 86.9, 264.9, 93.4)  dir=(1.0, 0.0)
+│   SPAN 0: "Insc. Est.: ISEXXXXXX"
+│     fonte      = Helvetica-Bold
+│     tamanho    = 5.64pt
+│     formatação = serifada, negrito
+│     cor        = #000000
+│     bbox       = (205.2, 86.9, 264.9, 93.4)
+│     origem     = (205.2, 92.2)
+├────────────────────────────────────────────────────────────────────
+│ TEXTO COMPLETO:
+│   Insc. Est.: ISEXXXXXX
+└────────────────────────────────────────────────────────────────────
+
+┌────────────────────────────────────────────────────────────────────
+│ BLOCO #30 [TEXTO]
+│ bbox = (81.2, 69.3, 116.2, 75.9)
+│ linhas = 1  |  spans = 1
+├────────────────────────────────────────────────────────────────────
+│ LINHA 0  bbox=(81.2, 69.3, 116.2, 75.9)  dir=(1.0, 0.0)
+│   SPAN 0: "B2005917973"
+│     fonte      = Helvetica
+│     tamanho    = 5.64pt
+│     formatação = serifada
+│     cor        = #000000
+│     bbox       = (81.2, 69.3, 116.2, 75.9)
+│     origem     = (81.2, 74.6)
+├────────────────────────────────────────────────────────────────────
+│ TEXTO COMPLETO:
+│   B2005917973
+└────────────────────────────────────────────────────────────────────
+
+┌────────────────────────────────────────────────────────────────────
+│ BLOCO #31 [TEXTO]
+│ bbox = (200.3, 9.2, 319.9, 16.8)
+│ linhas = 1  |  spans = 1
+├────────────────────────────────────────────────────────────────────
+│ LINHA 0  bbox=(200.3, 9.2, 319.9, 16.8)  dir=(1.0, 0.0)
+│   SPAN 0: "BARRACAO MUNICIPAL DE CULTURA"
+│     fonte      = Helvetica-Bold
+│     tamanho    = 6.60pt
+│     formatação = serifada, negrito
+│     cor        = #000000
+│     bbox       = (200.3, 9.2, 319.9, 16.8)
+│     origem     = (200.3, 15.4)
+├────────────────────────────────────────────────────────────────────
+│ TEXTO COMPLETO:
+│   BARRACAO MUNICIPAL DE CULTURA
+└────────────────────────────────────────────────────────────────────
+
+┌────────────────────────────────────────────────────────────────────
+│ BLOCO #32 [TEXTO]
+│ bbox = (200.3, 18.5, 337.3, 38.2)
+│ linhas = 3  |  spans = 3
+├────────────────────────────────────────────────────────────────────
+│ LINHA 0  bbox=(200.3, 18.5, 337.3, 23.9)  dir=(1.0, 0.0)
+│   SPAN 0: "POV BEIJA FLOR DE CIMA, S/N - PODER PUBLICO - 49517000"
+│     fonte      = Helvetica
+│     tamanho    = 4.68pt
+│     formatação = serifada
+│     cor        = #000000
+│     bbox       = (200.3, 18.5, 337.3, 23.9)
+│     origem     = (200.3, 22.9)
+│ LINHA 1  bbox=(200.3, 25.4, 230.6, 30.8)  dir=(1.0, 0.0)
+│   SPAN 0: "AREA RURAL"
+│     fonte      = Helvetica-Bold
+│     tamanho    = 4.68pt
+│     formatação = serifada, negrito
+│     cor        = #000000
+│     bbox       = (200.3, 25.4, 230.6, 30.8)
+│     origem     = (200.3, 29.8)
+│ LINHA 2  bbox=(200.3, 31.7, 254.0, 38.2)  dir=(1.0, 0.0)
+│   SPAN 0: "PINHAO-SE (AG: 30)"
+│     fonte      = Helvetica
+│     tamanho    = 5.64pt
+│     formatação = serifada
+│     cor        = #000000
+│     bbox       = (200.3, 31.7, 254.0, 38.2)
+│     origem     = (200.3, 37.0)
+├────────────────────────────────────────────────────────────────────
+│ TEXTO COMPLETO:
+│   POV BEIJA FLOR DE CIMA, S/N - PODER PUBLICO - 49517000
+│   AREA RURAL
+│   PINHAO-SE (AG: 30)
+└────────────────────────────────────────────────────────────────────
+
+┌────────────────────────────────────────────────────────────────────
+│ BLOCO #33 [TEXTO]
+│ bbox = (37.1, 38.7, 191.4, 60.1)
+│ linhas = 4  |  spans = 4
+├────────────────────────────────────────────────────────────────────
+│ LINHA 0  bbox=(37.1, 45.8, 76.8, 52.4)  dir=(1.0, 0.0)
+│   SPAN 0: "Grupo/Subgp.:"
+│     fonte      = Helvetica-Bold
+│     tamanho    = 5.64pt
+│     formatação = serifada, negrito
+│     cor        = #000000
+│     bbox       = (37.1, 45.8, 76.8, 52.4)
+│     origem     = (37.1, 51.1)
+│ LINHA 1  bbox=(79.1, 53.6, 178.2, 60.1)  dir=(1.0, 0.0)
+│   SPAN 0: "PODER PÚBLICO/POD. PÚB. MUNICI "
+│     fonte      = Helvetica
+│     tamanho    = 5.64pt
+│     formatação = serifada
+│     cor        = #000000
+│     bbox       = (79.1, 53.6, 178.2, 60.1)
+│     origem     = (79.1, 58.9)
+│ LINHA 2  bbox=(79.1, 45.8, 191.4, 52.3)  dir=(1.0, 0.0)
+│   SPAN 0: "MTC-CONVENCIONAL BAIXA TENSÃO / B3"
+│     fonte      = Helvetica
+│     tamanho    = 5.64pt
+│     formatação = serifada
+│     cor        = #000000
+│     bbox       = (79.1, 45.8, 191.4, 52.3)
+│     origem     = (79.1, 51.1)
+│ LINHA 3  bbox=(38.5, 38.7, 82.9, 45.3)  dir=(1.0, 0.0)
+│   SPAN 0: "PINHAO (AG: 30)"
+│     fonte      = Helvetica
+│     tamanho    = 5.64pt
+│     formatação = serifada
+│     cor        = #000000
+│     bbox       = (38.5, 38.7, 82.9, 45.3)
+│     origem     = (38.5, 44.0)
+├────────────────────────────────────────────────────────────────────
+│ TEXTO COMPLETO:
+│   Grupo/Subgp.:
+│   PODER PÚBLICO/POD. PÚB. MUNICI 
+│   MTC-CONVENCIONAL BAIXA TENSÃO / B3
+│   PINHAO (AG: 30)
+└────────────────────────────────────────────────────────────────────
+
+┌────────────────────────────────────────────────────────────────────
+│ BLOCO #34 [TEXTO]
+│ bbox = (175.1, 614.0, 361.7, 623.8)
+│ linhas = 1  |  spans = 1
+├────────────────────────────────────────────────────────────────────
+│ LINHA 0  bbox=(175.1, 614.0, 361.7, 623.8)  dir=(1.0, 0.0)
+│   SPAN 0: "NOTA FISCAL/CONTA DE ENERGIA ELÉTRICA"
+│     fonte      = Helvetica-Bold
+│     tamanho    = 8.52pt
+│     formatação = serifada, negrito
+│     cor        = #000000
+│     bbox       = (175.1, 614.0, 361.7, 623.8)
+│     origem     = (175.1, 622.0)
+├────────────────────────────────────────────────────────────────────
+│ TEXTO COMPLETO:
+│   NOTA FISCAL/CONTA DE ENERGIA ELÉTRICA
+└────────────────────────────────────────────────────────────────────
+
+┌────────────────────────────────────────────────────────────────────
+│ BLOCO #35 [TEXTO]
+│ bbox = (71.3, 649.8, 115.4, 658.5)
+│ linhas = 1  |  spans = 1
+├────────────────────────────────────────────────────────────────────
+│ LINHA 0  bbox=(71.3, 649.8, 115.4, 658.5)  dir=(1.0, 0.0)
+│   SPAN 0: "MATRÍCULA"
+│     fonte      = Helvetica-Bold
+│     tamanho    = 7.56pt
+│     formatação = serifada, negrito
+│     cor        = #000000
+│     bbox       = (71.3, 649.8, 115.4, 658.5)
+│     origem     = (71.3, 656.9)
+├────────────────────────────────────────────────────────────────────
+│ TEXTO COMPLETO:
+│   MATRÍCULA
+└────────────────────────────────────────────────────────────────────
+
+┌────────────────────────────────────────────────────────────────────
+│ BLOCO #36 [TEXTO]
+│ bbox = (64.3, 661.9, 122.3, 670.6)
+│ linhas = 1  |  spans = 1
+├────────────────────────────────────────────────────────────────────
+│ LINHA 0  bbox=(64.3, 661.9, 122.3, 670.6)  dir=(1.0, 0.0)
+│   SPAN 0: "391852-2020-1-5"
+│     fonte      = Helvetica
+│     tamanho    = 7.56pt
+│     formatação = serifada
+│     cor        = #000000
+│     bbox       = (64.3, 661.9, 122.3, 670.6)
+│     origem     = (64.3, 669.0)
+├────────────────────────────────────────────────────────────────────
+│ TEXTO COMPLETO:
+│   391852-2020-1-5
+└────────────────────────────────────────────────────────────────────
+
+┌────────────────────────────────────────────────────────────────────
+│ BLOCO #37 [TEXTO]
+│ bbox = (176.5, 649.8, 226.7, 658.5)
+│ linhas = 1  |  spans = 1
+├────────────────────────────────────────────────────────────────────
+│ LINHA 0  bbox=(176.5, 649.8, 226.7, 658.5)  dir=(1.0, 0.0)
+│   SPAN 0: "VENCIMENTO"
+│     fonte      = Helvetica-Bold
+│     tamanho    = 7.56pt
+│     formatação = serifada, negrito
+│     cor        = #000000
+│     bbox       = (176.5, 649.8, 226.7, 658.5)
+│     origem     = (176.5, 656.9)
+├────────────────────────────────────────────────────────────────────
+│ TEXTO COMPLETO:
+│   VENCIMENTO
+└────────────────────────────────────────────────────────────────────
+
+┌────────────────────────────────────────────────────────────────────
+│ BLOCO #38 [TEXTO]
+│ bbox = (183.0, 661.9, 220.9, 670.6)
+│ linhas = 1  |  spans = 1
+├────────────────────────────────────────────────────────────────────
+│ LINHA 0  bbox=(183.0, 661.9, 220.9, 670.6)  dir=(1.0, 0.0)
+│   SPAN 0: "21/02/2020"
+│     fonte      = Helvetica
+│     tamanho    = 7.56pt
+│     formatação = serifada
+│     cor        = #000000
+│     bbox       = (183.0, 661.9, 220.9, 670.6)
+│     origem     = (183.0, 669.0)
+├────────────────────────────────────────────────────────────────────
+│ TEXTO COMPLETO:
+│   21/02/2020
+└────────────────────────────────────────────────────────────────────
+
+┌────────────────────────────────────────────────────────────────────
+│ BLOCO #39 [TEXTO]
+│ bbox = (331.3, 649.8, 391.3, 658.5)
+│ linhas = 1  |  spans = 1
+├────────────────────────────────────────────────────────────────────
+│ LINHA 0  bbox=(331.3, 649.8, 391.3, 658.5)  dir=(1.0, 0.0)
+│   SPAN 0: "TOTAL A PAGAR"
+│     fonte      = Helvetica-Bold
+│     tamanho    = 7.56pt
+│     formatação = serifada, negrito
+│     cor        = #000000
+│     bbox       = (331.3, 649.8, 391.3, 658.5)
+│     origem     = (331.3, 656.9)
+├────────────────────────────────────────────────────────────────────
+│ TEXTO COMPLETO:
+│   TOTAL A PAGAR
+└────────────────────────────────────────────────────────────────────
+
+┌────────────────────────────────────────────────────────────────────
+│ BLOCO #40 [TEXTO]
+│ bbox = (263.9, 660.1, 376.6, 670.6)
+│ linhas = 2  |  spans = 2
+├────────────────────────────────────────────────────────────────────
+│ LINHA 0  bbox=(345.8, 661.9, 376.6, 670.6)  dir=(1.0, 0.0)
+│   SPAN 0: "R$ 36,65"
+│     fonte      = Helvetica
+│     tamanho    = 7.56pt
+│     formatação = serifada
+│     cor        = #000000
+│     bbox       = (345.8, 661.9, 376.6, 670.6)
+│     origem     = (345.8, 669.0)
+│ LINHA 1  bbox=(263.9, 660.1, 297.5, 668.8)  dir=(1.0, 0.0)
+│   SPAN 0: "20662667"
+│     fonte      = Helvetica
+│     tamanho    = 7.56pt
+│     formatação = serifada
+│     cor        = #000000
+│     bbox       = (263.9, 660.1, 297.5, 668.8)
+│     origem     = (263.9, 667.2)
+├────────────────────────────────────────────────────────────────────
+│ TEXTO COMPLETO:
+│   R$ 36,65
+│   20662667
+└────────────────────────────────────────────────────────────────────
+
+┌────────────────────────────────────────────────────────────────────
+│ BLOCO #41 [TEXTO]
+│ bbox = (263.3, 649.4, 297.9, 657.0)
+│ linhas = 1  |  spans = 1
+├────────────────────────────────────────────────────────────────────
+│ LINHA 0  bbox=(263.3, 649.4, 297.9, 657.0)  dir=(1.0, 0.0)
+│   SPAN 0: "Nº FATURA"
+│     fonte      = Helvetica
+│     tamanho    = 6.60pt
+│     formatação = serifada
+│     cor        = #000000
+│     bbox       = (263.3, 649.4, 297.9, 657.0)
+│     origem     = (263.3, 655.6)
+├────────────────────────────────────────────────────────────────────
+│ TEXTO COMPLETO:
+│   Nº FATURA
+└────────────────────────────────────────────────────────────────────
+
+┌────────────────────────────────────────────────────────────────────
+│ BLOCO #42 [TEXTO]
+│ bbox = (47.8, 679.8, 253.4, 688.5)
+│ linhas = 1  |  spans = 1
+├────────────────────────────────────────────────────────────────────
+│ LINHA 0  bbox=(47.8, 679.8, 253.4, 688.5)  dir=(1.0, 0.0)
+│   SPAN 0: ">>> CONTA VÁLIDA SOMENTE PARA CONFERÊNCIA <<<"
+│     fonte      = Helvetica-Bold
+│     tamanho    = 7.56pt
+│     formatação = serifada, negrito
+│     cor        = #000000
+│     bbox       = (47.8, 679.8, 253.4, 688.5)
+│     origem     = (47.8, 686.9)
+├────────────────────────────────────────────────────────────────────
+│ TEXTO COMPLETO:
+│   >>> CONTA VÁLIDA SOMENTE PARA CONFERÊNCIA <<<
+└────────────────────────────────────────────────────────────────────
+
+
+======================================================================
+🔤 RESUMO DE FONTES USADAS NO DOCUMENTO
+======================================================================
+  Total de spans no documento: 268
+  Combinações (fonte, tamanho): 13
+
+  Contagem por combinação (ordenado por frequência):
+
+     124x  Helvetica                         5.6pt
+      63x  Helvetica                         4.7pt
+      42x  Helvetica-Bold                    5.6pt
+       7x  Helvetica-Bold                    6.6pt
+       7x  Helvetica                         7.6pt
+       6x  Helvetica                         3.7pt
+       4x  Helvetica-Bold                    4.7pt
+       4x  Helvetica-Bold                    7.6pt
+       4x  Helvetica                         6.6pt
+       3x  Helvetica-Bold                   11.4pt
+       2x  Helvetica-Bold                   13.3pt
+       1x  Helvetica-Bold                   15.1pt
+       1x  Helvetica-Bold                    8.5pt
+
+======================================================================
+✅ Análise concluída.
+======================================================================

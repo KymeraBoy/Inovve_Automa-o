@@ -290,7 +290,7 @@ class Renomer(QWidget):
             if terceira:
                 partes.append(self.limpar_texto(terceira))
 
-        return "_".join(partes)
+        return " - ".join(partes)
 
     def atualizar_preview(self):
         nome = self.montar_nome()

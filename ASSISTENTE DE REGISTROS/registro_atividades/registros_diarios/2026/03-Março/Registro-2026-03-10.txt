@@ -1,0 +1,33 @@
+Registro-2026-03-10
+
+Hoje eu tenho dois objetivos principais, disponibilizar o programa de automação para o time e começar a me inteirar dos outros processos da empresa.
+
+Certo eu já descobri um método de como disponibilizar o programa de forma rápida e simples, porém infelizmente o programa ainda não é abrangente o suficiente pra ser disponibilizado, fazer a galera usar ele agora iria dar mais trabalho do que facilitar, no momento ele ainda recebe uma quantidade de formatos de documentos muito pequenos eu tenho que tornar ele mais automático, um exemplo aqui que eu já percebi é que o layout das faturas de alta tensão são diferentes da de baixa, eu vou fazer o seguinte, eu preciso expandir meu inventário, hora de baixar mais faturas. Pensando bem, apesar do programa não rodar tudo, ele roda alguma coisa, e não adianta querer lançar o negócio completo, vou lançar o  Beta com manual e com caixa de reclamação
+
+Vamos elaborar o manual
+
+O Integrlaiser tem como objetivo facilitar a analise de grandes quantidades de faturas por meio da construção de uma planilha que compila todas as informações importantes dela, ele visa facilitar a vida de quem usar ele além de poupar tempo.
+O funcionamento dele está dividido na seguintes etapas:
+1. Croppar o PDF das faturas
+2. Converter os crops em texto
+3. Organizar as informações dos documentos de texto
+4. Criar um documento de texto que junte e organize todas as informações desses documentos de texto
+5. Criar e formatar uma planilha utilizando tudo que foi feito
+
+Essas informações porém são pertinente a quem vai mexer no programa em si, quem vai apenas usar tem que apenas tomar o cuidado de preparar os documentos que vai por ao programa para processar, infelizmente o programa ainda está em sua versão beta, isso quer dizer que ele ainda não é capaz de rodar muitos tipos de fatura além de apresentar bugs e erros (nada que não o torne inutilizável), e exige que as que sejam enviadas tenham um certo nível de organização,
+
+O funcionamento dele funciona com o executável e as pastas de trabalho
+- Executável
+- Faturas
+- Cropper
+- Poppler
+- Texter
+
+o fortamto dos documentos deve ser sermpre faturas agrupadas de baixa tensão gruapada + faturas individuais/filhas)
+
+eu fiz aqui o programa executável e um manual pra ele e agora preciso de uma cobaia pra testar ele, por hora eu vou pausar aqui o trabalho nele vou focar em me situar melhor aqui nos outros elementos do trabalho
+
+
+
+BUG REPORT
+- Caso de dois medidores

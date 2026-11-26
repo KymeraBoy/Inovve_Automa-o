@@ -1,0 +1,140 @@
+Registro-2026-03-03
+
+Hoje vou continuar o processo de integração dos 6 scripts que integram o processo de extração de dados das faturas, como da última vez eu vou tentar recomeçar o processo de integração
+
+Eu estou fazendo a integração de 6 scripts em python que funcionam de forma individual para um único script, quero fazer isso por etapas, primeiro vou lhe dar a informação do que eu estou fazendo e pedir para que você mantenha todas suas respostas diretas e serias, não quero opiniões nem sugestões nem perguntas, quero simplesmente o que foi solicitado, se for código me entregue apenas código, se for instruções ou explicações você me entrega apenas instruções e explicações.
+O que eu estou fazendo é um programa capaz de esxtrair as informações de faturas de energia elétrica e criar uma planilha com elas, eu consegui atingir esse objetivo por meio de 6 scripts em python, sendo eles: o Cropper responsável por cortar o PDF em blocos de forma a impedir que as informações fiquem comprometidas ou embaralhadas, o Poppler responsável por converter o PDF em txt estruturado, o Texter responsável por formatar o documento txt para que as informações fiquem organizadas de uma forma padrão, o analiser responsável por criar um documento de texto que compila todas as informações dos documentos de texto de forma a tornar mais fácil comparar cada informação, o tabelizer responsável por gerar um documento xlsx utilizando os documentos e o embunitaiser responsável por formatar a planilha para que ele fique mais agradevel de se trabalha com. 
+Eu quero então elaborar um script que integre todos eles de forma que eu não precise executar cada um individualmente, Eu quero que esse scripte seja chamado de Integrelaiser, além dele fazer a função de integração ele também vai ser responsável pela interação e configuração do processo para o usuário, de forma que seja possível a ele escolher pular algumas etapas, escolher quais documentos usar no processo, ou a quantidade de documentos.
+Para começar eu vou focar na execução apenas do Cropper que é a primeira etapa do processo, então eu quero aqui um montar a base do código Integralaiser, e reformar o código Cropper para que ele consiga ser executado pelo Integralaiser, para que você seja capaz de tal eu vou lhe explicar como o Cropper funciona:
+O Cropper é um código simples, ele utiliza a blibioteca "fitz" para recortar pedaços do PDF que contem informações importantes, assim eu não preciso converter todo o PDF em texto oque poupa o trabalho de lidar com as informações inúteis dele, a forma como ele sabe quais regiões cortar é por meio de variáveis vetores nomeadas com base no tipo de informação que a região que ela delimite carrega, cada vetor possui 4 valores, além disso exitem variáveis vetores responsáveis por armazenar essas mesmas variáveis que carregam a posição de recorte das páginas, exitem mais de uma pois as posições de recorte variam dependendo de que página será trabalhada, então resumindo existem dois tipos de vetores os de posição e os de página. a ultima função importante do Cropper é o salvamento, na etapa de elaboração eu não me preocupei em fazer um sistema de salvamento ou escolha de arquivos, então que euro que você faça um para mim da seguinte maneira: Irão existir duas pastas fixas, uma guardara todas as pastas contendo as faturas originais, o nome dela será Faturas e o caminho dela não vai mudar portanto deve ser uma variável, a outra pasta será responsável por salvar todas as pastas contendo os PDFs croppados ela se chamara Faturas_Cropped, então o código quando iniciado deve listar todas as pastas da pasta de Faturas, pedir para que selecionamos uma, e rodar Cropped nessa pasta, a forma como Cropped deve salvar o nome dos arquivos gerados deve ser "Nome do aqurivo" + "_Cropped", todos esses arquivos devem ser salvos em uma pasta nomeada "Nome da pasta original" + "_Cropped", que será salva na pasta Faturas_Cropped, além disso tudo o Integralaiser deve ter um modo de executar o Cropped a um arquivo individual também, ao invez de executar a todos os aquivos de uma pasta
+
+Prompt Estruturado: Integração de Scripts (Projeto Integralaiser)
+1. Regras de Comportamento (Protocolo de Resposta)
+Tom: Direto e sério.
+
+Restrições: Proibido emitir opiniões, sugestões não solicitadas ou fazer perguntas.
+
+Saída: Se for solicitado código, entregue apenas o código. Se forem instruções, entregue apenas as instruções. Sem introduções ou conclusões corteses.
+
+2. Contexto do Projeto
+Estou integrando 6 scripts Python independentes em um único orquestrador chamado Integrelaiser. O objetivo é extrair dados de faturas de energia e gerar uma planilha .xlsx formatada.
+
+Fluxo atual (6 etapas):
+
+Cropper: Recorta blocos do PDF (via fitz) para evitar embaralhamento de dados.
+
+Poppler: Converte PDF em TXT estruturado.
+
+Texter: Formata o TXT para um padrão organizacional.
+
+Analiser: Compila informações para comparação.
+
+Tabelizer: Gera o arquivo .xlsx.
+
+Embunitaiser: Formata a estética da planilha.
+
+3. Especificações Técnicas: O "Integralaiser"
+O script mestre deve:
+
+Gerenciar a interação e configuração do usuário.
+
+Permitir pular etapas, escolher documentos específicos ou definir a quantidade de documentos.
+
+Variáveis de Caminho: Deve possuir variáveis fixas para as pastas Faturas (originais) e Faturas_Cropped (saída).
+
+4. Tarefa Atual: Reformulação do "Cropper"
+O Cropper utiliza a biblioteca PyMuPDF (fitz) e baseia-se em vetores de posição (4 valores) e vetores de página para delimitar os cortes.
+
+Requisitos de Implementação:
+
+Base do Integrelaiser: Criar a estrutura inicial do script que chama as funções do Cropper.
+
+Sistema de Seleção: O código deve listar as pastas dentro de Faturas, permitir que o usuário selecione uma ou escolha um arquivo individual que pode ou não estar dentro de uma subpasta.
+
+Lógica de Salvamento:
+
+Arquivos gerados: [Nome_Original]_Cropped.pdf.
+
+Pasta de destino: Uma subpasta em Faturas_Cropped nomeada como [Nome_da_Pasta_Original]_Cropped.
+
+Reformulação: Crie a lógica do Cropper (vetores de posição e página) para funcionar dentro desta nova estrutura de automação de diretórios.
+
+
+As faturas podem apresentar modelos diferentes variando com a concessionaria e até mesmo uma mesma concessionaria pode ter modelos diferentes, eu preciso que esse código pergunte qual o modelo das faturas da pasta e seja capaz de fazer os cortes de acordo com a resposta
+
+Dessa formma quero inserir as coordenadas que estou usando para um dos modelos da Enel, a questão aqui é que o documento PDF trabalhado se trata de uma fatura agrupada e sua organização consiste de Capa, Dados agrupados, fatura individual frente, fatura individual verso; sendo que dependendo do documento pode haver uma ou mais faturas individuais, a forma como os recortes são feitos variam  com a página, onde será feito um tipo de corte para os dados agrupados e outro apenas para a frente das faturas individuais, o código como estpa agora é capaz de fazer esse corte condicional?
+
+Quero então que para o template da Enel o programa apague a capa e o verso das faturas individuais, e use as seguintes coordenadas para o resumo  frente das faturas individuais respectivamente:
+
+DADOS_DO_CLIENTE    = (15, 55, 230, 45)
+DATAS               = (250, 55, 155, 45)
+VALORES             = (405, 55, 180, 215)
+GRUPO               = (240, 605, 50, 30)
+
+CLASSIFICACAO_DO_CLIENTE    = (45, 70, 150, 25)
+TIPO_DE_FORNECIMENTO        = (198, 69, 75, 25)
+DADOS_DO_FATURAMENTO        = (43, 310, 303, 235)
+DATAS_DE_LEITURA            = (278, 70, 275, 25)
+UNIDADE_CONSUMIDORA         = (198, 102, 75, 58)
+TOTAL_A_PAGAR               = (45, 164, 229, 25)
+LOCALIZACAO                 = (45, 98, 150, 58)
+TRIBUTOS                    = (350, 309, 95, 100)
+CONSUMO                     = (448, 309, 105, 110)
+VALORES_DO_FATURAMENTO      = (15, 101, 385, 200)
+
+TEMPLATES = {
+    "ENEL_AGRUPADA_SP": {
+        "RESUMO": [
+            get_rect((15, 55, 230, 45)),    # DADOS_DO_CLIENTE
+            get_rect((15, 101, 385, 200)),  # VALORES_DO_FATURAMENTO
+            get_rect((240, 605, 50, 30)),   # GRUPO
+            get_rect((250, 55, 155, 45)),   # DATAS
+            get_rect((405, 55, 180, 215))   # VALORES
+        ],
+        "INDIVIDUAL_FRENTE": [
+            get_rect((45, 70, 150, 25)),    # CLASSIFICACAO_DO_CLIENTE
+            get_rect((198, 69, 75, 25)),    # TIPO_DE_FORNECIMENTO
+            get_rect((278, 70, 275, 25)),   # DATAS_DE_LEITURA
+            get_rect((198, 102, 75, 58)),   # UNIDADE_CONSUMIDORA
+            get_rect((45, 164, 229, 25)),   # TOTAL_A_PAGAR
+            get_rect((45, 98, 150, 58)),    # LOCALIZACAO
+            get_rect((350, 309, 95, 100)),  # TRIBUTOS
+            get_rect((448, 309, 105, 110)), # CONSUMO
+            get_rect((43, 310, 303, 235)),  # DADOS_DO_FATURAMENTO
+            
+        ]
+    }
+}
+
+
+Agora vamos reformular o Poppler.py para que ele possa fazer parte do sistema integrado.
+1. O código tem esse nome em função de um programa externo que ele usa para converter PDF em txt estruturado.
+2. Ele faz isso utilizando a biblioteca subprocess e o comando run, por meio do endereço de onde está salvo o programa
+3. O programa deve perguntar se o usuário quer converter apenas um PDF isolado ou Uma pasta de PDFs
+4. O programa deve pedir para o usuário selecionar uma subpasta da pasta de Faturas_Cropped (caso ele tenha escolhido converter apenas um PDF, ele deve escolher então um dos PDFs da subpasta escolhida.
+5. Os documentos. txt devem ser nomeados de acordo com o nome do PDF de origem, substituindo o "Cropped" no nome deles por "Texter", essa mesma regra de nomeação vale para as subpastas
+6. As Subpastas devem ser salvas em uma pasta fixa nomeada "Faturas_Texter"
+
+Agora vem a parte mais difícil, adicionar o código Texter, ele é grande e complexo isso pois ele vai formatar as informações extraídas dos PDFs então muitas coisas são especificas, porém algumas delas não são, fazendo com que a função funcione da seguinte maneira:
+
+1. ela deve pedir para que o usuário selecione uma das ssubpastas da pasta fixa "Faturas_Poppler"
+2. ela deve perguntar se o usuário gostaria de executar o código para um único documento ou para todos os documentos da subpasta
+3. os documentos gerados devem ser salvos em uma subpasta dentro da pasta fixa "Faturas_Texter"
+4. os documentos e subpastas devem ser nomeados trocando o "Poppler" dos documentos e subpastas originais por "Texter"
+5. o código também deve perguntar qual a formatação a se aplicar no documento, já que dependendo da concesssionaria a formatação vai ser diferente,  a RPimeira vai ser intitulada ENEL, depois a gente põe mais
+
+Eu quero que você elabore um código base que cumpra essas funções, além disso faça com que esse código tenha um espaço para que eu possa colocar as variáveis que ele vai usar (como cabeçalhos), um espaço para onde eu possa colacar as definições de funções, e um espaço para que eu coloque as funções relativas a formatação, no caso eu só tenho uma por enquanto que se chama ENEL e consiste em todas as instruções que o código tem que executar no documento para que ele fique organizado
+
+A próxima etapa é integrar o Analaiser.py, ele pega as informações de vários documentos de texto e compila as informações deles em apenas um. Dessa forma ele tem que cumprir os seguintes objetivos:
+1. Ele deve perguntar qual das subpastas da pasta "Fatura_Texter" ele deve utilizar
+2. Ele deve gerar um documento de texto nessa mesma subpasta
+3. o nome do documento gerado deve ser o nome da subpasta substituindo "Texter" por "Analaiser"
+
+Eu quero que você elabore um código base que cumpra essas funções, além disso faça com que esse código tenha um espaço para que eu possa colocar as variáveis que ele vai usar (como cabeçalhos), um espaço para onde eu possa colacar as definições de funções, e um espaço para que eu coloque as funções relativas a formatação, no caso eu só tenho uma por enquanto que se chama ENEL e consiste em todas as instruções que o código tem que executar no documento para que ele fique organizado
+
+A próxima etapa é mais simples, é a aplicação do Tabelaiser, vamos reescrever ele para fazer o seguinte:
+1. Ele deve pedir para que selecionemos uma subpasta da pasta fixa "Faturas_Texter"
+2. Ele gerar uma planilha em que cada documento de texto deve ser uma aba com o mesmo nome do documento usado para faze-la
+3. a primeira aba deve ser respectiva ao documento gerado pelo Analaiser
+4. A planilha deve ser salva na mesma subpasta como e nomeada com o mesmo nome dela substituído "Texter" por Tabelaiser"
+5. Isso deve ser feito utiliazando a biblioteca Openpylx

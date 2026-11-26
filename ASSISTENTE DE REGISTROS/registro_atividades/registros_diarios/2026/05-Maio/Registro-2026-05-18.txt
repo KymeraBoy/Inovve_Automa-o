@@ -1,0 +1,104 @@
+Registro-2026-05-18
+
+hoje foi feito uma geral na pasta de Cacimba de dentro, atualizamos a organização da pasta dela no drive, atualizamos informações na planilha de acompanhamento, slavamos arquivos mandados por e-mails, e agora eu estou cobrando o pagamento complementar do dobro, na ANEEL, da reclamação 016/2025.
+
+
+Prezado (a) Ouvidor(a)
+Esta reclamação é direcionada à Energisa Paraíba
+Após análise do memorial de cálculo recebido, temos o seguinte apontamento:
+O valor em dobro não foi considerado durante todo o período. Conforme entendimento pacificado na ANEEL, em caso de condutas continuadas que alcancem períodos de vigência da REN nº 414/2010 e da REN nº 1.000/2021, e sendo a data da constatação na vigência da REN nº 1.000/2021, a devolução há de ser em dobro em todo o período conforme as disposições do § 2º do art. 323 da REN nº 1.000/2021. Segue precedente da ANEEL com esse entendimento: Nota Técnica nº 136/2024 – SMA/ANEEL
+
+Dessa forma, solicita-se a revisão dos cálculos apresentados, tendo em vista que o período considerado pela distribuidora foi de 07/2020 até 06/2025, contudo houve desconsideração indevida do período compreendido entre 06/2020 e 07/2015, o qual também deve integrar o recálculo com aplicação da devolução em dobro, conforme a regulamentação vigente e o entendimento consolidado da ANEEL.
+
+Aprendendo a preencher reclamações na ANEEEL modo novo
+
+Identificação do titular (representado)
+Nome do consumidor
+E-mail do consumidor
+Telefone do consumidor
+CPF/CNPJ do consumidor
+
+Identificação do procurador/representante
+Nome do procurador 
+E-mail do procurador
+Telefone do procurador
+CPF/CNPJ do procurador 
+
+Identificação da Unidade Consumidora
+Classe de Consumo
+Grupo tarifário (Grupo A/B)
+
+Registros anteriores sobre o mesmo assunto (se existente)
+Núm. Protocolo na CTA da distribuidora
+Data núm. protocolo na CTA da distribuidora
+Núm. Protocolo na OUVIDORIA da distribuidora
+Data núm. protocolo na OUVIDORIA da distribuidora
+
+Resumo da Manifestação
+
+rpbsociedade.advocacia@gmail.com
+
+Montar uma ferramenta ppara me ajudar quando organizando pastas
+
+itens comuns
+ANEXO I - XXXX - INSTRUMENTOS PROCURATÓRIOS
+ANEXO II - XXXX - DOCUMENTOS CONTRATUAIS
+ANEXO III - XXXX - 1º ADITIVO
+ANEXO IV - XXXX - 2º ADITIVO
+ANEXO V - XXXX - 3º ADITIVO
+
+ESTRUTURA DE ORGANIZAÇÃO DAS PASTAS DE MUNICIPIOS
+
+===== LAYER 1 =====
+DOCUMENTOS
+ - ANEXOS
+ - CENSO
+ - CIP
+ - DOCUMENTOS CONTRATUAIS
+ - FATURAS 
+ - OUTROS
+ - QIP
+PETIÇÕES
+ - PASTAS DE PETIÇÕES
+RECLAMAÇÕES
+ - PASTAS DE RECLAMAÇÕES
+
+REGRAS:
+1. Para a pasta de anexos deve existir o seguintes arquivos, que serão usados para fazer as reclamações e para passar para a ANEEL
+ - SUMARIO - XXXX
+ - ANEXO I - XXXX - INSTRUMENTOS PROCURATÓRIOS
+ - ANEXO II - XXXX - DOCUMENTOS CONTRATUAIS
+ - ANEXO III - XXXX - 1º TERMO ADITIVO
+ - AENXO ... - XXXX - ... TERMO ADITIVO
+2. para a pasta CIP os arquivos tem que estar divididos em pastas de ano, e cada pasta de ano deve ter uma pasta com a seguinte nomenclatura para cada mês do ano:
+ - DEMONSTRATIVO DA CIP XX_XXXX - PM XXXX
+   Os dados da CIP, vem em pastas com 3 arquivos, mas o que realmente importa tem a seguinte nomenclatura:
+ - Agr 149 Demonstrativo da Taxa de ILP XX_XXXX
+3. Na pasta DOCUMENTOS CONTRATUAIS existem uma serie de tipos de documentos que devem estar presentes:
+ - CONTRATO
+ - EXTRATO DE CONTRATO
+ - PROCURAÇÃO
+ - KIT PREFEITO
+ - RELATÓRIOS
+ - TERMOS ADITIVOS
+ - PROPOSTAS
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

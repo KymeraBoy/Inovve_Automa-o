@@ -1,0 +1,102 @@
+Registro-2026-07-28
+
+8:31
+
+Ferramenta para facilitar o preenchimento dos formularos da aneel
+
+Contexto: diariamente tenho que preencher muitos formulários da anel para cadastrar protocolos, quero tornar esse processo mais fácil a começar pelo ato de copiar informações de outras fontes e trazer para a aba do meu navegador onde estou protocolando uma reclamação
+
+Objetivo: Quero um script em python que seja capaz de gerar uma janela gui com botões, cada botão deve por na minha área de transferência um texto especifico para que eu cole no local correto do formularo de reclamação. o script deve ser capaz de extrair informações de fontes variadas como pastas, planilhas e ate mesmo arquivos tex, Para começar o programa deve me entregar 4 botões para os dados do cliente: NOME. TELEFONE, EMAIL E CNPJ. essas informações estarão em u, arquivo tex. o código deve receber o endereço da pasta que contei a lista de documentos tex com as informações do cliente, esse endereço é fixo dentro do programa, ou seja não será entregue pelo usuário, além disso o gui deve ter um seletor retrátil para escolher o arquivo e por consequência o cliente que será tratado:
+
+O nome do cliente ira aparecer da seguinte maneira no tex \newcommand{\nomeMunicipio}{Vista Serrana}, é necessário que o nome completo do cliente seja o conteúdo desse comando precedido do termo "Prefeitura Municipal de ", além disso após o termo do comando deve vir o estado do município que vai depender da primeira linha de comando, como exemplo a seguir: \input{C:/Users/Usuário 1/Documents/Inovve_Automação/Gerador_de_Documentos/CONCESSIONARIAS/ENERGISA_PARAIBA.tex}, no final das contas o que vai dizer o estado do município é o arquivo final do endereço de input, aqui uma lista com as que já estão cadasytradas para fazer um correlação:
+
+COELBA.tex - Bahia
+ENERGISA_MATO_GROSSO_DO_SUL.tex - Mato Grosso do Sul
+ENERGISA_PARAIBA.tex - Paraíba
+EQUATORIAL_GOIAS.tex - Goiás
+NEOENERGIA_PERNAMBUCO.tex - Pernambuco
+NEOENERGIA_RIO_GRANDE_DO_NORTE.tex - Rio Grande do Norte
+
+O restante dos dados aparecera da seguinte maneira:
+\newcommand{\cnpjMunicipio}{01.615.784/0001-25}
+\newcommand{\telefone}{8335641109}
+\newcommand{\email}{ouvidoria@pocodejosedemoura.pb.gov.br}
+
+88981154459
+
+
+10:02
+
+
+Adicionar uma nova opção à caixa de seleção.
+
+Texto da nova opção:
+
+Prezado ouvidor,
+
+Esta reclamação é direcionada à <<CONCESSIONÁRIA>>.
+
+Referente a <<TESE>> de <<MUNICÍPIO>>. O pedido visa <<OBJETIVO>>.
+
+A descrição detalhada consta no <<OFÍCIO>>, enviado em anexo.
+
+Importante:
+- O texto deve preservar as quebras de linha exatamente como informado acima.
+
+Preenchimento automático dos placeholders:
+
+1. <<CONCESSIONÁRIA>>
+- Deve ser preenchido automaticamente utilizando os dados do documento .tex do cliente selecionado.
+
+2. <<TESE>>
+É composto por:
+- Tipo do documento:
+  - RECLAMAÇÃO
+  - OFÍCIO
+  - REQUERIMENTO
+- Número sequencial de 3 dígitos.
+  - Se o número for menor que 100, completar com zeros à esquerda.
+  - Exemplos: 001, 025, 123.
+- Ano:
+  - Lista de opções contendo os anos até 2024.
+
+Exemplo:
+RECLAMAÇÃO 001/2024
+
+3. <<MUNICÍPIO>>
+- Deve ser preenchido automaticamente com o nome do município.
+
+4. <<OBJETIVO>>
+Lista de opções:
+- Contestar o memorial de cálculo.
+- Contestar o indeferimento da reclamação.
+
+5. <<OFÍCIO>>
+- Corresponde ao nome de um arquivo.
+- Por enquanto, esse preenchimento pode ser ignorado.
+
+Prezado ouvidor,
+
+Esta reclamação é direcionada à ENERGISA PARAIBA.
+
+Referente a RECLAMAÇÃO 001/2024 de Poço de José de Moura. O pedido visa Contestar o memorial de cálculo..
+
+A descrição detalhada consta no OFÍCIO, enviado em anexo.
+
+Importante:
+- O texto deve preservar as quebras de linha exatamente como informado acima.
+
+Faça as seguintes mudanças:
+1. Crie um botão especifico para copiar o modelo da ouvidoria, separado das outras opções.
+2. na caixa de seleção atrele a cada opção uma string que deve ser substituída no placeholder de objetivo da seguinte maneira:
+"Contestação de Indeferimento": "Contestação de Indeferimento" - "contestar o indeferimento da reclamação"
+"Contestação de Memorial de Cálculo": "Contestação de Memorial de Cálculo" - "contestar o memorial de cálculo"
+3. adicionar spinners para a montagem do placeholder de tese, um para opções de [reclamação, oficio e requerimento] outra para os anos [2024,2025,2026] e um contador, 
+
+contestar o indeferimento da reclamação
+
+12:10
+12:32
+13:07
+Falha de conexão no Portal da ANEEL
+13:22

@@ -1,0 +1,820 @@
+========================================================================
+ARQUIVO: Registro-2026-10-01.txt
+========================================================================
+REGISTRO DO DIA
+2026-10-01
+
+==================================================
+INFORMAÇÕES
+==================================================
+
+Área destinada para:
+
+- incorporar texto nas reclamações de IP e AES
+- Fazer relatório de pagamento de Araruna, Reclamação de perdas nos reatores
+
+==================================================
+ATIVIDADES
+==================================================
+
+Nesta área ficarão armazenadas todas as atividades registradas automaticamente.
+
+08:58
+
+Leitura de e-mails
+
+RUDA
+Apenas recebemos algumas faturas de Malta, elas já foram salvas
+
+HLA
+- Recebesmoa resposta do ofício 001/2026 de Araruna, ele solicitava informações sobre o pagamento da reclamação de perdas nos reatores, só que ao invés de simplesmente enviar eles se reduziram a dizer que as informações foram enviadas juntas com a recalamação de enquadramento IP REC 002/2025, O que é mentira eles não enviaram, e vamos provar
+
+O texto do e-mail é o seguinte:
+Em atendimento à sua solicitação de Poder Público, referente ao protocolo 230305575, informamos que os esclarecimentos referentes aos pagamentos relacionados às perdas nos reatores e ao enquadramento tarifário foram encaminhados em 21/09/2026 para o e-mail contato@hlaconsultoria.com.
+Solicitamos, por gentileza, que verifique a caixa de entrada, bem como as pastas de spam e lixo eletrônico.
+
+O protocolo 230305575 é referente ao ofício 001/2026, ou seja a solicitação de informações, então ele não vai ser muito útil
+Ele cita as informações de pagamento de duas teses
+Perdas nos reatores - Só possuímos uma reclamação para o município, no caso a REC 001/2026 - UC: 578520 - Protocolo na Concessionária: 205795775 - Protocolo na ANEEL: 010.640.08026-73 ainda aberto.
+Enquadramento tarifário (Temos 3: 002, 006 e 007 ambas de 2025) porém ele não especifica no e-mail qual)
+
+O e-mail diz que as informações forma encaminhadas por e-mail dia 21/09/2026, verificando no e-mail a gente tem apenas um único e-mail vindo da Energisa nesse dia. ele trás informações apenas da REC 002/2025 - o que bate com a parte de que eles enviaram as informações de uma reclamação de enquadramento tarifário porém eles não anexaram a parte da reclamação de perdas,
+
+Certo então eu acabei de ganhar a a atividade de fazer o relatório de pagamento da reclamação de perdas de Araruna.
+
+Além disso novamente o e-mail de defesa de TOI de Itaíba não foi entregue, vou tentar enviar pelo classic
+
+--------------------------------------------------
+
+09:54
+
+Organizar a pasta de Aarauna (Está bem deseorganizada)
+
+--------------------------------------------------
+
+10:35
+
+Fazer o relatório de pagamento da REC 001/2026 de Araruna
+
+--------------------------------------------------
+
+--------------------------------------------------
+NOVA ATIVIDADE
+--------------------------------------------------
+
+========================================================================
+ARQUIVO: Registro-2026-10-05.txt
+========================================================================
+REGISTRO DO DIA
+2026-10-05
+
+==================================================
+INFORMAÇÕES
+==================================================
+
+Área destinada para:
+
+- observações
+- respostas
+- lembretes
+- correções
+- comunicados
+- qualquer anotação geral
+
+==================================================
+ATIVIDADES
+==================================================
+
+Nesta área ficarão armazenadas todas as atividades registradas automaticamente.
+
+11:44
+
+Leitura de e-mails:
+
+RUDA
+- REC 017/2025 - Cacimba de Dentro - Recebimento do comprovante de pagamento.
+
+HLA
+- Salvar faturas de Miranda
+
+--------------------------------------------------
+
+12:29
+
+Pasta de Itaíba Organizada.
+
+--------------------------------------------------
+
+14:01
+
+Chat vamos atualizar o botão de gerar, ele deve funcionar para gerar o documento látex com as configurações cadastradas na fila. a forma com ele deve fazer isso é pegando documentos que já existem na pasta do programa, e juntar eles, esses documentos dependem de algumas configurações da fila. mas todo documento gerado é composto dos seguintes items:
+
+- Preambulo (Na pasta da empresa selecionada)
+- Intro	(Na pasta da empresa selecionada)
+- Legitimidade ( na pasta da empresa selecionada)
+- Anexos (na pasta geral de empresas)
+- Tese (na pasta do tipo de tese selecionada)
+- FIM (na pasta geral de empresas)
+
+o programa futuramente deve fazer a substituição de alguns placeholders, mas é algo que será dado foco só posteriormente, para agora eu quero apenas a geração do documento tex por meio da junção desses documentos já existentes
+
+--------------------------------------------------
+
+15:14
+
+Cadastro das atividades dos dias que não haviam sido cadastradas.
+
+--------------------------------------------------
+
+16:12
+
+Chat algumas teses possuem placeholders cujos substitutos não se encontram na planilha de dados. eles devem ser informados pelo usuário, como eles são minoria, quero que as que necessitem desse tipo de interação tenham uma função prorpia para tratar os iputs e gerar os substitutos de placeholder. cada função deve identificar se o sua tese foi selecionada na fila. quando issoo acontecer uma região dedicada ao preenchimento das informações dessa tese deve surgir. para começar vamso utilizar a tese de perdas nos reatores, crie uma função para ela. os palceholder exclusivos dela são:
+
+<<TIPOS DE LÂMPADAS>> (deve ser uma lista de check boxs com os seguintes tipos de lâmpadas: FLUORESCENTE: FL   FLUORESCENTE COMPACTA: PL   HALOGENA: HL   INCANDESCENTE: IN   INDUCAO: ID   LAMPADA DE LED: LD   MISTA: MS   MULTIVAPOR METALICO: MM   VAPOR DE MERCURIO: VM   VAPOR DE SODIO: VS   VAPOR DE SODIO DE ALTA PRESSAO: VP   VAPOR METALICO: ME)
+<<TIPOS DE VAPOR>> (deve ser inferido a partir dos TIPOS DE LÂMPADAS>>)
+
+<<TABELA VAPOR>>		essa aqui deve ser um botão para procurar o endereço de uma imagem
+<<TABELA FLUORESCENTE>>  essa aqui deve ser um botão para procurar o endereço de uma imagem
+
+<<DATA_QIP>> uma data deve ser indicada por meio de dois seltores, um para o mês e outro para o ano
+
+<<FATURAMENTO_MÊS>> uma valor em reais que será digitado pelo usuario
+<<FATURAMENTO_10ANOS>> o valor anterior multiplicado por 120
+<<FATURAMENTO_10ANOS_DOBRO>> o valor anterior multiplicado por 2
+
+a função deverá então substituir os placeholders pelas informações dadas
+
+--------------------------------------------------
+
+--------------------------------------------------
+NOVA ATIVIDADE
+--------------------------------------------------
+
+========================================================================
+ARQUIVO: Registro-2026-10-06.txt
+========================================================================
+REGISTRO DO DIA
+2026-10-06
+
+==================================================
+INFORMAÇÕES
+==================================================
+
+Área destinada para:
+
+- observações
+- respostas
+- lembretes
+- correções
+- comunicados
+- qualquer anotação geral
+
+==================================================
+ATIVIDADES
+==================================================
+
+Nesta área ficarão armazenadas todas as atividades registradas automaticamente.
+
+08:15
+
+Leitura de e-mails:
+
+RUDA
+- Dois protocolos concluídos na ANEEL
+- REC 002/2026 - Poço de José de Moura - Concluído
+- REC 002/2026 - Pombal - Concluído
+
+HLA
+- Sem e-mails novos
+
+--------------------------------------------------
+
+11:02
+
+Organizando a pasta do drive e o registro de teses de Poço de José de Moura.
+
+--------------------------------------------------
+
+11:44
+
+Organizando a pasta do drive e o registro de teses de Miranda. Incompleto, algumas teses ainda precisam ser analisadas principalmente os requerimentos.
+
+--------------------------------------------------
+
+--------------------------------------------------
+NOVA ATIVIDADE
+--------------------------------------------------
+
+========================================================================
+ARQUIVO: Registro-2026-10-07.txt
+========================================================================
+REGISTRO DO DIA
+2026-10-07
+
+==================================================
+INFORMAÇÕES
+==================================================
+
+Área destinada para:
+
+- Terminar o Teser
+
+
+==================================================
+ATIVIDADES
+==================================================
+
+Nesta área ficarão armazenadas todas as atividades registradas automaticamente.
+
+08:08
+
+Leitura de e-mails:
+
+RUDA
+nenhum e-mail novo
+
+HLA
+Notificação de que a REC 007/2026 de Itaíba foi reiterada pelo analista, seja lá o que isso quer dizer.
+
+--------------------------------------------------
+
+10:17
+
+REC 006/2026 de Itaíba - Perda nos reatores corrigida esperando aprovação para ser protocolada
+
+--------------------------------------------------
+
+10:34
+
+REC 006/2026 de Itaíba Protocolada
+
+--------------------------------------------------
+
+11:12
+
+Finalização da organização de Miranda
+
+--------------------------------------------------
+
+11:42
+
+Pasta de Lucena organizada
+
+--------------------------------------------------
+
+--------------------------------------------------
+NOVA ATIVIDADE
+--------------------------------------------------
+
+========================================================================
+ARQUIVO: Registro-2026-10-08.txt
+========================================================================
+REGISTRO DO DIA
+2026-10-08
+
+==================================================
+INFORMAÇÕES
+==================================================
+
+Área destinada para:
+
+- observações
+- respostas
+- lembretes
+- correções
+- comunicados
+- qualquer anotação geral
+
+==================================================
+ATIVIDADES
+==================================================
+
+Nesta área ficarão armazenadas todas as atividades registradas automaticamente.
+
+10:20
+
+Analisar os memoriais de cálculo das reclamações de custo de disponibilidade de Ribeirão.
+
+--------------------------------------------------
+
+11:30
+
+Preparar as autorizações de pagamento de Ribeirão
+
+--------------------------------------------------
+
+11:42
+
+Elaborar o e-mail para a CELPE cobrando os documentos de resposta da REQ 004/2026 de Ribeirão
+
+--------------------------------------------------
+
+11:55
+
+Leitura de e-mails:
+
+RUDA
+- REC 005/2025 de Lastro teve o protocolo na ANEEL concluído e indeferido.
+
+HLA
+- Nenhum e-mail novo
+
+--------------------------------------------------
+
+12:25
+
+Organizando a pasta de Aguiar
+
+--------------------------------------------------
+
+12:30
+
+REQ - 004_2026 - RIBEIRÃO - QIP - E-mail enviado cobrando o links dos documentos de resposta.
+
+--------------------------------------------------
+
+15:11
+
+Analise de faturas
+
+--------------------------------------------------
+
+--------------------------------------------------
+NOVA ATIVIDADE
+--------------------------------------------------
+
+========================================================================
+ARQUIVO: Registro-2026-10-13.txt
+========================================================================
+REGISTRO DO DIA
+2026-10-13
+
+==================================================
+INFORMAÇÕES
+==================================================
+
+Área destinada para:
+
+- observações
+- respostas
+- lembretes
+- correções
+- comunicados
+- qualquer anotação geral
+
+==================================================
+ATIVIDADES
+==================================================
+
+Nesta área ficarão armazenadas todas as atividades registradas automaticamente.
+
+09:05
+
+Leitura de e-mails:
+
+RUDA
+- REC 010/2025 - Livramento - Protocolo na ANEEL concluído - Indeferido
+- REC 016/2025 - São José do Sabugi - Protocolo na ANEEL concluído - Indeferido
+- REC 011/2025 - Pombal - Recebimento do memorial de cálculo complementar - Já possuíamos ele
+- Salvando faturas do mês: 26 municípios
+
+HLA
+- REQ 009/2026 - Cidade Oriental - Respondido na segunda instância - Passar para a próxima - Município com contrato revogado.
+- REQ 003/2026 - Cidade Oriental - Contestar envio dos documentos
+
+Fim da Leitura de e-mails
+
+--------------------------------------------------
+
+09:43
+
+Organizando pasta de Brejo do Cruz
+
+--------------------------------------------------
+
+11:54
+
+Análise das faturas de Pombal
+
+--------------------------------------------------
+
+--------------------------------------------------
+NOVA ATIVIDADE
+--------------------------------------------------
+
+========================================================================
+ARQUIVO: Registro-2026-10-14.txt
+========================================================================
+REGISTRO DO DIA
+2026-10-14
+
+==================================================
+INFORMAÇÕES
+==================================================
+
+Área destinada para:
+
+- REC REC 007/2025 - Conceição - Reabrir protocolo na ANEEL
+
+==================================================
+ATIVIDADES
+==================================================
+
+Nesta área ficarão armazenadas todas as atividades registradas automaticamente.
+
+08:39
+
+Leitura de e-mails:
+
+RUDA
+- REC 001/2025 - Lastro - Protocolo concluído na ANEEL - Indeferido
+- REC 007/2025 - Conceição - Protocolo concluído na ANEEL - Indeferido
+- REC 002/2025 - Catolé do Rocha - Protocolo concluído na ANEEL - Indeferido
+- 6 indeferimentos de Taxa CIP no primeiro nível (atrasados) - Coremas, Condado, Cacimbas, Conceição, Malta Jericó
+
+HLA
+- Nenhum e-mail novo
+
+Fim da leitura de e-mails
+
+--------------------------------------------------
+
+--------------------------------------------------
+NOVA ATIVIDADE
+--------------------------------------------------
+Elaboração do documento de processo administrativo
+
+A ideia é executar todos simultaneamente, cada município que teve o protocolo na ANEEL da reclamação de Taxa CIP concluído deve possuir um desses.
+Tendo noção do objetivo: Estamos falando de 17 municípios cuja as reclamações foram indeferidas na ANEEL. A entrega deve ser feita em formato .docx, porém não estou pensando em fazer nenhum macro no documento, estava pensando em gerar por meio de um script os 17 documentos de uma vez, isso é possível. Preciso saber quais as informações necessárias para preencher o documento.
+
+========================================================================
+ARQUIVO: Registro-2026-10-15.txt
+========================================================================
+REGISTRO DO DIA
+2026-10-15
+
+==================================================
+INFORMAÇÕES
+==================================================
+
+Área destinada para:
+
+- observações
+- respostas
+- lembretes
+- correções
+- comunicados
+- qualquer anotação geral
+
+==================================================
+ATIVIDADES
+==================================================
+
+Nesta área ficarão armazenadas todas as atividades registradas automaticamente.
+
+08:24
+
+Leitura de e-mails
+
+RUDA
+- REC 006/2025 - Conceição - Protocolo na ANEEL concluído - Arquivado
+- REC 002/2026 - Jericó - Protocolo na ANEEL concluído - Abrir processo ADM
+- REC 003/2026 - Cacimbas - Protocolo na ANEEL concluído - Abrir processo ADM
+- REC 002/2026 - Triunfo - necessário analisar resposta.
+
+HLA
+Sem e-mails novos
+
+--------------------------------------------------
+
+--------------------------------------------------
+NOVA ATIVIDADE
+--------------------------------------------------
+
+========================================================================
+ARQUIVO: Registro-2026-10-19.txt
+========================================================================
+REGISTRO DO DIA
+2026-10-19
+
+==================================================
+INFORMAÇÕES
+==================================================
+
+Área destinada para:
+
+- FAZER RELATÓRIO DE PAGAMENTO DAS RECLAMAÇÕES DE LAGOA TAPADA
+
+==================================================
+ATIVIDADES
+==================================================
+
+Nesta área ficarão armazenadas todas as atividades registradas automaticamente.
+
+13:21
+
+Leitura de e-mails:
+
+RUDA
+REC 002/2026 - Malta - Taxa CIP - Concluído na ANEEL
+Notificação de recuperação de consumo - São Bento
+REC 005/2025 - Conceição - Indeferida e concluída
+Faturas de Condado
+São José da Lagoa Tapada - Comprovante de pagamento de 4 reclamações, pendente fazer o relatório de pagamento
+Triunfo - Comprovante de pagamento de 3 reclamações, pendente fazer o relatório de pagamento
+REC 002/2026 - Vista Serrana - Taxa CIP - Concluído na ANEEL
+REC 003/2026 - Riacho dos Cavalos - Taxa CIP - Concluído na ANEEL
+Faturas de Vista Serrana
+REC 017/2025 - Cacimba de Dentro - Concluída
+
+HLA
+Nenhum e-mail novo
+
+--------------------------------------------------
+
+--------------------------------------------------
+NOVA ATIVIDADE
+--------------------------------------------------
+Pasta de Cacimba de dentro organizada
+
+========================================================================
+ARQUIVO: Registro-2026-10-22.txt
+========================================================================
+REGISTRO DO DIA
+2026-10-22
+
+==================================================
+INFORMAÇÕES
+==================================================
+
+Área destinada para:
+
+- Horário de saída: 15:47
+- Fazer ou não o relatório de pagamento de Soledade, se sim, como exatamente.
+
+==================================================
+ATIVIDADES
+==================================================
+
+Nesta área ficarão armazenadas todas as atividades registradas automaticamente.
+
+10:30
+
+Leitura de e-mails
+
+RUDA
+- Conceição - REC 004/2025 e 007/2025 - Recebimento dos comprovantes de pagamento - Relatório de pagamento feito e enviado
+- REC 029/2025 - Poço de José de Moura - Protocolo na ANEEL concluído - Era uma contestação de memorial de cálculo - A resposta da ANEEL confirma o pagamento complementar,
+- protocolo 010.544.01124-16 - Soledade - Recebimento de comprovante de pagamento - Descumprimento de prazos - município com contrato vencido - fazer relatório de pagamento
+- REC 002/2026 -  Riacho dos Cavalos - Recebimento do comprovante de pagamento - relatório de pagamento feito e enviado
+- REC 011/2025 - Poço de José de Moura - Conclusão do protocolo na ANEEL - Memorial contestado e pagamento complementar feito - Cobrar o comprovante de pagamento.
+
+HLA
+- REQ 004/2026 - Ribeirão - QIP recebido
+
+--------------------------------------------------
+
+11:36
+
+Reclamações Pedras de Fogo:
+Enquadramento AES -> 5/822633-4, 5/1051765-4
+Enquadramento IP -> 5/1794945-4,
+
+--------------------------------------------------
+
+14:11
+
+Reclamação - Ribeirão - Perda nos Reatores - Feita
+
+--------------------------------------------------
+
+15:24
+
+Entendendo a documentação do ofício de processo administrativo para Taxa da CIP
+
+A assinatura do Aditivo 06/05/2026
+A revisão tarifária 28/08/2021
+
+Tenho que tirar dúvidas com a Larissa
+
+--------------------------------------------------
+
+--------------------------------------------------
+NOVA ATIVIDADE
+--------------------------------------------------
+
+========================================================================
+ARQUIVO: Registro-2026-10-26.txt
+========================================================================
+REGISTRO DO DIA
+2026-10-26
+
+==================================================
+INFORMAÇÕES
+==================================================
+
+Área destinada para:
+
+- observações
+- respostas
+- lembretes
+- correções
+- comunicados
+- qualquer anotação geral
+
+==================================================
+ATIVIDADES
+==================================================
+
+Nesta área ficarão armazenadas todas as atividades registradas automaticamente.
+
+11:47
+
+Leitura de E-mails
+
+RUDA
+REC 002/2025 - Poço de José de Moura - Recebimento do comprovante de pagamento e memorial de cálculo - Valor Inferior a R$ 2.500,00
+REC 003/2026 - Aguiar - Taxa da CIP
+REC 009/2025 - Catolé do Rocha - Conclusão de protocolo na ANEEL
+
+HLA
+KIT CIP - Cidade Ocidental
+
+--------------------------------------------------
+
+12:47
+
+Catolé do Rocha - Pasta de teses organizada
+
+--------------------------------------------------
+
+16:06
+
+Corrigindo o documento para processo administrativo
+
+--------------------------------------------------
+
+--------------------------------------------------
+NOVA ATIVIDADE
+--------------------------------------------------
+
+========================================================================
+ARQUIVO: Registro-2026-10-27.txt
+========================================================================
+REGISTRO DO DIA
+2026-10-27
+
+==================================================
+INFORMAÇÕES
+==================================================
+
+Área destinada para:
+
+- observações
+- respostas
+- lembretes
+- correções
+- comunicados
+- qualquer anotação geral
+
+==================================================
+ATIVIDADES
+==================================================
+
+Nesta área ficarão armazenadas todas as atividades registradas automaticamente.
+
+08:18
+
+Leitura de E-mails
+
+RUDA
+REC 002/2026 - Conceição - Protocolo concluído na ANEEL
+REC 003/2025 - Poço de José de Moura - Comprovante de pagamento e memorial de cálculo complementar
+
+HLA
+Nenhum e-mail novo
+
+--------------------------------------------------
+
+08:42
+
+Reclamações Corrigidas
+REC 013/2026 - PEDRAS DE FOGO
+REC 014/2026 - PEDRAS DE FOGO
+REC 015/2026 - PEDRAS DE FOGO
+REC 033/2026 - RIBEIRÃO
+
+--------------------------------------------------
+
+11:23
+
+Corrigir o documento de processo administrativo
+
+Ofício Administrativo Revisado
+Anexos gerais organizados
+
+Brejo do Cruz
+- Anexo I - Versão sem e com censura
+- Ofício Administrativo - Taxa da CIP
+
+--------------------------------------------------
+
+11:42
+
+Organizando a pasta de Pedras de Fogo
+
+--------------------------------------------------
+
+11:51
+
+REC 033/2026 - Ribeirão - Protocolada na concessionária
+
+--------------------------------------------------
+
+--------------------------------------------------
+NOVA ATIVIDADE
+--------------------------------------------------
+
+========================================================================
+ARQUIVO: Registro-2026-10-28.txt
+========================================================================
+REGISTRO DO DIA
+2026-10-28
+
+==================================================
+INFORMAÇÕES
+==================================================
+
+Área destinada para:
+
+- Aconteceu alguma coisa que me fez perder meus documentos de texto contendo informações de login e os textos prontos para e-mails. Eu não estou conseguindo encontrar então para não ficar com inativo vou criar novos e me certificar que esses eu não perca. Isso quer dizer que o estado atual da organização do meu computador está comprometendo algumas funções.
+
+==================================================
+ATIVIDADES
+==================================================
+
+Nesta área ficarão armazenadas todas as atividades registradas automaticamente.
+
+08:31
+
+REC 003/2026 - Condado - Passar para a próxima instância
+
+--------------------------------------------------
+
+08:46
+
+Leitura de e-mails
+
+RUDA
+- REC 010/2025 - Catolé do Rocha - Conclusão na ANEEL
+- REC 003/2026 - Triunfo - Conclusão na ANEEL
+
+HLA
+- Nenhum e-mail novo
+
+--------------------------------------------------
+
+09:05
+
+Rápida organização das minhas pastas do computador.
+
+--------------------------------------------------
+
+12:00
+
+Fazendo os ofícios de cada municipio
+
+--------------------------------------------------
+
+--------------------------------------------------
+NOVA ATIVIDADE
+--------------------------------------------------
+
+========================================================================
+ARQUIVO: Registro-2026-10-29.txt
+========================================================================
+REGISTRO DO DIA
+2026-10-29
+
+==================================================
+INFORMAÇÕES
+==================================================
+
+Área destinada para:
+
+- observações
+- respostas
+- lembretes
+- correções
+- comunicados
+- qualquer anotação geral
+
+==================================================
+ATIVIDADES
+==================================================
+
+Nesta área ficarão armazenadas todas as atividades registradas automaticamente.
+
+--------------------------------------------------
+NOVA ATIVIDADE
+--------------------------------------------------

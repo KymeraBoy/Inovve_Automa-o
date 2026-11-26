@@ -1,0 +1,21 @@
+Registro-2026-02-13
+
+Estou sentindo que hoje eu termino o código da parte das faturas individuais. Os Dados de farturamento vão dar trabalho pois tem muita informação e elas estão dispostas de um jeito que é difícil identificar os padrões, para me ajudar eu fiz uma função que me permite conferir em todas as abas quais elementos de uma mesma célula relativa ao marcador são iguais, ou seja, são informações de cabeçalho, ou são dados de data repetidos, o primeiro passo vai ser separa-los dos dados que são particulares de cada fatura. A linha 0, 1 e 2 por exemplo são completamente iguais em todas as abas, a 3 apesar de em grande parte ser igual, ela possui 3 dados que variam de aba para aba (colunas 5,6 e 7), na linha 4 são os valores 2, 3 e 4,
+Estou tentando aqui um novo método de extrair informação usando um script que cropa os pds pra não haver overlay de informação
+
+
+Datas de leitura {"page":3,"x":277,"y":742,"width":278,"height":35}
+Classificação {"page":3,"x":40,"y":742,"width":237,"height":33}
+Localização {"page":3,"x":36,"y":686,"width":163,"height":59}
+Valores {"page":3,"x":40,"y":648,"width":237,"height":36}
+identificação {"page":3,"x":40,"y":648,"width":237,"height":36}
+Dados do faturamento {"page":3,"x":41,"y":326,"width":308,"height":209}
+Impostos {"page":3,"x":349,"y":500,"width":95,"height":22}
+Consumo {"page":3,"x":447,"y":458,"width":108,"height":60}
+Reservado ao fisco {"page":3,"x":349,"y":297,"width":205,"height":117}
+Dados de medição {"page":3,"x":39,"y":195,"width":208,"height":100}
+Responsável pela iluminação publica {"page":3,"x":38,"y":168,"width":237,"height":25}
+Cadastro debito automático {"page":3,"x":276,"y":169,"width":279,"height":24}
+notificação de contas vencidas {"page":3,"x":247,"y":193,"width":313,"height":103}
+
+{"page":3,"x":44,"y":773,"width":6,"height":68}

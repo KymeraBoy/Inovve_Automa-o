@@ -1,0 +1,55 @@
+REGISTRO DO DIA
+2026-11-03
+
+==================================================
+INFORMAÇÕES
+==================================================
+
+Área destinada para:
+
+- observações
+- respostas
+- lembretes
+- correções
+- comunicados
+- qualquer anotação geral
+
+==================================================
+ATIVIDADES
+==================================================
+
+Nesta área ficarão armazenadas todas as atividades registradas automaticamente.
+
+08:31
+
+Leitura de e-mails
+
+RUDA
+- REC 011/2025 - Pombal - Protocolo concluído na ANEEL
+- REC 002/2026 - Coremas - Protocolo concluído na ANEEL - Pendente abrir processo administrativo
+
+HLA
+- Faturas de Miranda
+
+--------------------------------------------------
+
+10:48
+
+Terminar a censura dos anexos dos processos administrativos de taxa CIP
+Cacimba de Dentro, Cacimbas, Capim, Catolé do Rocha e Conceição
+
+--------------------------------------------------
+
+11:57
+
+Preencher a Checklist geral de documentos de RUDA - Demanda da Raissa
+
+Buscando meios de nomear rapidamente uma fatura para que ela indique logo nele as informações principais de nome do município, unidade consumidora e mês de referência, uma forma bem independente de uma analise mais detalhada do texto do pdf é utilizando os metadados do pdf. o mesmo já possui uma organização eem retângulos que pode ser explorada para driblar algumas inconsistências que métodos anteriores já se depararam, como por exemplo
+
+Para encontrar o mês de referência em um modelo de fatura da Energisa foi constatado que essa informação se encontra na caixa de texto de número 046 da Página 1, porém algumas inconsistências como a falta de alguma informação, podem fazer com que esse número mude, trazendo outro conteúdo para essa mesma caixa, em combinação com a informação de altura dessa caixa, para ser igual a 9,8 conseguimos deixar o método mais robusto, essa possibilidade deve sr mais investigasda
+
+--------------------------------------------------
+
+--------------------------------------------------
+NOVA ATIVIDADE
+--------------------------------------------------

@@ -1,0 +1,32 @@
+Registro-2026-03-13
+
+Depois de uma longa tutoria eu estou sabendo mais sobre os processos da empresa, da pra fazer algumas coisas agora
+
+O trabalho aqui vai ser divido em duas partes, uma pra fazer os programas de automação, e outra pra tomar de conta dos meus municípios, o bom é que em certo ponto essas atividades convergem, já que quando eu tiver fazendo a análise das cidades eu vou desenvolver os programas de automação, por isso é bom eu tentar entender o máximo possível de todos os processos que eu fizer além de faze-los. Dito isso posso voltar a usar meus fones sem medo de perder algo, já que agora o conhecimento que me falta vai ser alcançado com prática.
+
+Minhas cidades serão
+
+Buriti dos Lopes	PI	Equatorial	Inovve
+Bom Jardim		PE	Neoenergia	Inovee
+Pinhões			SE	Energisa	Abel Cunha
+
+De cada uma delas eu vou ter que realizar todos os requerimentos que não foram feitos, e depois gerir os documentos e elaborar reclamações.
+
+Buriti já tem 7 requerimentos, 3 reclamações, faturas de 8 anos
+Bom Jardim tem 7 Requerimeetos, 11 reclamações, faturas de 3 anos
+Pinhão fica faltando requerir o relatório de dívidas, já tem duas reclamações, 
+
+
+REQUERIMENTOS
+01 - Inclusão do E-mail
+02 - Faturamento IP
+03 - Relatório de dívidas
+04 - Levantamento cadastral IP
+05 - Dados CIP
+06 - Histórico de demandas IP estimada
+07 - Indicadores de continuidade (DIC,FIC e DMIC)
+
+08 - Histórico B4A (Apenas para o Ceará)
+09 - Histórico B4B (Apenas para o Ceará)
+
+A minha ideia aqui é a seguinte, vou fazer o requerimento que falta pra Pinhões e ver como está o andamento das reclamações das outras cidades, preciso de acesso ao e-mail onde estarão as possíveis respostas das minhas reclamações

@@ -1,0 +1,7 @@
+Registro-2026-03-06
+
+Eu estou com um problema da fatura 2603407 de Caucaia é uma fatura com o valor de 500.000 de reais, e a etiqueta da tabela de tributos dela não esta aparecendo, minha primeira hipótese é que o trecho de texto que eu uso como referência para por a eriqueta da tabela esta ligeiramente diferete, no caso o dessa tablea em especifico tem um espaço a mais, eu fiz uma correção leve para ver se funciona, parece que funcionou
+
+o Segunddo problema agora é que em alguns casos o CNPJ é substituído pelo cepp, isso acontece pois nesses casos o endereço vem com 6 linhas ao invés de cinco
+
+Terceirra coisa que ta me preocupando é quantodade de inconsistências que estão surgindo, consegui corrigir as do CNPJ e a da tabela de tributos, mas agora surgiu uma da tabela de equipamentos que eu nem sei como resolver, e uma que todos os agrupamentos nçao tem os cabeçalhos da fatura em texto rastreável. Bem se eu realmente focar em ter um código 100% funcional e sem falhas eu vou me frustar, mas se eu focar em entregar as planilhas, eu vou ter sucesso, eu já conseguir entregar a de Fortaleza, e acabei de concluir a de Sobral e Caucaia, sendo que eu ainda vou dar uma ajeitada na de Caucaia, ficou faltando só Juazeiro, vamos ver se até hoje eu termino essas

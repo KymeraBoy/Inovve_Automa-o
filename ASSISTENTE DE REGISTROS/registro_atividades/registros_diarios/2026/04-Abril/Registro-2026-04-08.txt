@@ -1,0 +1,69 @@
+Registro-2026-04-08
+
+Hoje eu tenho atividades novas na minha planilha de acompanhamento de tarefas, o objetivo principal passa a ser zerar essas atividades, ontem eu falei que estava insatisfeito com o meu desempenho, hoje é dia de corrigir isso.
+
+Eu vou fazer o seguinte, para fins de monitoramento eu não vou mais cadastrar atividades na minha planilha relativos aos processos de automação, pra ser mais didático eu só vou cadastrar aquilo que se encaixar nas opções que já existem na planilha.
+
+Atualizei minha planilha de acompanhamento de tarefas, agora ela reflete exatamente o nível de progresso das minhas atividades. O objetivo agora mantem-se zerar ela, sendo as primeiras atividades fazer a analise de QIP com as Faturas para verificar se o consumo está correto.
+
+A analise do QIP em relação as faturas diz respeito a conferir se os valores de consumo do QIP são iguais aos valores de consumo da fatura, da IP estimada, essa é a condição esperada, porém pode haver casos de os valores serem diferentes, o cenário que buscamos é o em que o valor do QIP é menor que o valor da fatura, pois ai já se enquadra em cobrança indevida.
+
+Um ponto positivo é que já temos todo o histórico de consumo da IP estimada disponível em Excel graças a automação que foi usada para fazer as demais análises, o que fica restando é conseguir os valores do QIP, esses valores estão salvos em 95 planilhas separadas, felizmente parece que todas elas tem a mesma formatação e apresentam o nosso valor desejado na mesma célula, infelizmente não é o caso agora que eu verifeiquei que existe uma pequena variação das planilhas dependendo do ano, mas parece que elas seguem uma formatação que é sempre ter um célula indicando o valor contendo "CONSUMO TOTAL KWH", a ideia é extrair todos os valores em um vetor.
+
+Prompt para programa que irá fazer isso:
+Chat eu preciso de um srcipt simples em python que seja capaz de fazer o seguinte:
+1. Ele deve ser capaz de receber o endereço de uma pasta de arquivos
+2. Essa pasta contem diversas planilhas .xlsx
+3. ele deve considerar todas elas
+4. Deve ir em todas elas e encontrar as células que contem o seguinte: "CONSUMO TOTAL - KWH", Caso ele não encontre ele deve informa que não há uma célula contendo isso na planilha e pular para a próxima
+5. após encontrar a posição da célula que contém esse texto ele dever salvar o valor da célula imediatamente a direita dela em um vetor, no final esse vetor deve guardar todos os valores.
+6. printar esse vetor
+
+Esse programa ta sendo mais trabalhoso do que eu pensava, vamos diminuir o trabalho, xlsx pode dar muita dificuldade, vou transformar elas me CSV e ver se sai mais fácil trabalhar com ele.
+
+Isso ta dando muito muito trabalho, eu continuo me recusando a fazer isso iterativamente, o problema aqui é que diferente de PDFs planilhas são mais lentas de se trabalhar
+
+Consegui, apesar da dificuldade, aqui estão os vetores correlacionados de consumo e o mês referente ele, o que permitiu uma análise instantânea de todos os meses cujas faturas tínhamos, de forma bem rápida, o que resultou em apenas dois meses tendo valores que não batiam, porém os valores não eram substanciais, de qualquer maneira isso encerra essa analise,
+
+264805, 256263, 264805, 266584, 257216, 266097, 257831, 338089, 337566, 305244, 338340, 325395, 336186, 325353, 334806, 335595, 325020, 335732, 325329, 335876, 336125, 303144, 335669, 325227, 335688, 325447, 335962, 335646, 270934, 279983, 249701, 312145, 341498, 319398, 341063, 329668, 340050, 329968, 340140, 341119, 329660, 340731, 330014, 340923, 310150, 280082, 310514, 300642, 310160, 300776, 309452, 310320, 294875, 305168, 295038, 305354, 175939, 190847, 216884, 256263, 181761, 197239, 235686, 181946, 235442, 264835, 163354, 178243, 220159, 239206, 180857, 197341, 235342, 264835, 181761, 197209, 235686, 175564, 190848, 228264, 181796, 197209, 335532, 181761, 197341, 234988, 264805, 175446, 227323, 256292, 235057, 264165, 175898, 227847, 228083
+
+MAI/21, JUN/21, JUL/21, AGO/21, SET/21, OUT/21, NOV/21, DEZ/21, JAN/22, FEV/22, MAR/22, ABR/22, MAI/22, JUN/22, JUL/22, AGO/22, SET/22, OUT/22, NOV/22, DEZ/22, JAN/23, FEV/23, MAR/23, ABR/23, MAI/23, JUN/23, JUL/23, AGO/23, SET/23, OUT/23, NOV/23, DEZ/23, JAN/24, FEV/24, MAR/24, ABR/24, MAI/24, JUN/24, JUL/24, AGO/24, SET/24, OUT/24, NOV/24, DEZ/24, JAN/25, FEV/25, MAR/25, ABR/25, MAI/25, JUN/25, JUL/25, AGO/25, SET/25, OUT/25, NOV/25, DEZ/25, ABR/18, ABR/19, ABR/20, ABR/21, AGO/18, AGO/19, AGO/20, DEZ/18, DEZ/19, DEZ/20, FEV/18, FEV/19, FEV/20, FEV/21, JAN/18, JAN/19, JAN/20, JAN/21, JUL/18, JUL/19, JUL/20, JUN/18, JUN/19, JUN/20, MAI/18, MAI/19, MAI/20, MAR/18, MAR/19, MAR/20, MAR/21, NOV/18, NOV/19, NOV/20, OUT/19, OUT/20, SET/18, SET/19, SET/20
+
+Reclamação 2590
+
+Até junho de 2019 para fazer o faturamento de QIP as concessionárias usavam 11:50 minutos mais ou menos, ppara o cálculo, porém foi lançado uma norma (2590) que tabelo o horário que deve ser usado para cada cidade, a análise aqui é conferir se em algum mês após o período de vigência da norma o valor de horas não foi atualizado.
+
+Eu aproveitei a mesma automação para extrair as horas do QIP, estranhamente não houve nada a se reclamar, deixei isso claro na planilha de acompanhamento de tarefas e é isso
+
+Detalhe que eu não estou fazendo nenhuma atividade relacionada a Pinhão nem Buriti que envolva as faturas por que elas ainda não são processáveis.
+
+Próxima missão é fazer as contestações de teses. São elas:
+
+REQ_007_2025 - Solicitação de indicadores de qualidade -IP estimada
+REC_004_2026 - Enquadramento IP - 414285
+REC_006_2026 - Enquadramento IP - 419575
+REC_007_2026 - Enquadramento IP - 5486877
+REC_008_2026 - Enquadramento IP - 9093617
+
+São 5, vou focar nas de enquadramento IP pois são 4 e eu acredito que as contestações vão ser semelhantes.
+
+Na verdade, enquanto o João não está presente, para que eu possa solicitar tanto um exemplo de contestação, quanto auxilio, eu posso fazer a análise do QIP de Pinhões para a 2590, já que não precisa das informações da fatura.
+
+A análise foi muito rápida por que o QIP de Pinhão é muito simples,  
+
+Mas agora eu posso fazer outra analise, em Bom Jardim, a de custo de disponibilidade
+
+30 50 100
+Mono, bi, tri
+
+Dimensões fatura da neoenergia
+4,85 47,72 25,02 6,94
+13.7,135.2,70.9,19.6
+
+39.68 254 24.9	10.9
+ 112.4,719.5,70.5,30.8
+
+165.02 43.05 30.95 27.90
+467.5,121.9,87.6,79
+
+Então ficou parado na questão de renomear os arquivos, para depois fazer a extração de informação

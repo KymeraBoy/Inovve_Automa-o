@@ -1,0 +1,39 @@
+Registro-2026-07-157
+
+Garrafas d'água: 3/6
+
+Leitura de e-mails
+REC 010/2025 PAULISTA 
+
+Definindo nomenclatura dos comprovantes de pagamento, eles tem que ter o numero da reclamação, ou reclamações se for um pagamento em conjunto, dizer se ele é complementar, ter o numero do município
+
+COMPROV PGTO
+
+COMPLEM
+
+[MUNICIPIO]
+
+Como todo compravante de pagamento vai ser roiundo de uma reclamação, eu vou cortar o rec,
+
+[001_2026-002_2026]
+
+AJUSTE
+
+Nada de novo no e-mail da HLA
+
+Final da análise das faturas de Itaíba, ela é uma cidade muito pequena então é que nem tirar leite de pedra
+Não tem nada de Custo de disponibilidade,
+a UC da IP estimada é 1448473
+As reclamações de enquadramento que dão pra fazer são de IP e poucas, nas seguintes unidades
+5167916, 6121379, 6683499, 6919007
+
+Só 4, além disso tem duas UCs que precisam de investigação 
+6106480 - é uma academia da cidade só que em outro município
+6772914 - é uma fatura residêncial
+
+Então são 6 coisas pra fazer
+
+Vamos fazer um relatório dos municípios de Ruda, vai ser legal
+
+São 34 cidades
+

@@ -1,0 +1,31 @@
+Registro-2026-03-05
+
+Hoje eu quero finalizar o processo de integração, salve engano falta finalizar o analaiser e o tabelaiser
+eu quero também por uma barra de progresso, por que eu fico sem saber se o programa travou ou estar rodando, já que agora ele está demorando mais pra rodar
+Agora que eu me lembrei, pensei ontem em uma forma bem mais fácil de fazer o analaiser funcionar, veja bem,a forma com que eu faço ele é eu tenho um vetor responsável por ter todos os valores de um mesmo dado, em seguida eu faço ele virar uma coluna, só que isso pede que eu varra cada fatura individual buscando um valor, a ideia que eu tive é fazer um vetor com todas as informações de uma UC e fazer dele uma linha, assim eu preciso fazer a programação voltada para apenas um intervalo, vai ser um pouco mais trabalhoso do que eu pensava
+
+Eu quero reformular o código analaiser, ele está muito lento, a função do código é compliar todas as informações de cada unidade consumidora em um vetor individual. as informações estão em documentos de texto, cada documento podendo ter varias e varias UCs, as informações estão organizadas em blocos nesses documentos de texto, a forma como que eu quero que o código funcione é a seguinte:
+
+1. o código deve perguntar qual subpasta da pasta fixa Faturas_Texter ele deve usar como base de dados
+2. 
+
+67807860391
+Preiso de uma fução que:
+1. receba um variável string
+2. receba um intervalo de index (começo, fim)
+3. receba um termo string
+4. receba uma posição
+ a função deve:
+1. vasculhar nesse intervalo do texto se alguma linha possui termo string indicado
+2. caso não haja nenhuma linha com o termo indicado a função deve retornar um valor zero
+3. caso haja uma linha com esse termo a função deve considerar a linha em que esse termo estar como um vetor separado onde os elementos estão separaos por qualquer quantidade continua de \t e retornar o elemento que estiver na posição que a função recebe
+
+Preciso de uma função que:
+1. pegue um vetor de vetores e transforme ele em uma string
+2. cada vetor dentro do vetor mestre deve ser uma linha
+3. cada elemento deve estar separado por um \t
+4. retorne a string
+
+Consegui fazer o código funcionar para a fatura de Fortaleza que o Anderson mandou, como ele mesmo falou se roda para esse arquivo roda para todos da Enel, a questão só é que demorou um bucadinho e ainda saiu com bugs que eu tenho que corrigir:
+1.o primeiro que eu identifiquei foi o de que em alguns caso o CNPJ não vai para o lugar correto pq o endereço vem com uma linha a mais, então vou ter que corrigir
+2.

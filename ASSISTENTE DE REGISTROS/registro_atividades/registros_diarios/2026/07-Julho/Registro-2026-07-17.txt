@@ -1,0 +1,65 @@
+Registro-2026-07-17
+
+Garrafas d'água: 2/6 (uma garrafa por hora)
+
+Leitura de e-mails:
+REQ 001/2026 PAULISTA - Fazer login na plataforma da Energisa
+REC 028/2025 de Sabugi Concluída
+
+Analisar reclamações com prazos vencidos
+
+HLA
+REC 007/2025 - LUCENA 			- PERDA NOS REATORES 			- Passado para a Ouvidoria da ANEEL
+
+RESUMO PRIMEIRO NÍVEL
+REC 006/2026 - SALGADO DE SÃO FÉLIX 	- PERDA NOS REATORES 			- Passar para a ouvidoria da concessionária
+REC 002/2026 - TRIUNFO 			- Cobrança indevida na IP estimada 	- Passar para a ouvidoria da concessionária
+REC ABERTAS  - SERRA NEGRA DO NORTE	- Caso Pedro Formiga - Sem Segundo nível, Prazo maior para as reclamações
+
+RESUMO SEGUNDO NÍVEL
+MUNICIPIO	ESTADO	Nº REC./REQ.	TESES	OBJETO	UNIDADE CONSUMIDORA	STATUS GERAL
+CATOLÉ DO ROCHA	PB	RECLAMAÇÃO 002/2025	Enquadramento AES	Cobrança Indevida	17600-8	Em análise na ouvidoria da concessionária
+CATOLÉ DO ROCHA	PB	RECLAMAÇÃO 003/2025	Enquadramento AES	Cobrança Indevida	587476-3	Em análise na ouvidoria da concessionária
+CATOLÉ DO ROCHA	PB	RECLAMAÇÃO 009/2025	Enquadramento AES	Cobrança Indevida	1502788-1	Em análise na ouvidoria da concessionária
+CATOLÉ DO ROCHA	PB	RECLAMAÇÃO 010/2025	Enquadramento AES	Cobrança Indevida	1580888-4	Em análise na ouvidoria da concessionária
+CATOLÉ DO ROCHA	PB	RECLAMAÇÃO 008/2026	Enquadramento IP já corrigido	Cobrança Indevida	1841989-5	Deferido - aguardando devolução
+CONCEIÇÃO	PB	RECLAMAÇÃO 004/2025	Enquadramento AES	Cobrança Indevida	1086623-4	Em análise na ouvidoria da concessionária
+CONCEIÇÃO	PB	RECLAMAÇÃO 007/2025	Enquadramento AES	Cobrança Indevida	1737392-9	Em análise na ouvidoria da concessionária
+CONCEIÇÃO	PB	RECLAMAÇÃO 008/2025	Enquadramento AES	Cobrança Indevida	1747015-4	Em análise na ouvidoria da concessionária
+CONDADO	PB	OFÍCIO 90001574	Solicitação de informações	#N/D	S/I	Em análise na ouvidoria da concessionária
+CONDADO	PB	RECLAMAÇÃO 003/2025	Enquadramento AES	Cobrança Indevida	1194968-2	Em análise na ouvidoria da concessionária
+COREMAS	PB	RECLAMAÇÃO 012/2025	Enquadramento AES	Cobrança Indevida	2211678-4	Em análise na ouvidoria da concessionária
+CUITÉ DO MAMANGUAPE	PB	RECLAMAÇÃO 001/2026	Ausência de Retenção do Imposto de Renda	Cobrança Indevida	720835-8	Em análise na ouvidoria da concessionária
+JERICÓ	PB	RECLAMAÇÃO 002/2025	Enquadramento AES	Cobrança Indevida	739048-7	Em análise na ouvidoria da concessionária
+JERICÓ	PB	RECLAMAÇÃO 004/2025	Enquadramento AES	Cobrança Indevida	1448343-2	Em análise na ouvidoria da concessionária
+LASTRO	PB	RECLAMAÇÃO 005/2025	Enquadramento AES	Cobrança Indevida	1508324-9	Em análise na ouvidoria da concessionária
+LIVRAMENTO	PB	RECLAMAÇÃO 010/2025	Enquadramento AES	Cobrança Indevida	1735145-3	Em análise na ouvidoria da concessionária
+LIVRAMENTO	PB	RECLAMAÇÃO 013/2025	Enquadramento AES	Cobrança Indevida	1936293-8	Em análise na ouvidoria da concessionária
+LIVRAMENTO	PB	RECLAMAÇÃO 014/2025	Enquadramento AES	Cobrança Indevida	1936912-3	Em análise na ouvidoria da concessionária
+POÇO DE JOSÉ DE MOURA	PB	RECLAMAÇÃO 002/2025	Enquadramento AES	Cobrança Indevida	1046596-1	Em análise na ouvidoria da concessionária
+POÇO DE JOSÉ DE MOURA	PB	RECLAMAÇÃO 003/2025	Enquadramento AES	Cobrança Indevida	1082980-2	Em análise na ouvidoria da concessionária
+POÇO DE JOSÉ DE MOURA	PB	RECLAMAÇÃO 005/2025	Enquadramento AES	Cobrança Indevida	1102829-7	Em análise na ouvidoria da concessionária
+POÇO DE JOSÉ DE MOURA	PB	RECLAMAÇÃO 010/2025	Enquadramento AES	Cobrança Indevida	1182319-2	Em análise na ouvidoria da concessionária
+POÇO DE JOSÉ DE MOURA	PB	RECLAMAÇÃO 011/2025	Enquadramento AES	Cobrança Indevida	1186478-2	Em análise na ouvidoria da concessionária
+POÇO DE JOSÉ DE MOURA	PB	RECLAMAÇÃO 014/2025	Enquadramento AES	Cobrança Indevida	1582811-4	Em análise na ouvidoria da concessionária
+POÇO DE JOSÉ DE MOURA	PB	RECLAMAÇÃO 029/2025	Enquadramento AES	Cobrança Indevida	1279426-9	Em análise na ouvidoria da concessionária
+POMBAL	PB	RECLAMAÇÃO 002/2025	Enquadramento AES	Cobrança Indevida	385967-5	Em análise na ouvidoria da concessionária
+POMBAL	PB	RECLAMAÇÃO 006/2025	Enquadramento AES	Cobrança Indevida	1389638-6	Em análise na ouvidoria da concessionária
+POMBAL	PB	RECLAMAÇÃO 008/2025	Enquadramento AES	Cobrança Indevida	1389869-7	Em análise na ouvidoria da concessionária
+POMBAL	PB	RECLAMAÇÃO 010/2025	Enquadramento AES	Cobrança Indevida	1390226-7	Em análise na ouvidoria da concessionária
+POMBAL	PB	RECLAMAÇÃO 011/2025	Enquadramento AES	Cobrança Indevida	1571531-1	Em análise na ouvidoria da concessionária
+POMBAL	PB	RECLAMAÇÃO 012/2025	Enquadramento AES	Cobrança Indevida	1599798-4	Em análise na ouvidoria da concessionária
+POMBAL	PB	RECLAMAÇÃO 001/2026	IP Estimada	Cobrança Indevida	207926	Pendente de análise interna
+RIACHO DOS CAVALOS	PB	RECLAMAÇÃO 002/2026	Ausência parcela DIC/2	Cobrança Indevida	541867-8	Deferido - aguardando cálculo
+SALGADO DE SÃO FÉLIX	PB	RECLAMAÇÃO 001/2026	Enquadramento IP	Cobrança Indevida	255040	Em análise na ouvidoria da concessionária
+SALGADO DE SÃO FÉLIX	PB	RECLAMAÇÃO 004/2026	Enquadramento IP	Cobrança Indevida	1929105	Em análise na ouvidoria da concessionária
+SANTA CRUZ	PB	RECLAMAÇÃO 006/2024	Enquadramento AES	Cobrança Indevida	1567250-4	Em análise na ouvidoria da concessionária
+SÃO JOÃO DO RIO DO PEIXE	PB	RECLAMAÇÃO 016/2025	Ausência parcela DIC/2	Cobrança Indevida	381428-2	Em análise na ouvidoria da concessionária
+SÃO JOSÉ DA LAGOA TAPADA	PB	RECLAMAÇÃO 001/2024	Enquadramento IP	Cobrança Indevida	2343288-3	Pendente de contestação
+SÃO JOSÉ DA LAGOA TAPADA	PB	OFÍCIO 035/2026	QIP	Solicitação de Documentos e Informações	S/I	Em análise na ouvidoria da concessionária
+SOLEDADE	PB	REQUERIMENTO 003/2024	Levantamento cadastral IP	Solicitação de Documentos e Informações	353168	Pendente reclamar descumprimento de prazos
+ 
+Checar observações de teses no Nível 3
+
+
+

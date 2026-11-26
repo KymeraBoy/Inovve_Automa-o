@@ -1,0 +1,30 @@
+Registro-2026-06-01
+
+Antes de fazer a faxina na pasta de algum município eu vou antes afazer as atividades que eu já listei, se não vai ficar muita coisa acumulada.
+ 1. Fazer a lista de municípios que eu tomo de conta
+
+Município, Estado, Empresa/contrato, Parceiro
+
+Prompt para gerar um sistema de geração de documentos (reclamações e requerimentos) mais robusto
+
+Chat elabore um prompt para a criação de um sistema de geração de documentos com base em Python.
+O sistema deve gerar dois tipos de documentos, Reclamações e Requerimentos, cada um deles possuem subtipos variados e numerosos.
+Os documentos devem ser feitos usando Latex.
+Cada documento possui um município ao qual ele é referente, uma empresa a qual o formato do documento bem como algumas informações devem se adequar e um objetivo ou tese.
+
+Todo o sistema deve funcionar em uma pasta e deve ter uma estrutura hierárquica que siga o seguinte:
+Uma pasta para salvar os documentos que contem as informações de cada município
+Uma pasta para salvar os templates de cada reclamação
+Uma pasta para salvar os templates de cada requerimento
+uma pasta para salvar a base do documento, um documento tex, que ira ser modificado de acordo com as necessidades do coumento que vai ser criado, esse documento.tex deve simples a penas ir importando os outros documento de template, configurações e informações.
+Uma pasta para salvar os documentos de cconfiguração por empresa, essa pasta deve conter uma subpasta para cada empresa, contendo o preambulo que configura a formatação do documento e imagens como logos ous cabeçalhos que serão usados na formatação dessa empresa.
+
+O que eu quero no momento é a base de automação que permitar gerar os documentos, eu ainda não possuo o template de todas as reclamações por exemplo, mas conforme eu for confeccionando elas eu vou adicionado-as, 
+
+o fluxo do programa oferecer as opções de documento, municípios, empresas ... necessárias para fazer o documento.
+
+pontos específicos:
+- Alguns documentos exigem o numero da unidade consumidora, todas as reclamações exigem e alguns requerimentos também
+- toda documentação posssui um código simples exemplo: 001/2026, ele deve ser inserido pelo usuário
+- por uma opção de criação de reclamações em lote, para varias unidades consumidoras de um mesmo município, no caso desse modo o código das reclamações deve ser crescente: 001/2026, 002/2026, 003/2026...
+

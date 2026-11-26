@@ -1,0 +1,30 @@
+Registro-2026-06-11
+
+Garrafas de água: 6
+
+1 - Fazer a avaliação de estágio vai ser a minha primeira atividade, eu tenho que ir no meu e-mail baixar ela, ou eu posso mandar o pdf pelo Whatsapp, mais fácil logar nele no computador do que o Gmail. Eu vou ter que assinar e mandar para a agência de estágios para eles assinarem.
+Relatório feito e enviado para assinatura pela agência de estágios, vamos continuar com as atividades de hoje.
+
+Estou com algumas atividades na fila, gostaria de zerar elas hoje, para isso eu faria organização geral de alguma cidade só depois de finaliza-las, vou organizar a fila e ver o que da pra ser feito. Além disso tenho as atividades de rotina que é a leitura de e-mails e ver o Teams.
+
+Nada no Teams
+Na HLA não houve atualizações. No Ruda, há 3 e-mails novos: duas faturas de municípios e uma atualização de protocolo da ANEEL. Ainda preciso fazer o relatório referente ao comprovante de correção monetária da REC 004/2025 (Poço de José de Moura), pois os outros relatórios já foram feitos. A atualização da REC 020/2025 (Pombal) apenas concluiu o protocolo, já que o pagamento complementar havia sido realizado. Já a reclamação 035/2025 (Poço de José de Moura) foi concluída por documentação faltante; por isso, mantive a atividade de reabertura. 
+
+As atividades de rotina foram finalizadas, posso organizar minha fila de atividades que eu deixei e ver quais eu consigo fazer de rapidamente.
+
+Iniciei a automação de um documento Word para o relatório de pagamento de correção monetária de Poço de José de Moura, já automatizando município, estado e concessionária. Falta automatizar a tabela e os valores, sendo essa a parte mais complexa. Como o caso é específico, finalizei apenas o preenchimento básico e pretendo evoluir para puxar os dados diretamente da planilha de acompanhamento.
+
+DÚVIDA SOBRE A REC 001/2025 DE POÇO DE JOSÉ DE MOURA
+O protocolo dela na ANEEEL é de 04/09/2025, foi concluído em 12/2025, porém a reclamação que era cobrando o complementar do dobro não foi atendida, a concessionária esta devendo mais de 2.000 reais ainda, a questão é, repetir a reclamação, ou passar para processo administrativo logo, eu pessoalmente acho que não vale a pena pelo montante, então sobra repetir a reclamação. tenho que confirmar
+
+CLÁUSULA NONA - DAS OBRIGAÇÕES DO CONTRATADO:
+a - Executar devidamente o serviço descrito na cláusula correspondente do presente contrato, dentro dos melhores parâmetros de qualidade estabelecidos para o ramo de atividade relacionado ao objeto contratual, com observância aos prazos estipulados;
+b - Responsabilizar-se por todos os ônus e obrigações concernentes à legislação fiscal, civil, tributária e trabalhista, bem como por todas as despesas e compromissos assumidos, a qualquer título, perante seus fornecedores ou terceiros em razão da execução do objeto contratado;
+c - Manter preposto capacitado e idôneo, aceito pelo Contratante, quando da execução do contrato, que o represente integralmente em todos os seus atos;
+d - Permitir e facilitar a fiscalização do Contratante, devendo prestar os informes e esclarecimentos solicitados;
+e - Será responsável pelos danos causados diretamente ao Contratante ou a terceiros, decorrentes de sua culpa ou dolo na execução do contrato, não excluindo ou reduzindo essa responsabilidade a fiscalização ou o acompanhamento pelo órgão interessado;
+f - Não ceder, transferir ou subcontratar, no todo ou em parte, o objeto deste instrumento, sem o conhecimento e a devida autorização expressa do Contratante;
+g - Manter, durante a vigência do contrato, em compatibilidade com as obrigações assumidas, todas as condições de regularidade e qualificação exigidas no respectivo processo de contratação direta, apresentando ao Contratante os documentos necessários, sempre que solicitado;
+h - Cumprir a reserva de cargos prevista em lei para pessoa com deficiência, para reabilitado da Previdência Social ou para aprendiz, bem como as reservas de cargos previstas em outras normas específicas, ao longo de toda a execução do contrato, e, sempre que solicitado pelo Contratante, deverá comprovar o cumprimento dessa reserva de cargos, com a indicação dos empregados que preencherem as referidas vagas;
+i - Observar, em compatibilidade com o objeto deste contrato, as disposições dos arts. 115 a 123 da Lei 14.133/21;
+j - O CONTRATADO fica expressamente investido de poderes para representar o Município CONTRATANTE, ativa e passivamente, perante a Distribuidora de Energia Elétrica local, ENERGISA, a Agência Nacional de Energia Elétrica — ANEEL e a Agência Reguladora do Estado da Paraíba - ARPB, para a prática de todos os atos necessários à execução do objeto contratual, nos exatos termos previstos no Edital e no Termo de Referência. Tal autorização abrange, exemplificativamente, a elaboração, assinatura, apresentação e protocolo de petições, requerimentos, solicitações de informações, bem como quaisquer outras manifestações administrativas pertinentes ao adequado desempenho das atividades contratadas.

@@ -1,0 +1,95 @@
+Registro-2026-04-07
+
+Hoje eu quero fazer mais uso das pausas do Pomodoro, ontem meu olho e minha vista em si estava muito cansada, acho que por eu ter forçado muito, vamos desacelerar o ritmo.
+
+Não tem nenhuma atividade nova na minha planilha de acompanhamento, vou verificar se tenho alguma atualização de algum município.
+Agora que eu fiz as atualizações das reclamações e requerimentos que fora respondidos eu posso focar na automação da Energisa.
+
+A questão agora é que eu desenvolvi em casa o mecanismo que identifica qual o layout da fatura, dentro dos 5 que eu tenho acesso, vou testar no grande amontoado de faturas que eu tenho. O mecanismo de identificação de layout está dando bastante trabalho, eu to filtrando por características do slide que me são fáceis de identificar, a quantidade de página está sendo interessante, mas a questão de cor está dando trabalho ,são valores bem específicos e podem facilmente dar errado.
+Parece que eu consegui fazer esse mecanismo funcionar, , mas são muitas faturas pra, vou ter que criar um grupo de teste com umas duas de cada layout, em seguida o próximo passo é nomear os arquivos.
+Acabei de encontrar mais um layout do absoluto nada, ele é bem parecido com o 5
+
+2,98
+6,24
+81,14
+8,53
+4,39
+40,11
+29,71
+11,74
+4,39
+53,58
+121,44
+6,03
+0
+0
+82,81
+11,89
+7,54
+55,52
+56,61
+11,49
+66,5
+19,78
+56,73
+12
+0
+0
+83,37
+11,58
+1,05
+56,98
+56,36
+12
+65,55
+20,02
+56,36
+12
+62
+2,84
+60
+14
+3,83
+44,5
+41,6
+14
+13,6
+44,5
+41,6
+14
+10,56
+26,71
+90
+12
+13,8
+95
+35,86
+8
+115,69
+53,56
+50
+9,15
+
+recortes((8.442, 17.678, 229.872, 24.166))
+recortes((12.437, 113.632, 84.168, 33.262))
+recortes((12.437, 151.797, 344.040, 17.083))
+
+recortes((0, 0, 234.600, 33.682))
+recortes((21.361, 157.290, 160.380, 32.550))
+recortes((188.390, 56.037, 160.720, 33.996))
+
+recortes((0, 0, 236.190, 32.810))
+recortes((2.975, 161.430, 159.670, 33.996))
+recortes((185.710, 56.717, 159.670, 33.996))
+
+recortes((175.646, 8.046, 169.980, 39.662))
+recortes((10.850, 126.070, 117.850, 39.662))
+recortes((38.530, 126.070, 117.850, 39.662))
+
+recortes((29.917, 75.660, 254.970, 33.996))
+recortes((39.100, 269.135, 101.600, 22.664))
+recortes((327.740, 151.740, 141.650, 25.922))
+
+Amanhã a analise de QIPx faturas ddeve ser feito, eu acho que vai ser fácil é só bater as uc com a qip
+
+Eu to sendo muito chamado atenção melhor focar amanhã só nessas cidades e já pedir mais coisa

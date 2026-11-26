@@ -1,0 +1,1021 @@
+Registro-2026-03-03
+
+Hoje vou continuar o processo de integração dos 6 scripts que integram o processo de extração de dados das faturas, como da última vez eu vou tentar recomeçar o processo de integração
+
+Eu estou fazendo a integração de 6 scripts em python que funcionam de forma individual para um único script, quero fazer isso por etapas, primeiro vou lhe dar a informação do que eu estou fazendo e pedir para que você mantenha todas suas respostas diretas e serias, não quero opiniões nem sugestões nem perguntas, quero simplesmente o que foi solicitado, se for código me entregue apenas código, se for instruções ou explicações você me entrega apenas instruções e explicações.
+O que eu estou fazendo é um programa capaz de esxtrair as informações de faturas de energia elétrica e criar uma planilha com elas, eu consegui atingir esse objetivo por meio de 6 scripts em python, sendo eles: o Cropper responsável por cortar o PDF em blocos de forma a impedir que as informações fiquem comprometidas ou embaralhadas, o Poppler responsável por converter o PDF em txt estruturado, o Texter responsável por formatar o documento txt para que as informações fiquem organizadas de uma forma padrão, o analiser responsável por criar um documento de texto que compila todas as informações dos documentos de texto de forma a tornar mais fácil comparar cada informação, o tabelizer responsável por gerar um documento xlsx utilizando os documentos e o embunitaiser responsável por formatar a planilha para que ele fique mais agradevel de se trabalha com. 
+Eu quero então elaborar um script que integre todos eles de forma que eu não precise executar cada um individualmente, Eu quero que esse scripte seja chamado de Integrelaiser, além dele fazer a função de integração ele também vai ser responsável pela interação e configuração do processo para o usuário, de forma que seja possível a ele escolher pular algumas etapas, escolher quais documentos usar no processo, ou a quantidade de documentos.
+Para começar eu vou focar na execução apenas do Cropper que é a primeira etapa do processo, então eu quero aqui um montar a base do código Integralaiser, e reformar o código Cropper para que ele consiga ser executado pelo Integralaiser, para que você seja capaz de tal eu vou lhe explicar como o Cropper funciona:
+O Cropper é um código simples, ele utiliza a blibioteca "fitz" para recortar pedaços do PDF que contem informações importantes, assim eu não preciso converter todo o PDF em texto oque poupa o trabalho de lidar com as informações inúteis dele, a forma como ele sabe quais regiões cortar é por meio de variáveis vetores nomeadas com base no tipo de informação que a região que ela delimite carrega, cada vetor possui 4 valores, além disso exitem variáveis vetores responsáveis por armazenar essas mesmas variáveis que carregam a posição de recorte das páginas, exitem mais de uma pois as posições de recorte variam dependendo de que página será trabalhada, então resumindo existem dois tipos de vetores os de posição e os de página. a ultima função importante do Cropper é o salvamento, na etapa de elaboração eu não me preocupei em fazer um sistema de salvamento ou escolha de arquivos, então que euro que você faça um para mim da seguinte maneira: Irão existir duas pastas fixas, uma guardara todas as pastas contendo as faturas originais, o nome dela será Faturas e o caminho dela não vai mudar portanto deve ser uma variável, a outra pasta será responsável por salvar todas as pastas contendo os PDFs croppados ela se chamara Faturas_Cropped, então o código quando iniciado deve listar todas as pastas da pasta de Faturas, pedir para que selecionamos uma, e rodar Cropped nessa pasta, a forma como Cropped deve salvar o nome dos arquivos gerados deve ser "Nome do aqurivo" + "_Cropped", todos esses arquivos devem ser salvos em uma pasta nomeada "Nome da pasta original" + "_Cropped", que será salva na pasta Faturas_Cropped, além disso tudo o Integralaiser deve ter um modo de executar o Cropped a um arquivo individual também, ao invez de executar a todos os aquivos de uma pasta
+
+Prompt Estruturado: Integração de Scripts (Projeto Integralaiser)
+1. Regras de Comportamento (Protocolo de Resposta)
+Tom: Direto e sério.
+
+Restrições: Proibido emitir opiniões, sugestões não solicitadas ou fazer perguntas.
+
+Saída: Se for solicitado código, entregue apenas o código. Se forem instruções, entregue apenas as instruções. Sem introduções ou conclusões corteses.
+
+2. Contexto do Projeto
+Estou integrando 6 scripts Python independentes em um único orquestrador chamado Integrelaiser. O objetivo é extrair dados de faturas de energia e gerar uma planilha .xlsx formatada.
+
+Fluxo atual (6 etapas):
+
+Cropper: Recorta blocos do PDF (via fitz) para evitar embaralhamento de dados.
+
+Poppler: Converte PDF em TXT estruturado.
+
+Texter: Formata o TXT para um padrão organizacional.
+
+Analiser: Compila informações para comparação.
+
+Tabelizer: Gera o arquivo .xlsx.
+
+Embunitaiser: Formata a estética da planilha.
+
+3. Especificações Técnicas: O "Integralaiser"
+O script mestre deve:
+
+Gerenciar a interação e configuração do usuário.
+
+Permitir pular etapas, escolher documentos específicos ou definir a quantidade de documentos.
+
+Variáveis de Caminho: Deve possuir variáveis fixas para as pastas Faturas (originais) e Faturas_Cropped (saída).
+
+4. Tarefa Atual: Reformulação do "Cropper"
+O Cropper utiliza a biblioteca PyMuPDF (fitz) e baseia-se em vetores de posição (4 valores) e vetores de página para delimitar os cortes.
+
+Requisitos de Implementação:
+
+Base do Integrelaiser: Criar a estrutura inicial do script que chama as funções do Cropper.
+
+Sistema de Seleção: O código deve listar as pastas dentro de Faturas, permitir que o usuário selecione uma ou escolha um arquivo individual que pode ou não estar dentro de uma subpasta.
+
+Lógica de Salvamento:
+
+Arquivos gerados: [Nome_Original]_Cropped.pdf.
+
+Pasta de destino: Uma subpasta em Faturas_Cropped nomeada como [Nome_da_Pasta_Original]_Cropped.
+
+Reformulação: Crie a lógica do Cropper (vetores de posição e página) para funcionar dentro desta nova estrutura de automação de diretórios.
+
+
+As faturas podem apresentar modelos diferentes variando com a concessionaria e até mesmo uma mesma concessionaria pode ter modelos diferentes, eu preciso que esse código pergunte qual o modelo das faturas da pasta e seja capaz de fazer os cortes de acordo com a resposta
+
+Dessa formma quero inserir as coordenadas que estou usando para um dos modelos da Enel, a questão aqui é que o documento PDF trabalhado se trata de uma fatura agrupada e sua organização consiste de Capa, Dados agrupados, fatura individual frente, fatura individual verso; sendo que dependendo do documento pode haver uma ou mais faturas individuais, a forma como os recortes são feitos variam  com a página, onde será feito um tipo de corte para os dados agrupados e outro apenas para a frente das faturas individuais, o código como estpa agora é capaz de fazer esse corte condicional?
+
+Quero então que para o template da Enel o programa apague a capa e o verso das faturas individuais, e use as seguintes coordenadas para o resumo  frente das faturas individuais respectivamente:
+
+DADOS_DO_CLIENTE    = (15, 55, 230, 45)
+DATAS               = (250, 55, 155, 45)
+VALORES             = (405, 55, 180, 215)
+GRUPO               = (240, 605, 50, 30)
+
+CLASSIFICACAO_DO_CLIENTE    = (45, 70, 150, 25)
+TIPO_DE_FORNECIMENTO        = (198, 69, 75, 25)
+DADOS_DO_FATURAMENTO        = (43, 310, 303, 235)
+DATAS_DE_LEITURA            = (278, 70, 275, 25)
+UNIDADE_CONSUMIDORA         = (198, 102, 75, 58)
+TOTAL_A_PAGAR               = (45, 164, 229, 25)
+LOCALIZACAO                 = (45, 98, 150, 58)
+TRIBUTOS                    = (350, 309, 95, 100)
+CONSUMO                     = (448, 309, 105, 110)
+VALORES_DO_FATURAMENTO      = (15, 101, 385, 200)
+
+TEMPLATES = {
+    "ENEL_AGRUPADA_SP": {
+        "RESUMO": [
+            get_rect((15, 55, 230, 45)),    # DADOS_DO_CLIENTE
+            get_rect((15, 101, 385, 200)),  # VALORES_DO_FATURAMENTO
+            get_rect((240, 605, 50, 30)),   # GRUPO
+            get_rect((250, 55, 155, 45)),   # DATAS
+            get_rect((405, 55, 180, 215))   # VALORES
+        ],
+        "INDIVIDUAL_FRENTE": [
+            get_rect((45, 70, 150, 25)),    # CLASSIFICACAO_DO_CLIENTE
+            get_rect((198, 69, 75, 25)),    # TIPO_DE_FORNECIMENTO
+            get_rect((278, 70, 275, 25)),   # DATAS_DE_LEITURA
+            get_rect((198, 102, 75, 58)),   # UNIDADE_CONSUMIDORA
+            get_rect((45, 164, 229, 25)),   # TOTAL_A_PAGAR
+            get_rect((45, 98, 150, 58)),    # LOCALIZACAO
+            get_rect((350, 309, 95, 100)),  # TRIBUTOS
+            get_rect((448, 309, 105, 110)), # CONSUMO
+            get_rect((43, 310, 303, 235)),  # DADOS_DO_FATURAMENTO
+            
+        ]
+    }
+}
+
+
+Agora vamos reformular o Poppler.py para que ele possa fazer parte do sistema integrado.
+1. O código tem esse nome em função de um programa externo que ele usa para converter PDF em txt estruturado.
+2. Ele faz isso utilizando a biblioteca subprocess e o comando run, por meio do endereço de onde está salvo o programa
+3. O programa deve perguntar se o usuário quer converter apenas um PDF isolado ou Uma pasta de PDFs
+4. O programa deve pedir para o usuário selecionar uma subpasta da pasta de Faturas_Cropped (caso ele tenha escolhido converter apenas um PDF, ele deve escolher então um dos PDFs da subpasta escolhida.
+5. Os documentos. txt devem ser nomeados de acordo com o nome do PDF de origem, substituindo o "Cropped" no nome deles por "Texter", essa mesma regra de nomeação vale para as subpastas
+6. As Subpastas devem ser salvas em uma pasta fixa nomeada "Faturas_Texter"
+
+Agora vem a parte mais difícil, adicionar o código Texter, ele é grande e complexo isso pois ele vai formatar as informações extraídas dos PDFs então muitas coisas são especificas, porém algumas delas não são, fazendo com que a função funcione da seguinte maneira:
+
+1. ela deve pedir para que o usuário selecione uma das ssubpastas da pasta fixa "Faturas_Poppler"
+2. ela deve perguntar se o usuário gostaria de executar o código para um único documento ou para todos os documentos da subpasta
+3. os documentos gerados devem ser salvos em uma subpasta dentro da pasta fixa "Faturas_Texter"
+4. os documentos e subpastas devem ser nomeados trocando o "Poppler" dos documentos e subpastas originais por "Texter"
+5. o código também deve perguntar qual a formatação a se aplicar no documento, já que dependendo da concesssionaria a formatação vai ser diferente,  a RPimeira vai ser intitulada ENEL, depois a gente põe mais
+
+Eu quero que você elabore um código base que cumpra essas funções, além disso faça com que esse código tenha um espaço para que eu possa colocar as variáveis que ele vai usar (como cabeçalhos), um espaço para onde eu possa colacar as definições de funções, e um espaço para que eu coloque as funções relativas a formatação, no caso eu só tenho uma por enquanto que se chama ENEL e consiste em todas as instruções que o código tem que executar no documento para que ele fique organizado
+
+A próxima etapa é integrar o Analaiser.py, ele pega as informações de vários documentos de texto e compila as informações deles em apenas um. Dessa forma ele tem que cumprir os seguintes objetivos:
+1. Ele deve perguntar qual das subpastas da pasta "Fatura_Texter" ele deve utilizar
+2. Ele deve gerar um documento de texto nessa mesma subpasta
+3. o nome do documento gerado deve ser o nome da subpasta substituindo "Texter" por "Analaiser"
+
+Eu quero que você elabore um código base que cumpra essas funções, além disso faça com que esse código tenha um espaço para que eu possa colocar as variáveis que ele vai usar (como cabeçalhos), um espaço para onde eu possa colacar as definições de funções, e um espaço para que eu coloque as funções relativas a formatação, no caso eu só tenho uma por enquanto que se chama ENEL e consiste em todas as instruções que o código tem que executar no documento para que ele fique organizado
+
+A próxima etapa é mais simples, é a aplicação do Tabelaiser, vamos reescrever ele para fazer o seguinte:
+1. Ele deve pedir para que selecionemos uma subpasta da pasta fixa "Faturas_Texter"
+2. Ele gerar uma planilha em que cada documento de texto deve ser uma aba com o mesmo nome do documento usado para faze-la
+3. a primeira aba deve ser respectiva ao documento gerado pelo Analaiser
+4. A planilha deve ser salva na mesma subpasta como e nomeada com o mesmo nome dela substituído "Texter" por Tabelaiser"
+5. Isso deve ser feito utiliazando a biblioteca Openpylx
+
+---
+
+Registro-2026-03-04
+
+Hoje vamos dar continuidade ao processo de integrar todos os scripts juntos, eu parei ontem no Tabelaizer, eu quero juntar ele como Embunitaizer já que eles são simples e manipulam o mesmo objeto
+
+Eu quero que o código Tabelaiser seja capaz:
+1. distribuir os elementos de cada linha pelas colunas
+2. cada linha do texto é um vetor, e cada elemento do vetor esta separado por tabulações, sendo que qualque conjunto de tabulações continuas deve ser considerado como uma única tabulação 
+3. cada linha do texto continua sendo uma linha na planilha, 
+4. linhas vazias no texto devem ser ignoradas
+
+Além disso eu quero eu o Tabelaiser seja capaz de formatar a tabela, função essa que antes era do Embunitaiser. A formatação aqui trata de deixar todas as células de todas as abas da seguinte maneiras:
+1. Colunas tamanho 20
+2. Quebra de texto automaitca ligada
+3. Fonte Verdana
+4. Tamanho da fonte 8
+5. Centralização horizontal e vertical
+
+Um dos problemas aqui do código ta sendo as etiquetas das tabelas, vou resolver isso depois de dar uma organizada no Texter
+
+---
+
+Registro-2026-03-05
+
+Hoje eu quero finalizar o processo de integração, salve engano falta finalizar o analaiser e o tabelaiser
+eu quero também por uma barra de progresso, por que eu fico sem saber se o programa travou ou estar rodando, já que agora ele está demorando mais pra rodar
+Agora que eu me lembrei, pensei ontem em uma forma bem mais fácil de fazer o analaiser funcionar, veja bem,a forma com que eu faço ele é eu tenho um vetor responsável por ter todos os valores de um mesmo dado, em seguida eu faço ele virar uma coluna, só que isso pede que eu varra cada fatura individual buscando um valor, a ideia que eu tive é fazer um vetor com todas as informações de uma UC e fazer dele uma linha, assim eu preciso fazer a programação voltada para apenas um intervalo, vai ser um pouco mais trabalhoso do que eu pensava
+
+Eu quero reformular o código analaiser, ele está muito lento, a função do código é compliar todas as informações de cada unidade consumidora em um vetor individual. as informações estão em documentos de texto, cada documento podendo ter varias e varias UCs, as informações estão organizadas em blocos nesses documentos de texto, a forma como que eu quero que o código funcione é a seguinte:
+
+1. o código deve perguntar qual subpasta da pasta fixa Faturas_Texter ele deve usar como base de dados
+2. 
+
+67807860391
+Preiso de uma fução que:
+1. receba um variável string
+2. receba um intervalo de index (começo, fim)
+3. receba um termo string
+4. receba uma posição
+ a função deve:
+1. vasculhar nesse intervalo do texto se alguma linha possui termo string indicado
+2. caso não haja nenhuma linha com o termo indicado a função deve retornar um valor zero
+3. caso haja uma linha com esse termo a função deve considerar a linha em que esse termo estar como um vetor separado onde os elementos estão separaos por qualquer quantidade continua de \t e retornar o elemento que estiver na posição que a função recebe
+
+Preciso de uma função que:
+1. pegue um vetor de vetores e transforme ele em uma string
+2. cada vetor dentro do vetor mestre deve ser uma linha
+3. cada elemento deve estar separado por um \t
+4. retorne a string
+
+Consegui fazer o código funcionar para a fatura de Fortaleza que o Anderson mandou, como ele mesmo falou se roda para esse arquivo roda para todos da Enel, a questão só é que demorou um bucadinho e ainda saiu com bugs que eu tenho que corrigir:
+1.o primeiro que eu identifiquei foi o de que em alguns caso o CNPJ não vai para o lugar correto pq o endereço vem com uma linha a mais, então vou ter que corrigir
+2.
+
+---
+
+Registro-2026-03-06
+
+Eu estou com um problema da fatura 2603407 de Caucaia é uma fatura com o valor de 500.000 de reais, e a etiqueta da tabela de tributos dela não esta aparecendo, minha primeira hipótese é que o trecho de texto que eu uso como referência para por a eriqueta da tabela esta ligeiramente diferete, no caso o dessa tablea em especifico tem um espaço a mais, eu fiz uma correção leve para ver se funciona, parece que funcionou
+
+o Segunddo problema agora é que em alguns casos o CNPJ é substituído pelo cepp, isso acontece pois nesses casos o endereço vem com 6 linhas ao invés de cinco
+
+Terceirra coisa que ta me preocupando é quantodade de inconsistências que estão surgindo, consegui corrigir as do CNPJ e a da tabela de tributos, mas agora surgiu uma da tabela de equipamentos que eu nem sei como resolver, e uma que todos os agrupamentos nçao tem os cabeçalhos da fatura em texto rastreável. Bem se eu realmente focar em ter um código 100% funcional e sem falhas eu vou me frustar, mas se eu focar em entregar as planilhas, eu vou ter sucesso, eu já conseguir entregar a de Fortaleza, e acabei de concluir a de Sobral e Caucaia, sendo que eu ainda vou dar uma ajeitada na de Caucaia, ficou faltando só Juazeiro, vamos ver se até hoje eu termino essas
+
+---
+
+Registro-2026-03-09
+
+Nova semana mesmas atividades. Hoje vou continuar fazendo a formatação das faturas de Juazeiro do Norte que tem a particularidade de que o texto de identificação não é rastreável, apenas as informações, o que apesar de ser um inconveniente está longe de ser um problema de verdade. Antes disso eu vou fazer uma revisão em todas as planilhas já concluídas para saber se existe algo a ser corrigido, para fins de entrega, pretendo entregar todas juntas mas caso haja cobrança delas antes eu já vou ter o que entregar com segurança. A situação das planilhas no momento está assim:
+
+SITUAÇÃO DAS PLANILHAS
+
+Fortaleza 	 	ENTREGUE
+Sobral			EM REVISÃO
+Caucaia			EM REVISÃO
+Juazeiro do Norte	PENDENTE
+
+Isso aqui é o que pode ser feito ainda nas planilhas em revisão:
+1. Organizar o cabeçalho (principalmente na parte do histórico de consumo)
+2. Fator multiplicador apresenta alguns dados errados
+3. Energia fornecida tem valores fora de index
+
+Reunião sobre cargo de coordenador:
+entender as funções do cargo
+saber mais sobre reclamações e qips
+
+Pronto o Integralaiser roda agora também para as faturas de Juazeiro do Norte, mas assim como as demais ele ainda tem alguns bugs, eu não quero mal dizer o meu resultado, em parte por que ele foi muito bem e também por que a fonte de dados é muito muito inconstante. Independente disso eu estou feliz com o resultado mas ainda insatisfeito, quero corrigir todos os bugs e tornar a planilha final mais agradável, o que é uma atividade muito condizente com esse momento em que eu vou ter que começar a dar atenção para outras atividades, posso focar incialmente agora só em tornar o código utilizável pelos outros colaboradores e ir atualizando ele mediante notificações de bugs e erros. e dando suporte, fazer um manual.
+
+---
+
+Registro-2026-03-10
+
+Hoje eu tenho dois objetivos principais, disponibilizar o programa de automação para o time e começar a me inteirar dos outros processos da empresa.
+
+Certo eu já descobri um método de como disponibilizar o programa de forma rápida e simples, porém infelizmente o programa ainda não é abrangente o suficiente pra ser disponibilizado, fazer a galera usar ele agora iria dar mais trabalho do que facilitar, no momento ele ainda recebe uma quantidade de formatos de documentos muito pequenos eu tenho que tornar ele mais automático, um exemplo aqui que eu já percebi é que o layout das faturas de alta tensão são diferentes da de baixa, eu vou fazer o seguinte, eu preciso expandir meu inventário, hora de baixar mais faturas. Pensando bem, apesar do programa não rodar tudo, ele roda alguma coisa, e não adianta querer lançar o negócio completo, vou lançar o  Beta com manual e com caixa de reclamação
+
+Vamos elaborar o manual
+
+O Integrlaiser tem como objetivo facilitar a analise de grandes quantidades de faturas por meio da construção de uma planilha que compila todas as informações importantes dela, ele visa facilitar a vida de quem usar ele além de poupar tempo.
+O funcionamento dele está dividido na seguintes etapas:
+1. Croppar o PDF das faturas
+2. Converter os crops em texto
+3. Organizar as informações dos documentos de texto
+4. Criar um documento de texto que junte e organize todas as informações desses documentos de texto
+5. Criar e formatar uma planilha utilizando tudo que foi feito
+
+Essas informações porém são pertinente a quem vai mexer no programa em si, quem vai apenas usar tem que apenas tomar o cuidado de preparar os documentos que vai por ao programa para processar, infelizmente o programa ainda está em sua versão beta, isso quer dizer que ele ainda não é capaz de rodar muitos tipos de fatura além de apresentar bugs e erros (nada que não o torne inutilizável), e exige que as que sejam enviadas tenham um certo nível de organização,
+
+O funcionamento dele funciona com o executável e as pastas de trabalho
+- Executável
+- Faturas
+- Cropper
+- Poppler
+- Texter
+
+o fortamto dos documentos deve ser sermpre faturas agrupadas de baixa tensão gruapada + faturas individuais/filhas)
+
+eu fiz aqui o programa executável e um manual pra ele e agora preciso de uma cobaia pra testar ele, por hora eu vou pausar aqui o trabalho nele vou focar em me situar melhor aqui nos outros elementos do trabalho
+
+
+
+BUG REPORT
+- Caso de dois medidores
+
+---
+
+Registro-2026-03-11
+
+Ontem eu finalizei o Beta do Integralaiser, enviei ele para que o Nikolas pudesse usar e testar, já obtendo resultados positivos, com isso eu vou fazer uma pausa no processo de modificação do programa, reduzindo as atividades relacionadas a ele ao registro de bugs e erros e também em tornar o manual dele mais completo, acho que também é importante eu fazer manual não de uso, mas de funcionamento, pensando em manter o conhecimento desenvolvido preservado, e facilitar a vida de quem for mexer nele o futuro. vou organiza meus arquivos para isso.
+Além dessa parte eu vou focar também em me inteirar dos processos da empresa, conhecer nossos objetos de trabalho e processos, que é algo que eu já tinha começado ontem, porém apenas no final do expediente.
+
+Enquanto eu me familiarizava com o drive da empresa e surgiu um tópico interessante, que são as distribuidoras, algumas fazem parte de grupos,  seria interessante perguntar sobre como é o cenário, listar todas e indicar quais a gente trabalha com, no caso a gente trabalhar com é uma consequência de quais municípios são atendidos por quais distribuidoras
+
+PERGUNTAS
+- Me fale mais sobre as distribuidoras, em especifico as que a gente trabalha, trazer uma lista com todas as distribuidoras que atuam no Brasil e ver se deixei faltar alguma (não precisa responder agora, ainda vou pesquisar sobre) 
+- Na planilha de divisão de municípios do Ceará o como funciona o nível de prioridade
+- Como lidamos com as SAAE (Sistema Autônomo de Água e Esgoto)  
+- Como funciona a lista de extratos e kit prefeito, ela está meio confusa.
+- Explicação sobre a pasta de ajuste, verificação e pendências planilhas CE
+- Não podemos mudar o nome das pastas FDOJ - Ceará e FDOJ - Outros Estado para ficarem conforme as demais: Municípios FDOJ - Ceará e Municípios FDOJ - Outros Estado
+- O que é o escritório de advocacia Abel Cunha
+- Na prática, qual a diferença entre a HLA, INOVVE e GRID (e a FDOJ também)
+
+
+A planilha de acompanhamento de tarefas parece ser algo bem interessante, posso pensar em alguma forma de melhorar ela, a galera parece usar ela bastante e bem
+
+---
+
+Registro-2026-03-12
+
+Hoje eu vou continuar minha familiarização com o Drive e compilando minhas dúvidas e sugestões
+
+TÓPICOS DE CONHECIMENTO
+- Distribuidoras de Energia
+
+SUGESTÕES
+
+PERGUNTAS
+- Qual o e-mail dono da PASTA ENERGIA 1?
+- Na prática qual a diferença entre HLA, Inovve, Grid e FDOJ?
+- Quando conseguimos um município novo qual o critério que decide com qual empresa ele fará contrato?
+- Como lidamos com SAAEs?
+- O que é o escritório de advocacia Abel Cunha?
+- Quais as formas que conseguimos novos municípios?
+- Como funcionam nossos parceiros
+- Sobre os Censos, o que são? Para que usamos? Quem faz/é responsável?
+- Quais e como são feitos os controles? (Por exemplo, de documentos, requerimentos, reclamações, processos)
+- O que seria no caso o controle e a lei de CIP e QIP?
+
+
+
+
+Somos uma empresa (ou empresas) que presta consultoria para municípios, por qual forma conseguimos esses municípios (licitações e parceiros, terceirização)
+
+GLOSSÁRIO
+AES	Água, esgoto e saneamento
+IP 	Iluminação Públicas
+CIP	Custo de iluminação Pública
+QIP	Quadro de Iluminação Pública
+SAAE	Sistema autônomo de água e esgoto
+
+
+Hoje tive uma reunião com o Sr. Junior e alguns colaboradores, mais para visar que eu vou ficar responsável por 3 municípios para começar a pegar o ritmo dos fluxos daqui, em paralelo a isso eu vou começar a fazer com que o Integralaiser passe a aceitar faturas da Energisa. Os meus municípios ainda não foram decidido mas o que está especulado é que serão Bom Jardim - PE, Buriti dos Lopes - PI e Pinhões - SE
+
+
+Segue a versão beta do programa que gera planilhas a partir de faturas.
+
+No momento, ele está configurado para processar apenas faturas da ENEL, mas em breve suas funcionalidades serão expandidas para atender também outras concessionárias.
+
+Junto ao programa, envio um protótipo do manual de uso. Caso tenham dúvidas ou encontrem bugs ou qualquer tipo de mau funcionamento, por favor, encaminhem para mim.
+
+---
+
+Registro-2026-03-13
+
+Depois de uma longa tutoria eu estou sabendo mais sobre os processos da empresa, da pra fazer algumas coisas agora
+
+O trabalho aqui vai ser divido em duas partes, uma pra fazer os programas de automação, e outra pra tomar de conta dos meus municípios, o bom é que em certo ponto essas atividades convergem, já que quando eu tiver fazendo a análise das cidades eu vou desenvolver os programas de automação, por isso é bom eu tentar entender o máximo possível de todos os processos que eu fizer além de faze-los. Dito isso posso voltar a usar meus fones sem medo de perder algo, já que agora o conhecimento que me falta vai ser alcançado com prática.
+
+Minhas cidades serão
+
+Buriti dos Lopes	PI	Equatorial	Inovve
+Bom Jardim		PE	Neoenergia	Inovee
+Pinhões			SE	Energisa	Abel Cunha
+
+De cada uma delas eu vou ter que realizar todos os requerimentos que não foram feitos, e depois gerir os documentos e elaborar reclamações.
+
+Buriti já tem 7 requerimentos, 3 reclamações, faturas de 8 anos
+Bom Jardim tem 7 Requerimeetos, 11 reclamações, faturas de 3 anos
+Pinhão fica faltando requerir o relatório de dívidas, já tem duas reclamações, 
+
+
+REQUERIMENTOS
+01 - Inclusão do E-mail
+02 - Faturamento IP
+03 - Relatório de dívidas
+04 - Levantamento cadastral IP
+05 - Dados CIP
+06 - Histórico de demandas IP estimada
+07 - Indicadores de continuidade (DIC,FIC e DMIC)
+
+08 - Histórico B4A (Apenas para o Ceará)
+09 - Histórico B4B (Apenas para o Ceará)
+
+A minha ideia aqui é a seguinte, vou fazer o requerimento que falta pra Pinhões e ver como está o andamento das reclamações das outras cidades, preciso de acesso ao e-mail onde estarão as possíveis respostas das minhas reclamações
+
+---
+
+Registro-2026-03-16
+
+Resolvendo a questão do meu contrato de estágio, recebi o termo ajustado sexta feira passada. Lembrando que o que u tenho que corrigir é:
+1. Como existe a intermediação do agente de integração (INSTITUTO BRASILEIRO PRÓ EDUCAÇÃO, TRABALHO E DESENVOLVIMENTO), no campo "convênio" você deve inserir o seguinte CNPJ: 43126366000548. E, no local de estágio, o CNPJ ou nome da concedente (46.691.493/0001-54 - HLA SERVIÇOS E SOLUÇÕES LTDA); - RESOLVIDO
+2. Verificamos que o período de vigência (02/03/2026 a 07/07/2026) preenchido no sistema está diferente da informação descrita no documento anexado em PDF (02/03/2026 a 02/09/2026). Realize a unificação das informações; - RESOLVIDO
+3. Verificamos que o documento em PDF não contém a assinatura do estagiário(a). Solicitamos, por gentileza, que realize a correção. - RESOLVIDO
+
+Basicamente eu tenho 4 planilhas com as quais eu vou ter que trabalha diariamente, e só a atividade de encontrar elas já me custou um tempo então eu vou logo criar os atalhos delas. - FEITO
+
+Quanto as cidades que estão em contrato com a INOVVE elas estão com todos os requerimentos feitos.
+
+Uma das coisas que eu quero começar a observar aqui é o processo que eu estou tendo em fazer as coisas para pode tanto fazer com mais eficiência mas também para poder automatizar o que eu puder. Será se da pra automatizar a leitura de e-mails?
+
+A interação começa com um e-mail, nesse caso é a resposta a um requerimento. desse email eu já tiro algumas informações para por na planilha, tem que identificar de que município é, se venho com algum anexo.
+
+Vou fazer uma pausa de ler e-mails e tentar programar um pouco
+
+---
+
+Registro-2026-03-17
+
+Hoje vou dividir meu horário como ontem, vou passar a parte da manhã (até a hora do almoço) fazendo atividades relacionadas aos municípios que eu estou responsável, e o restante do expediente dando seguimento ao Integralaiser.
+
+O processo de fazer as atividades no momento está resumido a atualizar as planilhas de controle, eu ainda estou me acostumando a elas.
+
+Só para fins de registro eu vou anotar aqui em quais teses eu estou mexendo.
+Primeiro e-mail que eu abri foi o do requerimento 7 e eu achei estranho que ele tem o mesmo assunto do requerimento 1 que é inclusão na lista de e-mails, não sei o que houve, mas é algo diferente do comum.
+O único requerimento que eu encontrei foi o 7 que ainda sim está errado pois ele deveria ser o 001, a situação de Pinhão está muito bagunçada, mas nada que não tenha solução
+Apesar da planilha de acomapanhamento ser um ferramenta focada exatamente para ajudar na organização das teses de defesa, ela está sendo mais um trabalho do que um ajuda nesse processo, pois como ela carrega muita informação, e todo o processo dela é manual, fica muito fácil eu esquecer de alguma coisa ou até mesmo errar na hora de atualiza-la, sem contar de que aundo eu quero fazer alguma consulta ela é tão grande que fica desconfortável fazer isso, como eu posso melhorar isso?
+
+Eu acabei de fazer aqui uma coisa que eu deveria ter feito a um tempinho, que é logar a conta o estagiário no OneDrive do computador, com isso eu tenho acesso aos arquivos que eu vou trabalha por meio do explorador de arquivos do Windows, o que de quebra me da a possibilidade de automatizar o que eu quiser, mas aparentemente algumas pastas aparecem como vazias.
+
+Eu to tendo bastante dificuldade com a tabela de histórico do consumo, ela não vem com osa valores faturados nem com o tipo de faturamento, eu to tentando resolver isso, por causa do sono eu não to conseguindo me concentrar muito hoje, mas mesmo assim é uma questão difícil, a parte que eu achei que ia me dar mais trabalho acobou sendo a amis rápida, que é conseguir gerar um vetor com os valores relativos de cada coluna do gráfico, o problema estppa em como integrar essa função nos outros códigos, o que que acontece, eu tenho entre dois processos o recorte do pdf eu vou fazer assim, dois recortes quanto a parte de histórico, um que de para pegar os valores de texto, e outro que abrigue apenas as colunas, já estou prevendo que mais pra frente isso vai dar errado da forma que eu estou fazendo, sim, eu to na etapa do texter, o que ele tem que fazer é ir noo pdf correspondente do document Poppler que ele ta usando de base, e ai ele aplica o código, pra isso eu preciso ´so torcar Poppler por cropper, mas isso fica pra amanhã
+
+---
+
+Registro-2026-03-18
+
+Hoje vai ser legal, apesar da chuva.
+Estou com um ideia de automação para o meu diário de estágio.
+Acho que consigo implementar rapidinho.
+Na verdade seria uma ideia de automação para começo de expediente, eu quero unificar todo o processo inicial de quando eu chego para uma simples ação.
+Não quero fazer isso duplicável, ou em outras palavras, quero que seja algo só meu.
+Eu estou organizando meus dias de trabalho no momento em dar atenção as meus municípios e programar o sistema de automação da empresa.
+A forma como eu começo o dia é simples, ativo meu pomodoro, abro o diário de estágio, e ai dou atenção a outras coisas.
+Quero começar só pela automação da parte de diário de estágio.
+
+"Eu possuo um diário de estágio que todo dia eu faço uma nova entrada e nela eu anoto alguns pensamentos algumas informações importantes, entre outras coisas; é uma ferramenta de trabalho que me ajuda a organizar principalmente os pensamentos, e surpreendentemente eu estou tendo uma frequência incrível nela. Quero tornar ela mais fácil de usar, quero um executável que me poupe do trabalho de criar uma cópia e renomear ela. a forma como eu vou organizar agora vai ser ter uma pasta toda para ele, e subpastas por mês, cada pasta vai ter uma entrada de texto por dia e um compilado geral que junta todas as entradas. Fora das subpastas vai ter um documento geral que compila todas as entradas de todos os meses. o executável deve: criar um novo documento de texto que será a entrada do dia, além disso ele deve atualizar os compilados tanto o mensal como o geral. Cada entrada deve ter um template. Antes disso tudo eu vou precisar de um script que organize os que eu já tenho."
+
+Esse prompt aqui vai ser pra fazer o código que organiza as entradas que eu já tenho.
+"Eu preciso de um código que organize uma serie de documentos de texto que eu uso como diário de estágio. Esse código deve pegar um documento de texto e dividir ele em outros documentos de texto de acordo com a data. ao longo desse documento de texto haverão divisões marcadas por datas da seguinte forma "XX/XX", assim  tudo que estiver entre duas datas corresponde a um dia, e o código deverá fazer um documento para cada dia. a forma como ele deve nomear esse documento é "Registro - {Data}", o Começo do conteúdo de cada documento deve ser iniciado da mesma maneira com a adesão do dia da semana correspondente."
+
+Vamos melhorar esse prompt:
+"Eu preciso de um código que seja capaz de executar o seguinte:
+1. Receber um documento de texto no endereço: "C:\Users\Usuário 1\Documents\Arthur Castro\Diário de Estágio\DIário.txt"
+2. Dividir o texto desse documento usando o marcador "XXXYYY " como delimitador de inicio e fim.
+3. Criar um novo documento de texto usando cada divisão feita.
+4. Nomear cada arquivo criado usando a data que aparece logo após o Marcador "XXXYYY ", da seguinte forma: "Registro-{ano}/{mes}/{dia}
+5. Fazer com que antes do conteúdo de cada documento o nome dele apareça
+6. Salva todos os documento na pasta de endereço: "C:\Users\Usuário 1\Documents\Arthur Castro\Diário"
+
+Agora os registros estão organizados, o que me falta é pensar como vai ser a dinâmica da automação.
+1. Criação de registro diário rápida
+2. Atualização e criação dos compilados de Registro
+
+Prompt para o que cria o registro do dia:
+"Preciso de um código capaz de executar o seguinte:
+1. Criar um documento de texto e nomeá-lo da seguinte maneira: Registro-{ano}-{mês)-{dia}
+2. O conteúdo do documento deve ser o mesmo do nome dele
+3. o Documento deve ser criado em uma pasta de acordo com a sua data: Pasta principal (onde está o código) > pasta ano (XXXX) > pasta mês ({XX}-{mes})
+4. o endereço da pasta principal é: "C:\Users\Usuário 1\Documents\Arthur Castro\Diário"
+5. Caso não exista a pasta de mês ou de ano referente a data de criação do documento o código deve criar a mesma seguindo o padrão do item 3
+6. Ao finalizar a criação do documento o código deve abrir o mesmo no bloco de notas do Windows para que o usuário possa começar a fazer os registros imediatamente."
+
+Prompt para fazer com que o código anterior também atualize os compilados
+"Eu preciso que o código anterior também seja capaz de executar o seguinte:
+1. Criar ou atualizar, em caso de já existirem, documentos de texto que sejam uma combinação de todos os documentos de texto de cada pasta tanto de mês quanto de ano.
+2. Salve os documentos compilados em suas respectivas pastas. 
+3. Nomeie os documentos da seguinte maneira: "Compilado-{ano}/{mes}" ou "Compilado{ano}", a depender se o compilado será de mês ou de ano.
+4. Ignorar os arquivos de compilados na hora de atualizar, já que a ideia é combinar todos os registros de um mês/ano."
+
+Correção:
+Faça a seguinte correção: o código deve criar um compilado para cada mês em cada pasta de mês de cada ano, assim como criar um compilado de cada ano em cada pasta de ano. cada compilado de mês corresponde a juntar todos os registros do mês, e cada compilado de ano corresponde a juntar todos os compilados de mês
+
+Gerar executável:
+"Preciso agora gerar um executável desse script para tornar mais fácil e prático a sua utilização"
+
+Pronto agora eu consegui finalizar a  automação de diário de estágio.
+
+====================================================================================================
+
+Atualizando planilhas de acompanhamento e afins
+
+Como eu gastei mais tempo do que eu esperava nisso eu vou deixar o resto do dia pra ficar tomando de conta dos meu municípios.
+Antes de começar isso porém, vou pensar aqui no que fazer antes de fazer para ver se há alguma coisa que eu possa fazer pra melhorar
+A melhor palavra aqui seria monitorar, a situação dos municípios eu tenho que ir nas planilhas de cada uma, no caso são duas já que dois municípios estão sobre a tutela da Inovve e outro restante está sob a tutela da Abel Gomes, então eu já tenho a primeira coisa a ser feita.
+Lembrei aqui que eu não preciso mais acessar as planilhas pelo navegador agora que eu entrei com a conta de estagiário no OneDrive, então eu posso criar atalhos para essas planilhas, na minha pasta pessoal, e também por a planilha de acompanhamento de tarefas.
+O que eu faço em seguida logo após abrir as planilhas é ver como está a situação das reclamações e requerimentos, porém eu tenho que ter a noção que isso não é um atividade que eu vou ter costumeiramente, é mais algo que eu estou fazendo agora pois eu ainda não sei como estão elas de cor, a atividade que eu mais vou fazer nessas planilhas não é consulta, é registro.
+Cada município vai ter teses que podem ou não estar em andamento, o ideal aqui seria a planilha estar 100% atualizada e eu apenas escolher qual tese ainda em andamento dar progresso, afinal, querermos que todas estejam atualizadas. Dito isso meu foco tem que ser agora, de atualizar as planilhas em relação as cidades, pois assim que eu terminar isso, todo o trabalho referente a elas vai ser a dar progressos as teses.
+Vou fazer aqui meu parecer sobre a situação de cada município.
+
+Pinhão - SE - Abel Cunha - Energisa
+
+vamos ver como está a situação de Pinhão frente a esse requerimentos:
+A data de protocolo é do dia 30 de Março do ano passado, apesar disso não possui nenhum numero de protocolo, na verdade nenhum dos requerimentos (e todos possuem a mesma data de protocolo), não possuem numero de protocolo, e ainda por cima alguns tem uma data de retorno de só 7 dias de diferença.
+Seguindo isso vamos para o segundo nível, já que todos os requerimentos ficaram sem resposta pelo atendimento da concessionária.
+Só o Requerimento 001 não foi pra ouvidoria da concessionaria o que quer dizer que ele foi deferido no primeiro nível, dessa forma deve ter alguma resposta que confirme isso no e-mail.
+O restante parece ter sido respondido pela ouvidoria da concessionária, com atenção ao 003 que foi respondido parcialmente, mas sem encaminhamento para o nível 3.
+Pelo que eu entendi a situação dos requerimentos é:
+
+001 - Respondido no 1° nível
+002 - Respondido no 2° nível
+003 - Respondido (parcialmente) no 2° nível
+004 - Respondido no 2° nível
+005 - Respondido no 2° nível
+006 - Respondido no 2° nível
+007 - Respondido no 2° nível
+
+Acho estranho que na planilha a tese do requerimento 007 é igual a do 001, eu quero crer que foi simplesmente esquecimento de mudar, mas para ter certeza eu tenho que verificar se houve realmente resposta, até o momento eu estava conferindo as resposta apenas no e-mail, porém como alguma vieram do nível 2, eu vou ter que ver como eu consigo ver as respostas do nível 2.
+
+Ao olhar aqui os e-mails, eu vi que realmente o requerimento 007 é o de inclusão na lista de e-mails, o que faz pensar se o 001 também foi enviado da mesma maneira e se o requerimento de indicadores de continuidade foi feito.
+Outra coisa estranha é que o documento de requerimento que está anexado ao e-mail não é o mesmo que está no drive, e não há um requerimento 007 no drive, outra coisa, quem fez esse requerimento foi o João, 4 meses depois dos demais, minha teoria é que esse município foi meio deixado de lado após ficarmos sem respostas, e só foi dado atenção 4 meses depois, enfim, diante disso tudo o que eu posso tirar de fatos.
+
+- Parar de correlacionar números definidos para os tipos de requerimento, dito isso eu vou corrigir a lista que eu fiz deles
+- O requerimento de Inclusão do E-mail foi feito.
+
+Esclarecimento do João
+- Os requerimentos do 001 o 006 foram feitos quando ainda não havia a divisão de e-mails então provavelmente eles foram feitos no outro e-mail. o que explica o fato de eu não achar nada sobre o município no e-mail.
+- Eu estava errado, nos temos 9 requerimentos
+- Utilizar a nomenclatura PETIÇÂO no lugar de REQUERIMENTO quando fazer em nome da Abel
+
+Checklist Monitoramento:
+1. Abrir Planilhas de acompanhamento de teses. - Criar atalhos
+
+LISTA DE REQUERIMENTOS
+-Inclusão na lista de e-mails
+-Solicitação de histórico B4A
+-Solicitação de QIP
+-Levantamento cadastrão IP
+-Dados CIP
+-Relatório de dívidas
+-Indicadores de continuidade
+-Taxa de CIP
+-Relatório de TOI's pagos
+
+Consegui com o João os modelos de requerimento para municípios da Inovve e os modelos de petição para o Abel Cunha, e agora que eu descobri que os 6 primeiros requerimentos foram feitos no e-mail antigo eu fico mais situado.
+Criei uma pasta para a petição 007 que não tinha sido feito ainda, já com a resposta do E-mail.
+Identifiquei aqui minha maior fraqueza, leitura de e-mail. É algo que deveria ser simples mas é muito desgastante, principalmente na posição que eu estou.
+
+Por hora eu estou cansado de mexer nos documentos dos municípios então vou focar agora nos códigos das automações, ontem eu me embananei muito na questão da tabela de histórico do consumo, então vamos pelo menos limpar a bagunça que eu fiz.
+
+Ontem enquanto eu fazia a formatação da fatura eu deixei programação da tabela de tributos, ela ficou bonitinha conforme o formato dos texters da ENEL, eu estou indo pra de histórico de faturamento, e ela tem um problema, ela da apenas os meses e os dias de faturamento, ela não da o faturamento dos meses, nem sequer o tipo de faturamento. essa parte eu vou ter que adicionar depois, a questão é que por um lado, se eu voou ter que adicionar depois de qualquer maneira eu posso simplesmente formatar a tabela do jeito que ela está e adicionar depois os dados, porém já fica a dúvida de como eu vou conseguir eles, o faturado em si eu já tenho uma ideia, que é calcular os tamanhos das colunas, e fazer uma proporção igualando o valor da primeira com o valor que estiver informado na fatura, já o tipo de faturamento eu só consigo saber com certeza o do mês atual, vou me preocupar em conseguir pelo menos isso, mas quando eu por faturas de meses diferentes na planilha analaiser, posso listar elas em ordem cronológica e completar o restante dos dados.
+
+Consegui fazer a formatação da tabela de histórico de consumo, e acabei descobrindo que ela tem si os valores faturados, fica só faltando descobri o tipo de faturamento
+
+---
+
+Registro-2026-03-20
+
+Ontem foi feriado de São José, padroeiro do Ceará, por isso não teve registro.
+Vou manter a organização diária hoje focando nos municípios até a hora do almoço e no programa de automação logo após.
+Eu ainda estou com dúvidas quanto ao preenchimento da planilha de acompanhamento de tarefas da Larissa, vou fazer meus registros aqui, quando estiver faltando uns 10 minutos para o almoço eu colo do lado dela para bater essas informações e tirar umas dúvidas, quero não ter que ficar questionando mais sobre essa planilha.
+
+# ATUALIZAR PLANILHA - PINHÕES - ABEL CUNHA - 8:10
+
+O trabalho aqui é eu saber como está a situação das teses desse município, o problema é que isso deveria ser fácil já que a planilha de acompanhamento de teses serve exatamente para isso, mas é claro, nem ela, nem a pasta do munícipio estão atualizadas, então é isso que eu estou fazendo.
+No último dia de trabalho eu já descobri que do requerimento 006 para trás toda comunicação foi feita por meio do e-mail da assessoria, por isso eu não estava encontrando nada no e-mail dedicado aos clientes da Abel Cunha.
+O que eu estou fazendo aqui para confirmar a situação de todas as petições é criar a pasta de resposta em todas (que tiveram respostas) infelizmente eu ainda não tenho o discernimento de dizer quando um requerimento foi ou não respondido de forma satisfatória, é algo que eu vou ter que pegar com o tempo.
+Outra coisa que eu fiz foi atualizar nas pastas do drive os modelos de requerimentos e petições, providenciados pelo João.
+O sistema de resposta da Energisa apresentou algum tipo de erro que torna as respostas ilegíveis ao ponto de não retornarem nem sequer o protocolo, isso explica a falta desse dado na planilha.
+A atitude que eu tomei aqui foi baixar todos os e-mails de comunicação entre a concessionária e nós referente aos requerimentos, um estalo que eu tive foi o de passar a fazer análise deles por meio do PDF dos e-mails, além disso eu também baixei todo anexo de resposta, isso deve facilitar na hora de eu analisar a linha do tempo de cada requerimento, pois da forma como eu estava fazendo estava bem trabalhoso e confuso.
+
+PETIÇÕES
+001 Adesão a lista de e-mails: Ela aparentemente ficou sem ser resolvida, mas como houve a mudança no sistema de e-mails, não é um problema atual.
+002 Faturamento IP: Foi respondido pela ouvidoria
+003 Levantamento Cadastral IP: Foi respondido pela ouvidoria mas aparentemente parcial pelo que informa a planilha, tenho que investigar o por que.
+004 Dados da CIP: Foi respondido pela ouvidoria, a cidade até o momento não tinha nenhum contrato de arrecadação com a concessionária.
+005 Informações DIC, FIC, DMIC: Respondido pela ouvidoria
+006 Demanda IP: Respondido junto com a 003
+007 Adesão na lista de e-mails: Respondida pelo atendimento
+
+Com isso a gente tem os documentos das pastas de requerimentos atualizados, menos o da 006 que está dividido com o da 003, A partir daqui a análise passa a ser das reclamações que foram feitas toda comunicação no e-mail dedicado.
+
+RECLAMAÇÕES
+01 Enquadramento AES - Cobrança indevida - Concluída
+02 Enquadramento AES - Cobrança indevida já corrigido - Passar para a próxima instância
+
+Com isso eu terminei de atualizar as teses de Pinhão, ficando como única pendência passar a reclamação 002 para a próxima instância, o restante vai vir depois que eu analisar o conteúdo enviado.
+
+# ATUALIZAR PLANILHA - BURITI DOS LOPES - INOVVE - 10:05
+
+Nesse caso aqui eu baixei logo todos os e-mails e arquivos anexados que eu tinha referentes ao município, a partir daqui é só atualizar a planilha.
+
+Agora as teses de Buriti dos Lopes estão atualizadas, ficando pendente passar para a próxima instância o requerimento 005, por falta de resposta, e contestar as reclamações 01 e 02.
+
+# INTEGRALAISER - 11:35
+
+Da última vez que eu estava mexendo no código eu estava formatando as tabelas.
+A tabela com a descrição do faturamento está me dando trabalho, mas isso já era de se esperar, estou achando que a minha função de formatação não vai funcionara pra ela, por que a forma que ela funciona depende muito da quantidade de itens e da formatação que a tabela já vem, mas eu to pensando aqui em uma nova função
+
+
+DÚVIDAS
+- Na data de protocolo a gente coloca a data de solicitação ou que recebemos?
+
+
+
+
+---
+
+Registro-2026-03-23
+
+Hoje ficou de eu finalizar a atualização das teses de Bom Jardim, o último município que restou, quando eu terminar essa etapa a próxima vai ser da andamento nas teses.
+
+# ATUALIZAÇÃO DAS TESES DE BOM JARDIM - 8:06
+
+Eu estou seguindo o fluxo que ficou melhor, baixar todos os e-mails e depois ir lendo cada um separado por tese
+Pronto, finalizei a atualização das teses que já estavam em andamento, agora eu tenho uma noção do que tem que ser continuado e uma noção do que estar por fazer, bem minhas atividades aqui podem ser divididas em dar seguimento as teses atuais ou fazer novas teses. Mas e vou deixar isso pra outro dia, vou focar no Integraliaser
+
+# INTEGRALAISER - 10:05
+
+O objetivo é fazer um documento com a mesma formatação que eu já obtive no padrão Enel, ele está dividido em:
+
+CAPA
+ DADOS DO CLIENTE
+
+FATURA AGRUPADA
+ TABELA DA FATURA AGRUPADA
+
+FATURA INDIVIDUAL 1
+ IDENTIFICAÇÃO	
+ DATAS E VALORES
+ CLIENTE E ENDEREÇO
+ TABELA DE TRIBUTOS			FEITO
+ TABELA HISTÓRICO DE CONSUMO		FEITO
+ TABELA DE DESCRIÇÃO DO FATURAMENTO	
+ TABELA DE EQUIPAMENTO DE MEDIÇÃO
+
+Hoje eu quase não escrevi nada por que não teve nenhum processo novo ou nenhum pensamento que precisasse de registro ou organização, tirando o fato de eu me reunir com a dona Ana e o sr. Junior pra ver se eu possa fazer esse programa por fora.
+
+
+
+---
+
+Registro-2026-03-24
+
+Hoje a parte do dia que eu dedico a cuidar das pendências dos municípios vai ser realmente dedicada a cuidar das pendências e não me atualizar delas, a meta hoje é deixar todas elas sem pendências.
+
+Vamos listar aqui quais as pendências:
+
+Bom Jardim
+
+# REQ 007 - Solicitação de informação de indicadores de qualidade (DIC, FIC e DMIC)
+	Situação: A resposta da concessionária é que a conta contrato da IP estimada da prefeitura está suspensa desde 2022.
+	O que fazer: (Contestar exigindo os dados de antes de 2022, já que pedimos os dados do período dos últimos 107 meses)
+# REC 004 - Enquadramento IP
+	Situação: Indeferido com a justificativa de que as cargas não são exclusivamente de iluminação
+	O que fazer: (Contestar exigindo a descrição das cargas)
+# REC 005 - Enquadramento IP
+	Situação: A concessionária respondeu que a unidade consumidora não está com fornecimento ativo
+	O que fazer: (Exigir os dados históricos, quando ela deixou de ter fornecimento ativo)
+	Verificar o consumo e ver se vale a pena
+# REC 006 - Enquadramento IP
+	Situação: Indeferido com a justificativa de que as cargas não são exclusivamente de iluminação
+	O que fazer: (Contestar exigindo a descrição das cargas)
+# REC 007 - Enquadramento IP
+	Situação: Indeferido com a justificativa de que as cargas não são exclusivamente de iluminação
+	O que fazer: (Contestar exigindo a descrição das cargas)
+# REC 008, 009, 010 e 011
+	Situação: Sem resposta e com prazo de espera ultrapassado
+	O que fazer: (Passar para a ouvidoria)
+
+Buriti dos Lopes
+
+# REQ 005 - Relatório de divídas
+	Situação: Sem resposta
+	O que fazer: (Passar pra próxima instância)
+REC 001 - Enquadramento IP
+	Situação: Foi indeferido dizendo que há cargas não exclusivamente de iluminação conectadasa UC, porém as comprovações não foram anexadas
+	O que fazer: (Cobrar as Provas)
+REC 002 - Enquadramento IP
+	O que fazer: Solicitar memorial de calculo, e oficio do fim das tomadas
+
+
+Pinhão
+
+REC 002 - Passar para a próxima instância
+
+
+Analise de fatura
+1. Consumo atípico - quando no histórico de consumo um valor destoa muito dos demais, isso pode ser erro da concessionária - Identificar picos no histórico de consumo
+2. Faturamento por média - Identificar quando houver mais de 3 faturamentos por média seguidos
+3. Enquadramento - analisar qual o destino e função da uc e verificar se ela pode ser enquadrada como IP ou SAE
+4. IR - a partir de março de 2022 todas as faturas devemm apresentar esse desconto
+
+Vamos pensar aqui.
+Preciso analisar um monte de faturas, vou focar logo em verificar o IR, já que ele é uma atividade isolada na palnilha de acompanhamento de tarefas, e depois que ele é simples, 
+Eu tenho que pegar a fatura individual e na tabela de descrição do faturamento eu tenho que verificar se o IR está presente
+Nas da Neoenergia que é a concessionaria de Bom Jardim, que estamos resposnavei agora, fica fácil, as fauras tem 3 tipos de páigna, agrupada, individual frente e verso
+
+2022 15 tem IP estimada
+
+
+
+
+
+
+---
+
+Registro-2026-03-26
+
+Contador de garrafas d'água: 3
+
+Hoje eu tenho que finalizar a analise das faturas de Bom Jardim de 2022 até 2024, já fiz a verificação do IR.
+Por meio da análise de faturas a gente pode fazer as seguintes reclamações:
+1. Consumo atípico
+	Quando o consumo de um mês destoa muito dos demais, podendo ser um erro de medição da concessionária.
+2. Faturamento por média
+	Por lei não pode haver mais do que 3 faturamentos por média seguidos.
+3. Enquadramento IP
+	Quando uma UC puder ser enquadrada em IP ou SAE, mas estiver enquadrada em outra categoria como Poder ou Serviço Público.
+
+A meta aqui vai ser fazer logo a analise e depois pedir para o João explicar como é feita as reclamações
+
+1. CONSUMO ATÍPICO
+	As faturas da Neoenergia tem na área de histórico de faturamento os valores faturados, o que pode ser feito aqui é pegar todos o valores de uma UC, já que cada fatura me da 13 valores e a fatura seguinte só adiciona mais um então eu vou ter a quantidade de faturas de uma UC mais 12 valores no histórico, então para eu trabalhar a analise eu preciso de um vetor com todos os valores de faturamento, além disso eu vou fazer esse vetor em tupla, pra salvar também os meses referentes aos valores, por precaução.
+
+Uma coisa que eu preciso fazer antes disso é um mecanismo que identifica o padrão antigo do padrão novo das faturas. FEITO
+
+Novamente pensando no resultado final, vamos ter para cada UC um vetor contendo o histórico de faturamento, e outro contendo os meses respectivos de cada faturamento, como isso vai ser feito para cada UC, no final vamos ter uma matriz, mas isso só para guardar as informações, elas serão trabalhadas como vetores mesmo.
+
+UC: [X,Y,...Z],[XX/XX,YY/YY,...ZZ/ZZ]
+
+Dimensões do PDF pela biblioteca Fitz
+Altura = 842
+Largura = 595
+Dimensões de um PDF (mm)
+Altura = 29,7
+Largura = 21
+Razão de conversão = 2,833
+
+LAYOUT NOVO
+Dimensões do bloco de histórico do consumo (mm)
+Altura = 52,96 - 150
+Largura = 44,96 - 127,38
+Distância horizontal = 160,07 - 453
+Distância Vertical = 106,83 - 300
+453,300,127,150
+Dimensões do bloco de Código da instalação (mm)
+Altura 			= 18,97	- 54
+Largura 		= 27,94	- 79
+Distância horizontal 	= 75,01	- 212 
+Distância Vertical 	= 26,92	- 76
+212,76,79,54
+
+LAYOUT ANTIGO
+Dimensões do bloco de histórico do consumo (mm)
+Altura 			= 52,87 	- 150
+Largura 		= 35,94		- 100
+Distância horizontal 	= 153,87	- 436
+Distância Vertical 	= 134,39	- 381
+436,381,100,150
+
+Dimensões do Conta Contrato
+Altura 			= 27,98		- 79
+Largura 		= 27,94		- 79
+Distância horizontal 	= 161,89	- 459
+Distância Vertical 	= 33,87		- 96
+459,96,79,79
+
+Demorou mais do que esperado por que eu tive trabalho no mecanismo de reconhecimento de tipo de layout, mas eu extrai a exatamente os dados que eu preciso pra essa analise.
+Esse problema de organizar as informações dessa maneira parece ser mais complicado do que eu esperava.
+Vamos apelar para um prompt:
+
+Eu tenho um vetor de vetores em python, que possuem a seguinte organização:
+[identificação,mês/ano,valor,mês/ano,valor,mês/ano,valor,mês/ano,valor,...]
+
+- a identificação é numérica
+- o mês/ano é escrito junto com a abreviação do mês e usando apenas os últimos dois dígitos do ano (AGO22, SET22, OUT22, NOV22, DEZ22, JAN23...)
+- mês/ano e valor são correlacionados, ou seja o valor do mês/ano
+
+Eu quero:
+- criar um vetor único para todas as identificações
+- cada vetor único deve compilar todos os dados de mês/ano e valor, mantendo a correlação de um com o outro
+- as duplas de mês/ano e valor devem estar listadas nesses vetore por ordem cronológica
+- o primeiro elemento do vetor unificado deve ser a identificação dos vetores
+
+Essa UC ta me dando trabalho : 420111
+
+Formatando: Bom Jardim 2022 8_Poppler.txt...
+AQUI
+Formatando: Bom Jardim 2022 9_Poppler.txt...
+AQUI
+Formatando: Bom Jardim 2022 5_Poppler.txt...
+AQUI
+Formatando: Bom Jardim 2022 4_Poppler.txt...
+AQUI
+Formatando: Bom Jardim 2022 3_Poppler.txt...
+AQUI
+Formatando: Bom Jardim 2022 2_Poppler.txt...
+AQUI
+Formatando: Bom Jardim 2022 10_Poppler.txt...
+AQUI
+Formatando: Bom Jardim 2022 11_Poppler.txt...
+AQUI
+Formatando: Bom Jardim 2022 12_Poppler.txt...
+AQUI
+Formatando: Bom Jardim 2022 13_Poppler.txt...
+AQUI
+
+Rapaz eu não queria admitir, mas hoje eu levei peia, eu apanhei bonito pra essa automação, bom, pelo menos eu já tenho bastante coisa feita, e essas coisas demoram mesmo, o bomé que quando eu terminar vai tudo ter sido feito de uma vez. 
+
+---
+
+Registro-2026-03-27
+Hoje eu termino essas analises, se bem que agora que eu parei pra pensar são 3 analises e eu não terminei nenhuma, mas vai dar certo, vamos continuar de onde paramos ontem. analise de consumos atípico, eu preciso saber quais faturas de qual mês possuem o consumo "fora da curva", ainda não defini o que vai ser esse fora da curva.
+Pronto, consegui organizar os veotres um para cada UC, agora eu tenho que pensar qual a melhor maneira de entregar o resultado que eu quero.
+Eu tenho 164 UCs
+cada uma vai ter uma média de consumo considerando todos os meses, o ideal é usar essa média como 
+
+Prompt para análise:
+Eu quero fazer uma analsie desse vetor, que consiste em:
+- calcular a média dos valores de cada mês,
+- comparar cada valor com a média
+- identificar se algum valor do vetor ultrapassa a média, e se o valor de ultrapassagem é maior que 1000
+
+Vamos lá, obtive um bom resultado agora, consegui pelo menos um bom valor para reclamar, o problema é que eu fiz essa análise da forma que eu não queria fazer, dedicada exclusivamente e de forma improvisada fora do fluxo, tanto é que eu fiz tudo dentro do código do Texter porém com o resultado final é exatamente o que eu quero que tenha na tabela do analaiser, então meio que eu fiz a evolução dele já, só falta organizar e aplicar a ele.
+
+Pronto a partir daqui eu consegui fazer toda a analise de consumo atípico de 3 anos pra esse município, e ficou assim
+
+UC	Mês/Ano	Valor	Próximo	Média		
+406991 	SET24	7571	4184	514
+414355	OUT24	30336	11885	9709,74
+419023	JUN22	5205	3067	1660,22
+
+O próximo é o por média, e felizmente os dados que eu coletei já me servem.
+Infelizmente em 3 anos eu só encontrei 5 valores de faturamento por média.
+
+Vamos para a última analise que é enquadramento.
+
+Vamos para as coordenadas
+Novo
+dist horz	5	14,165
+dist vert	24,98	70,76834
+larg		68,96	195,36368
+altu		23,03	65,24399
+
+Velho
+
+
+Custo de disponibilidade
+
+Só pra Ip em geral
+tá dividid em categorias (mono bi e tri)
+Quando a Ip consome menos que o mínimo mensalmente,
+se uma ip consome 15 , ela vai pagar 30 9que nesse exemplo é o minimop)
+mas isso não deve acontecer pra IP, ela deve pagar só os 15
+
+
+---
+
+Registro-2026-03-30
+
+Hoje vou terminar a analise das faturas de Bom Jardim dos anos de 2022 até 2024
+
+Por enquanto esse é o resultado das analises
+
+- Consumo Atípico
+UC	Mês/Ano	Valor	Próximo	Média		
+406991 	SET24	7571	4184	514
+414355	OUT24	30336	11885	9709,74
+419023	JUN22	5205	3067	1660,22
+- Faturamento por média
+Nada encontrado
+
+Ficou faltando fazer a analise de enquadramento, ela consiste em ver quais UCs podem ser enquadradas em IP ou SAE, para fazer essa analise eu vou precisar comparar duas coisas, o enquadramento da UC e o destinatário/cliente.
+
+Vou por aqui uma ideia de análise que eu tive que é a de organizar os documentos de fatura antes do processamento para facilitar a consulta deles, para o caso da Neoenergia a questão aqui é saber quais UCs estão em cada documento e de qual mês é a fatura, isso fica melhor de ser visualizado em uma tabela por que os filtros são mais práticos. Isso fica para depois da análise.
+
+- ENQUADRAMENTO IP OU SAE
+Primeira coisa que vamos fazer aqui é atualizar o Cropper para que ele possa nos dar apenas as informações de cliente e enquadramento.
+Já tenho os dados necessários para a análise a questão agora é como filtrar eles, existem apenas duas informações que eu vou precisar, os dados do cliente e o enquadramento, o enquadramento é o mais fácil, a questão vai ser os dados do cliente pois eles variam de tamanho, felizmente eu tenho como medir o tamanho deles, acho que assim eu posso facilitar.
+a ideia aqui é criar um vetor contendo a unidade consumidora, o enquadramento dela, e as informações dela, as duas primeiras partes eu consigo sem problemas, o que eu não tenho em mente no momento é como formatar as informações, começando pelo cliente (ignorando o endereço), fica um pouco mais fácil já que ele vria entre 3 e 4 linhas apenas
+Prontinho, e num passe de tecnologia, eu tenho analisado todas as faturas em busca de UCs que se enquandram em IP mas estão
+
+DIMENSÕES - LAYOUT NOVO
+1. Enquadramento
+Dist. Horiz.	5	14
+Dist. Verti.	54,76	155
+Largura		68,96	195
+Altura		6,94	20
+14,155,195,20
+
+2. Dados do Cliente
+Dist. Horiz.	5	14
+Dist. Verti.	24,79	70
+Largura		70,02	198
+Altura		23,03	65
+14,70,198,65
+
+DIMENSÕES - LAYOUT ANTIGO
+1. Enquadramento
+Dist. Horiz.	79,82	226
+Dist. Verti.	62,99	178
+Largura		109,94	311
+Altura		9,99	28
+226,178,311,28
+
+2. Dados do Cliente
+Dist. Horiz.	4	11
+Dist. Verti.	33,99	96
+Largura		73,96	209
+Altura		18,97	54
+11,96,209,54
+
+3. Endereço da Unidade Consumidora
+Dist. Horiz.	4	11
+Dist. Verti.	54,40	154
+Largura		74,21	210
+Altura		18,37	52
+11,154,210,52
+
+DIC sobre 2, é pras IP estimadas pra ser descontado de toas as faturas
+
+Ficou faltando aqui fazer a analise das faturas promissoras para serem feitas reclamação de enquadramento IP, para isso eu tenho que ver a fatura mais recente delas e averiguar se elas continuam com enquadramento errado.
+
+6400598	Reclamável
+415517	Reclamável
+409169	Reclamável
+414285	Reclamável
+426461	Reclamável
+419575	Reclamável
+4166456	Descontinuada
+5486877	Reclamável
+406875	Reclamável
+7004673	Reclamável
+
+Me foi passado a tarefa de fazer a analise das faturas de Bom Jardim de 2022 até 2024 junto com as reclamações
+
+
+
+Finalizei o processo de analise, agora eu vou compilar tudo bonitinho e passar para a próxima etapa que é fazer as reclamações
+
+RESULTADO - ANALISE DE FARTURA 
+1. CONSUMO ATÍPICO
+UC	Mês/Ano	Valor	Próximo	Média		
+406991 	SET24	7571	4184	514
+414355	OUT24	30336	11885	9709,74
+419023	JUN22	5205	3067	1660,22
+
+2. FATURAMENTO POR MÉDIA
+Nenhuma irregularidade
+
+3. ENQUADRAMENTO IP
+As seguintes unidades consumidoras estão enquadradas como B3, mas podem ser candidatas a BA4
+
+6400598	Reclamável
+415517	Reclamável
+409169	Reclamável
+414285	Reclamável
+426461	Reclamável
+419575	Reclamável
+4166456	Descontinuada
+5486877	Reclamável
+406875	Reclamável
+7004673	Reclamável
+
+
+
+
+
+
+
+
+
+
+
+
+---
+
+Registro-2026-03-31
+
+15 minutos de atraso
+
+Hoje eu vou fazer as reclamações de Bom Jardim e já enviar se possível, eu não quero ficar chamando o João pra me fazer o tutorial completo, então vou pegar reclamações já feitas e só adaptar.
+
+As primeiras reclamações vão ser de consumos atípico
+
+Reclamações de consumo atípico já deferidas:
+REC14 - Barreiras/BA
+REC19 - Antônio Martins/RN
+
+O município de Bom Jardim já possuía reclamações de enquadramento tarifário IP, a maioria das UCs que eu tinha apontado como canditada a ser reclamada já haviam sido reclamadas, felizmente ainda sobraram 3 para serem feitas. Isso também ajuda sendo que eu posso usar o modelo já feito.
+
+Já da pra começar no processo de automação de elaborar requerimentos e reclamações. Antes de executar, vamos pensar antes.
+primeiro, o que começa uma reclamação é uma irregularidade que de pra gente fazer uma reclamação, ou seja a gente começa com uma analise de um município, vendo as faturas de cada UC, e fazendo analises, no caso eu fiz umas analises, não todas, e compilei as ucs que se enquadram em quais reclamações, então elementos de uma reclamação, UC e tipo de reclamação, então a partir disso já temos uma definição de reclamação.
+o que cada uma vai ter que ter,
+uma pasta
+o documento pdf que sera enviado,
+uma subpasta para e-mails,
+outra para respostas (documentos recebidos)
+
+Eu preciso fazer dois programas em paralelo, um para organizar a grande quantidade de faturas e isso inclui renomear elas, e outro para tornar mais fácil a consulta delas. Além disso ainda vai ter a automação de criar reclamações
+
+Eu vou ver se eu consigo fazer em um pomodoro o programa que nomeia as faturas, vou fazer como incremento do cropper
+
+Eu preciso de melhorar o Cropper, eu quero fazer ele capaz de renomear as faturas da seguinte forma:
+"Fatura_{Nome do Município}_{Mês e ano de referência}_{i}"
+a minha ideia é fazer um recorte da região que informa o mê e o ano de referência e outro onde informa o nome do município, ai além de gerar os cortes o programa também deve renomear tanto os cortes criados quanto os PDFS usados como base.
+
+Não consegui em um pomodoro, vou deixar pra fazer logo todas as reclamações e depois que eu terminar eu faço essa automação
+
+
+
+RESULTADO - ANALISE DE FARTURA 
+1. CONSUMO ATÍPICO
+UC	Mês/Ano	Valor	Próximo	Média		
+406991 	SET24	7571	4184	514		REC013	- Elaborada
+414355	OUT24	30336	11885	9709,74		REC012	- Elaborada
+419023	JUN22	5205	3067	1660,22		REC014	- Elaborada
+419023	NOV21	2885				REC016 	- Elaborada
+
+2. FATURAMENTO POR MÉDIA
+Nenhuma irregularidade
+
+3. ENQUADRAMENTO IP
+As seguintes unidades consumidoras estão enquadradas como B3, mas podem ser candidatas a BA4
+
+6400598	Reclamável	REC018	- Elaborada
+415517	Reclamada
+409169	Reclamada
+414285	Reclamada
+426461	Reclamada
+419575	Reclamada
+4166456	Descontinuada
+5486877	Reclamada
+406875	Reclamável	REC019	- Elaborada
+7004673	Reclamável	REC020	- Elaborada
+9093617 Reclamada
+
+4. NÃO ABATIMENTO DO IR
+
+414303
+
+Acabei de me reunir com os patrões 
+ficou acertado
+500 reais 15 dias energisa entrega dia 15 de abril
+800 reais 30 dias outra concessionaria
+
+
+
+

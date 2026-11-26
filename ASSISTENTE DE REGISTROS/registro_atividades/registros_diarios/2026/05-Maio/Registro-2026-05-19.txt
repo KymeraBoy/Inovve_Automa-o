@@ -1,0 +1,78 @@
+Registro-2026-05-19
+
+Hora de fazer reclamações de Gurinhém, o limite que a gente adota de reclamações por dia é de no máximo 10, porém vou ser mais conservador e fazer apenas 8, no caso as 8 reclamações de IP
+
+O que eu estou planejando fazer agora é uma forma de organizar os dados do QIP e do CIP, eu não tenho muita familiaridade com eles, então isso pode me ajudar a entender melhor eles, bem como facilitar a consulta deles.
+
+Prompt para formatação das tabelas
+
+perfeito, agora vamos fazer pequenos ajuste na formatação da planilha gerada:
+
+1. Células apenas com números devem ser convertidas de fato em variáveis numéricas, pois na planilha gerada essas células apenas coom numero são tratadas como contendo texto, o que impede qualquer função de cálculo com elas.
+2. Células de informação numérica devem possuir centralização horizontal
+3. Todas as células devem possuir centralização vertival
+4. a primeira linha de todas as abas deve ter altura 30
+5. para abas provenientes de QIPs antigos a primeira coluna deve ter largura 30, e as demais 15.
+6. para abas proveniente de QIPs novos a segunda coluna deve ter largura 30 e as demais 15. Além disso para elas o conteúdo entre as células A1 e H8 deve ser translocadoo para a célula I1, pois eles são "a etiqueta da aba", após isso ser feito todo conteúdo a paritr da linha 9A ate a 9H deve ser translocado para a linha A1,
+
+
+poderpublico.leste@energisa.com.br
+
+RECLAMAÇÃO 001/2026
+RECLAMAÇÃO 002/2026
+RECLAMAÇÃO 003/2026
+RECLAMAÇÃO 004/2026
+RECLAMAÇÃO 005/2026
+RECLAMAÇÃO 006/2026
+RECLAMAÇÃO 007/2026
+RECLAMAÇÃO 008/2026
+
+UCS PARA RECLAMAÇÃO - ENQUADRAMENTO IP
+
+5/1054916-0
+5/1295590-2
+5/1459841-1
+5/1543721-3
+5/179627-5
+5/2112474-8
+5/4302700-2
+5/738925-7
+
+UCS PARA RECLAMAÇÃO - ENQUADRAMENTO AES
+
+5/1042806-8
+5/1053660-5
+5/1138913-7
+5/1153426-0
+5/1543341-0
+5/1543404-6
+5/1543432-7
+5/1543482-2
+
+5/1543531-6
+5/1543733-8
+5/1635085-2
+5/1635782-4
+5/1731328-9
+5/1786657-5
+5/1812279-6
+5/1860698-8
+
+5/1908903-6
+5/1910196-3
+5/1966341-8
+5/2333568-0
+5/2559987-9
+5/2560199-8
+5/2596944-5
+5/2608648-8
+
+5/2644095-8
+5/2672224-9
+5/4011403-5
+5/4289610-0
+5/1543357-6
+
+
+
+

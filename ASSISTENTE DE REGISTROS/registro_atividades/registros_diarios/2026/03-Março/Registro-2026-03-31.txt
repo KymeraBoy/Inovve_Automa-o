@@ -1,0 +1,72 @@
+Registro-2026-03-31
+
+15 minutos de atraso
+
+Hoje eu vou fazer as reclamações de Bom Jardim e já enviar se possível, eu não quero ficar chamando o João pra me fazer o tutorial completo, então vou pegar reclamações já feitas e só adaptar.
+
+As primeiras reclamações vão ser de consumos atípico
+
+Reclamações de consumo atípico já deferidas:
+REC14 - Barreiras/BA
+REC19 - Antônio Martins/RN
+
+O município de Bom Jardim já possuía reclamações de enquadramento tarifário IP, a maioria das UCs que eu tinha apontado como canditada a ser reclamada já haviam sido reclamadas, felizmente ainda sobraram 3 para serem feitas. Isso também ajuda sendo que eu posso usar o modelo já feito.
+
+Já da pra começar no processo de automação de elaborar requerimentos e reclamações. Antes de executar, vamos pensar antes.
+primeiro, o que começa uma reclamação é uma irregularidade que de pra gente fazer uma reclamação, ou seja a gente começa com uma analise de um município, vendo as faturas de cada UC, e fazendo analises, no caso eu fiz umas analises, não todas, e compilei as ucs que se enquadram em quais reclamações, então elementos de uma reclamação, UC e tipo de reclamação, então a partir disso já temos uma definição de reclamação.
+o que cada uma vai ter que ter,
+uma pasta
+o documento pdf que sera enviado,
+uma subpasta para e-mails,
+outra para respostas (documentos recebidos)
+
+Eu preciso fazer dois programas em paralelo, um para organizar a grande quantidade de faturas e isso inclui renomear elas, e outro para tornar mais fácil a consulta delas. Além disso ainda vai ter a automação de criar reclamações
+
+Eu vou ver se eu consigo fazer em um pomodoro o programa que nomeia as faturas, vou fazer como incremento do cropper
+
+Eu preciso de melhorar o Cropper, eu quero fazer ele capaz de renomear as faturas da seguinte forma:
+"Fatura_{Nome do Município}_{Mês e ano de referência}_{i}"
+a minha ideia é fazer um recorte da região que informa o mê e o ano de referência e outro onde informa o nome do município, ai além de gerar os cortes o programa também deve renomear tanto os cortes criados quanto os PDFS usados como base.
+
+Não consegui em um pomodoro, vou deixar pra fazer logo todas as reclamações e depois que eu terminar eu faço essa automação
+
+
+
+RESULTADO - ANALISE DE FARTURA 
+1. CONSUMO ATÍPICO
+UC	Mês/Ano	Valor	Próximo	Média		
+406991 	SET24	7571	4184	514		REC013	- Elaborada
+414355	OUT24	30336	11885	9709,74		REC012	- Elaborada
+419023	JUN22	5205	3067	1660,22		REC014	- Elaborada
+419023	NOV21	2885				REC016 	- Elaborada
+
+2. FATURAMENTO POR MÉDIA
+Nenhuma irregularidade
+
+3. ENQUADRAMENTO IP
+As seguintes unidades consumidoras estão enquadradas como B3, mas podem ser candidatas a BA4
+
+6400598	Reclamável	REC018	- Elaborada
+415517	Reclamada
+409169	Reclamada
+414285	Reclamada
+426461	Reclamada
+419575	Reclamada
+4166456	Descontinuada
+5486877	Reclamada
+406875	Reclamável	REC019	- Elaborada
+7004673	Reclamável	REC020	- Elaborada
+9093617 Reclamada
+
+4. NÃO ABATIMENTO DO IR
+
+414303
+
+Acabei de me reunir com os patrões 
+ficou acertado
+500 reais 15 dias energisa entrega dia 15 de abril
+800 reais 30 dias outra concessionaria
+
+
+
+

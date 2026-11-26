@@ -1,0 +1,104 @@
+Registro-2026-07-16
+
+Garrafas d'água: 4/6 (1 garrafa por HORA)
+
+Leitura de e-mails:
+Hoje tem vários e-mails na caixa de entrada de Ruda
+- Novo protocolo 010.645.20126-73 - Guardar na pasta do município - Pombal - Oficio 002/2026 que é contestação do ofício 001/2026 de pombal que é um processo administrativo
+- Reclamação 028/2026 - se trata do pagamento complementar do dobro, só que aqui ocorreu algo fora do comum, a concessionária pagou o que devia, com correção, porém ela adcionou um valor a mais por erro mesmo, e estão solicitando a devolução apenas desse valor extra, vou formalizar o ocorrido para a Larissa e mandar pelo teams, quanto ao relatório eu não sei bem como relatar isso, vou fazer o relatório normal e adicionar um paragrafo extra explicando sucintamente o ocorrido, já que vai ser necessário mandar o comprovante de pagamento e o memorial. De qualquer maneira o foco agora que eu entedi é primeiro fazer o relatório. Hora de escrever a explicação do ocorrido no relatório de pagamento
+
+PROMPT
+Escreva um paragrafo resumido explicando a seguinte situação, que se encaixe nesse tópico de um relatório de pagamento:
+
+
+Texto atual:
+Após análise de valores faturados pela Concessionária, foram identificadas cobranças indevidas, pelos quais solicitou-se a devolução dos valores cobrados a maior e obteve-se deferimento por parte da Concessionária. 
+O valor de R$ 24.999,26 foi deferido pela Concessionária e devolvidos por meio de depósito na conta corrente do Município em 25/02/2026. Entretanto, foi identificado que a distribuidora não estava realizando a devolução em dobro ao longo de todo o período devido. Após as contestações apresentadas, a distribuidora reconheceu a inconsistência e efetuou a devolução do valor remanescente de R$ 8.104,11, por meio de depósito na conta corrente do Município, em 18/06/2026. 
+[Localização do paragrafo de explicação]
+
+Situação:
+A concessionária efetuou a devolução do complementar do dobro no valor de R$ 8.104,11, porém o valor do pagamento desse valor, como evidenciado no comprovante de pagamento, veio erroneamente em dobro, dessa forma a concessionária informou e solicitou a devolução do valor a mais.
+
+O relatório de pagamento está feito, as pastas de São José do Sabugi foram renomeadas e os documentos foram salvos.
+Mensagem pra Larissa explicando a situação:
+
+A devolução complementar devida era de R$ 8.104,11, porém a concessionária acabou depositando R$ 16.208,22 por engano. Por isso, ela entrou em contato solicitando a devolução da diferença (R$ 8.104,11) e encaminhou os dados bancários para que a restituição seja realizada.
+Também adicionei um parágrafo no relatório de pagamento explicando essa situação, para deixar registrado o motivo da devolução e contextualizar o pagamento.
+
+e isso tudo foi só o primeiro e-mail do dia
+
+2 e-mails de protocolos dos requerimentos que eu fiz ontem (de TOIs e CIP)
+
+protocolo novo 010.645.08226-86 - Riacho dos Cavalos - REC 018/2025
+
+11 e-mails de pesquisa de satisfação da COSERN - todas apagados
+
+isso acaba com os e-mails novos de Ruda, vamos ver HLA
+
+tenho que resolver a questão dos e-mails de faturas de Miranda
+
+Dando uma organizadana Planilha do Ruda
+
+Os objetos:
+- Cobrança Indevida
+- Solicitação de Documento ou Informação
+- Descumprimento de Prazos
+
+verificando teses sem responsáveis no primeiro nível (são muitas)
+
+
+CACIMBA DE DENTRO	PB	RECLAMAÇÃO 010/2025
+CACIMBA DE DENTRO	PB	RECLAMAÇÃO 005/2025
+CAPIM	PB	RECLAMAÇÃO 004/2025
+CAPIM	PB	RECLAMAÇÃO 010/2025
+CATOLÉ DO ROCHA	PB	RECLAMAÇÃO 014/2025
+CONCEIÇÃO	PB	RECLAMAÇÃO 029/2025
+CONCEIÇÃO	PB	RECLAMAÇÃO 030/2025
+COREMAS	PB	RECLAMAÇÃO 002/2025
+COREMAS	PB	RECLAMAÇÃO 010/2025
+DESTERRO	PB	RECLAMAÇÃO 001/2024
+DESTERRO	PB	RECLAMAÇÃO 001/2024
+DESTERRO	PB	RECLAMAÇÃO 002/2024
+DESTERRO	PB	RECLAMAÇÃO 003/2024
+DESTERRO	PB	RECLAMAÇÃO 004/2024
+DESTERRO	PB	RECLAMAÇÃO 005/2024
+DESTERRO	PB	RECLAMAÇÃO 005/2024
+DESTERRO	PB	RECLAMAÇÃO 006/2024
+DESTERRO	PB	RECLAMAÇÃO 006/2024
+LIVRAMENTO	PB	RECLAMAÇÃO 015/2025
+LIVRAMENTO	PB	OFÍCIO 001/2026
+MALTA	PB	RECLAMAÇÃO 007/2025
+MARIZÓPOLIS	PB	REQUERIMENTO 003/2024
+MARIZÓPOLIS	PB	REQUERIMENTO 006/2024
+MARIZÓPOLIS	PB	REQUERIMENTO 006/2024
+MARIZÓPOLIS	PB	RECLAMAÇÃO 008/2024
+MARIZÓPOLIS	PB	RECLAMAÇÃO 008/2024
+MARIZÓPOLIS	PB	RECLAMAÇÃO 002/2025
+POÇO DE JOSÉ DE MOURA	PB	RECLAMAÇÃO 001/2025
+POÇO DE JOSÉ DE MOURA	PB	RECLAMAÇÃO 035/2025
+POÇO DE JOSÉ DE MOURA	PB	RECLAMAÇÃO 035/2025
+POMBAL	PB	OFÍCIO 001/2026
+POMBAL	PB	OFÍCIO 002/2026
+POMBAL	PB	RECLAMAÇÃO 020/2025
+SANTA CRUZ	PB	REQUERIMENTO 005/2024
+SÃO JOÃO DO RIO DO PEIXE	PB	RECLAMAÇÃO 012/2025
+SÃO JOÃO DO RIO DO PEIXE	PB	RECLAMAÇÃO 015/2025
+SÃO JOÃO DO RIO DO PEIXE	PB	RECLAMAÇÃO 015/2025
+SÃO JOSÉ DA LAGOA TAPADA	PB	RECLAMAÇÃO 011/2024
+SÃO JOSÉ DA LAGOA TAPADA	PB	RECLAMAÇÃO 008/2024
+SÃO JOSÉ DA LAGOA TAPADA	PB	RECLAMAÇÃO 002/2024
+SÃO JOSÉ DA LAGOA TAPADA	PB	RECLAMAÇÃO 002/2024
+SÃO JOSÉ DA LAGOA TAPADA	PB	RECLAMAÇÃO 001/2024
+SÃO JOSÉ DE ESPINHARAS	PB	RECLAMAÇÃO 006/2025
+SÃO MAMEDE	PB	RECLAMAÇÃO 036/2025
+SERRA NEGRA DO NORTE	RN	RECLAMAÇÃO 006/2025
+SOLEDADE	PB	RECLAMAÇÃO 006/2024
+SOLEDADE	PB	RECLAMAÇÃO 006/2024
+TRIUNFO	PB	RECLAMAÇÃO 009/2024
+TRIUNFO	PB	RECLAMAÇÃO 005/2024
+TRIUNFO	PB	RECLAMAÇÃO 004/2024
+TRIUNFO	PB	RECLAMAÇÃO 001/2024
+TRIUNFO	PB	RECLAMAÇÃO 001/2024
+VISTA SERRANA	PB	RECLAMAÇÃO 020/2025
+VISTA SERRANA	PB	RECLAMAÇÃO 010/2025
+

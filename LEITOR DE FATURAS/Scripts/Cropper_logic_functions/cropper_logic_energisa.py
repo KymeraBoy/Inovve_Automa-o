@@ -14,8 +14,6 @@ from pathlib import Path
 # CONFIGURAÇÕES
 # ============================================================= #
 
-Gabaritos = Path(r"C:\Users\Usuário 1\Documents\Inovve_Automação\LEITOR DE FATURAS\Gabaritos Energisa")
-
 # ============================================================= #
 # FUNÇÕES
 # ============================================================= #
@@ -48,6 +46,8 @@ def aplicar_poppler(caminho_pdf, caminho_txt, caminho_pdftotext):
     # Cria a pasta de destino, caso não exista
     caminho_txt.parent.mkdir(parents=True, exist_ok=True)
 
+    print(f"[Energisa] Poppler: verificando PDF {caminho_pdf.name}...", flush=True)
+
     # Primeiro, extrai todo o texto do PDF para descobrir as páginas
     resultado = subprocess.run(
         [
@@ -66,6 +66,8 @@ def aplicar_poppler(caminho_pdf, caminho_txt, caminho_pdftotext):
 
     if resultado.returncode != 0:
         raise RuntimeError(f"Erro ao executar pdftotext:\n{resultado.stderr}")
+
+    print(f"[Energisa] Poppler: iniciando extração página a página para {caminho_pdf.name}.", flush=True)
 
     # ---------------------------------------------------------
     # Para numerar corretamente cada página, fazemos a extração
@@ -104,6 +106,8 @@ def aplicar_poppler(caminho_pdf, caminho_txt, caminho_pdftotext):
             if not texto and pagina > 1:
                 break
 
+            print(f"[Energisa] Poppler: processando página {pagina} de {caminho_pdf.name}.", flush=True)
+
             # Divisão da página com numeração de 3 dígitos
             arquivo_txt.write(
                 f"========== PAGE {pagina:03d} ==========\n\n"
@@ -113,6 +117,8 @@ def aplicar_poppler(caminho_pdf, caminho_txt, caminho_pdftotext):
             arquivo_txt.write("\n\n")
 
             pagina += 1
+
+    print(f"[Energisa] Poppler concluído: {caminho_txt.name}.", flush=True)
 
 def extrair_uc_energisa(texto_norm):
 
@@ -139,25 +145,29 @@ def extrair_uc_energisa(texto_norm):
     return "Não encontrado"
 
 def extrair_municipio_energisa(texto: str) -> str | None:
-    
     municipio_match = re.findall(
-    r"^([^\r\n]*?)\s*\(AG:\s*\d{1,3}\)",
-    texto,
-    re.MULTILINE
+        r"^([^\r\n]*?)\s*\(AG:\s*\d{1,3}\)",
+        texto,
+        re.MULTILINE
     )
 
-    if "DOMICÍLIO DE ENTREGA" not in texto and not municipio_match:
-        return "SEM DOMICÍLIO DE ENTREGA"
+    print(municipio_match)
 
-    municipio_str = municipio_match[1].strip() if municipio_match else ""
+    if not municipio_match:
+        if "DOMICÍLIO DE ENTREGA" not in texto:
+            return "SEM DOMICÍLIO DE ENTREGA"
+        return None
+
+    municipio_str = municipio_match[0].strip()
 
     municipio_str = re.sub(
-    r"\s+(?:[-/]\s*)?[A-Za-z]{2}$",
-    "",
-    municipio_str
+        r"\s+(?:[-/]\s*)?[A-Za-z]{2}$",
+        "",
+        municipio_str
     )
 
-    return municipio_str if municipio_str else None
+    return municipio_str or None
+
 
 def extrair_mes_energisa(texto_norm):
 
@@ -324,53 +334,63 @@ def classificar_modelo_graficamente(doc: fitz.Document, caminho_cache: Path) -> 
     resultados = []
 
     for caminho_gabarito in arquivos_gabaritos:
+        print(f"[Energisa] Comparando layout com gabarito {caminho_gabarito.name}.", flush=True)
         # Carrega diretamente a imagem já processada
         img_gabarito = np.load(caminho_gabarito)
         score = comparar_layouts_graficos(img_analise, img_gabarito)
         resultados.append((caminho_gabarito, score))
+        print(f"[Energisa] Gabarito {caminho_gabarito.name}: pontuação {score:.4f}.", flush=True)
     melhor_gabarito = max(resultados,key=lambda resultado: resultado[1])
 
+    print(f"[Energisa] Layout identificado: {melhor_gabarito[0].stem}.", flush=True)
     return melhor_gabarito[0].stem
 
 # ============================================================= #
 # EXECUÇÃO
 # ============================================================= #
 
-def cropper_logic_energisa(input_path, pasta_cropper, pasta_poppler, template, Poppler):
-    # input_path - Endereço do arquivo PDF que será processado
+def cropper_logic_energisa(input_path, pasta_cropper, pasta_poppler, template, Gabaritos, Poppler):
+    # input_path    - Endereço do arquivo PDF que será processado
     # pasta_cropper - Endereço da pasta onde o PDF cortado será salvo
     # pasta_poppler - Endereço da pasta onde o arquivo de texto será salvo 
+    # template      - Lista de recortes para cada layout da Energisa
+    # Gabaritos     - Endereço da pasta contendo os arquivos NPY que serão usados para comparação
+    # Poppler       - Enedereo da pasta em que o executável do Poppler está
+
+    try:
+        doc     = fitz.open(input_path)
+        doc_new = fitz.open()
+
+        layout = classificar_modelo_graficamente(doc, Gabaritos)
+
+        texto = extrair_texto(doc)
+        uc = extrair_uc_energisa(texto)
+        municipio = extrair_municipio_energisa(texto)
+        mes = extrair_mes_energisa(texto)
+        nome = gerar_nome(municipio, mes, uc)     
+        
+        nome_pdf_cropped = f"{nome}_Cropped.pdf"
+        nome_txt_poppled = f"{nome}_Poppler.txt"
+        caminho_pdf_cropped = obter_caminho_unico(Path(pasta_cropper), nome_pdf_cropped)
+        caminho_txt_poppled = obter_caminho_unico(Path(pasta_poppler), nome_txt_poppled)
+
+        aplicar_recortes(template, layout, doc_new, doc)
 
 
-    doc     = fitz.open(input_path)
-    doc_new = fitz.open()
+        if len(doc_new) > 0:
+            doc_new.save(caminho_pdf_cropped)
 
-    # CLASSIFICAÇÃO DO LAYOUT   
-    layout      = classificar_modelo_graficamente(doc, Gabaritos)
+        doc_new.close()
+        doc.close()
+        renomear_arquivo(input_path, nome)
 
-    #CRIAÇÃO DO NOVO NOME DO DOCUMENTO
-    texto       = extrair_texto(doc)
-    uc          = extrair_uc_energisa(texto)
-    municipio   = extrair_municipio_energisa(texto)
-    mes         = extrair_mes_energisa(texto)
-    nome        = gerar_nome(municipio, mes, uc)
 
-    # GERANDO ENDEREÇOS DOS ARQUIVOS CQUE SERÃO CRIADOS
-    nome_pdf_cropped = f"{nome}_Cropped.pdf"
-    nome_txt_poppled = f"{nome}_Poppler.txt"
-    caminho_pdf_cropped = obter_caminho_unico(Path(pasta_cropper), nome_pdf_cropped)
-    caminho_txt_poppled = obter_caminho_unico(Path(pasta_poppler), nome_txt_poppled)
+        etapa = "extrair texto com Poppler"
+        aplicar_poppler(caminho_pdf_cropped, caminho_txt_poppled, Poppler)
 
-    # APLICAÇÃO DOS RECORTES 
-    aplicar_recortes(template, layout, doc_new, doc)
+        print(f"[Energisa] Processamento concluído: {input_path.name}.", flush=True)
+    except Exception as exc:
+        print(f"[Energisa][ERRO] Arquivo {input_path.name}; etapa '{etapa}': {type(exc).__name__}: {exc}", flush=True)
+        raise
 
-    # SALVANDO O PDF CORTADO E RENOMEANDO O DOCUMENTO ORIGINAL
-    if len(doc_new) > 0:
-        doc_new.save(caminho_pdf_cropped)
-    doc_new.close()    
-    doc.close()
-    renomear_arquivo(input_path, nome)    
-
-    aplicar_poppler(caminho_pdf_cropped, caminho_txt_poppled, Poppler)    
-    
-    return 
+    return

@@ -1,0 +1,15 @@
+Registro-2026-01-27
+
+Objetivos:
+1 - Automatizar o processo de análise de faturas
+2 - Estudar os procedimentos administrativos já consolidados (em especial os de reatores)
+3 - Pesquisar mais sobre as normas técnicas em específico a Resolução 1000 da ANEEL
+
+1
+O objetivo é simples, extrair automaticamente todas as informações de uma fatura, ou conjunto de faturas para uma planilha, pra eu entender melhor o que meu script deve fazer eu vou executar manualmente uma "iteração'. Vou criar uma planilha e como exemplo vou usar uma fatura do município de Amontada do ano de 2025. Um detalhe que eu percebi é que está faltando a pasta do mês de Novembro aqui, e outra é que existem mais de um documento para cada mês e cada documento possui mais de uma fatura. Independente disso qualquer fatura deve servir. Vou fazer o download da que eu usar tanto porque eu vou precisar do documento baixado quanto para eu encontra-lo facilmente, como o documento em mãos, hora de fazer manualmente o primeiro processo iterativo.
+Pronto, demorou mais do que eu esperava mas a primeira iteração foi feita manualmente, agora eu vou dar uma polida nela, a ideia aqui é ir por partes, todo problema grande é um amontoado de pequenos problemas, eu quero dividir essa atividade em pequenas atividades cada um com um objetivo e juntando tudo a gente tem o resultado esperado, minha preocupação enquanto eu fazia o processo manual era com os espaços em brancos nas tabelas dentro das faturas, quero usar o formato modular das faturas a meu favor, fazer o programa focar em uma parte de cada vez da fatura. 
+Indo por partes eu tenho que pensar em certas coisas
+- Como ler informações no PDF?
+- Como dividir um PDF em pedaços?
+Tive progresso, consegui fazer um código que consegue ler as informações de um PDF, é claro apenas se esse PDF for copiável, e também o código salvou o texto de um agrupamento inteiro, isso já é um avanço gigante, o problema que eu já esperava é as informações que vieram estarem bem desorganizadas, filtrar manualmente vai ser cansativo e demorado, e meu medo não é não conseguir fazer o texto sair organizado, até por que eu posso fazer um script pra organizar esse texto, o meu medo é ele estarem desorganizados de forma que dificulte muito para o script fazer, de forma que ele consiga pra uns e não pra outros.
+Fiz a análise da capa do agrupamento e ela traz poucas mas boas informações, o que da pra ser feito é focar nela, bolar um script que organize o que foi lido.

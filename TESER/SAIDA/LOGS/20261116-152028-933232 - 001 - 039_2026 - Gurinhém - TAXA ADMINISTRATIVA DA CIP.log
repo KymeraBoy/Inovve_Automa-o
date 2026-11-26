@@ -1,0 +1,385 @@
+LOG DE GERAÇÃO DE DOCUMENTO
+Início: 2026-11-16T15:20:28
+Configuração:
+{
+  "municipio": "Gurinhém",
+  "tipo_tese": "RECLAMAÇÃO",
+  "subtipo_tese": "TAXA ADMINISTRATIVA DA CIP",
+  "numero": 39,
+  "ano": "2026",
+  "uc": "577552",
+  "omitir_legitimidade": false,
+  "lampadas": {
+    "FL": false,
+    "PL": false,
+    "HL": false,
+    "IN": false,
+    "ID": false,
+    "LD": false,
+    "MS": false,
+    "MM": false,
+    "VM": false,
+    "VS": false,
+    "VP": false,
+    "ME": false
+  },
+  "mes_qip": "",
+  "ano_qip": "",
+  "faturamento_mes": "",
+  "caminho_tabela_vapor": "",
+  "caminho_tabela_fluorescente": "",
+  "destinatario_aes": "",
+  "comunidade_aes": "",
+  "caminho_print_aes": "",
+  "bem_publico_ip": "",
+  "destinatario_ip": "",
+  "caminho_print_ip": ""
+}
+Montando documento...
+
+Arquivo TeX criado: C:\Users\Usuário 1\Documents\Inovve_Automação\TESER\SAIDA\REC - 039_2026 - GURINHÉM - TAXA ADMINISTRATIVA DA CIP - 577552\REC - 039_2026 - GURINHÉM - TAXA ADMINISTRATIVA DA CIP - 577552.tex
+
+COMPILAÇÃO XELATEX — PASSO 1/2
+Comando: C:\Users\Usuário 1\AppData\Local\Programs\MiKTeX\miktex\bin\x64\xelatex.EXE -interaction=nonstopmode -halt-on-error -file-line-error REC - 039_2026 - GURINHÉM - TAXA ADMINISTRATIVA DA CIP - 577552.tex
+Diretório: C:\Users\Usuário 1\Documents\Inovve_Automação\TESER\SAIDA\REC - 039_2026 - GURINHÉM - TAXA ADMINISTRATIVA DA CIP - 577552
+Código de saída: 0
+STDOUT:
+This is XeTeX, Version 3.141592653-2.6-0.999998 (MiKTeX 26.2) (preloaded format=xelatex.fmt)
+ restricted \write18 enabled.
+entering extended mode
+(REC - 039_2026 - GURINHÉM - TAXA ADMINISTRATIVA DA CIP - 577552.tex
+LaTeX2e <2025-11-01>
+L3 programming layer <2026-01-19>
+(C:\Users\Usuário 1\AppData\Local\Programs\MiKTeX\tex/latex/base\article.cls
+Document Class: article 2025/01/22 v1.4n Standard LaTeX document class
+(C:\Users\Usuário 1\AppData\Local\Programs\MiKTeX\tex/latex/base\size12.clo))
+(C:\Users\Usuário 1\AppData\Local\Programs\MiKTeX\tex/latex/geometry\geometry.s
+ty
+(C:\Users\Usuário 1\AppData\Local\Programs\MiKTeX\tex/latex/graphics\keyval.sty
+)
+(C:\Users\Usuário 1\AppData\Local\Programs\MiKTeX\tex/generic/iftex\ifvtex.sty
+(C:\Users\Usuário 1\AppData\Local\Programs\MiKTeX\tex/generic/iftex\iftex.sty))
+
+(C:\Users\Usuário 1\AppData\Local\Programs\MiKTeX\tex/latex/geometry\geometry.c
+fg))
+(C:\Users\Usuário 1\AppData\Local\Programs\MiKTeX\tex/latex/base\fontenc.sty
+(C:\Users\Usuário 1\AppData\Local\Programs\MiKTeX\tex/latex/lm\t1lmr.fd))
+(C:\Users\Usuário 1\AppData\Local\Programs\MiKTeX\tex/latex/base\inputenc.sty
+
+Package inputenc Warning: inputenc package ignored with utf8 based engines.
+
+) (C:\Users\Usuário 1\AppData\Local\Programs\MiKTeX\tex/generic/babel\babel.sty
+
+(C:\Users\Usuário 1\AppData\Local\Programs\MiKTeX\tex/generic/babel\xebabel.def
+)
+*************************************
+* Local config file bblopts.cfg used
+*
+(C:\Users\Usuário 1\AppData\Local\Programs\MiKTeX\tex/latex/arabi\bblopts.cfg)
+(C:\Users\Usuário 1\AppData\Local\Programs\MiKTeX\tex/generic/babel/locale/inva
+lid\babel-brazil.tex)
+
+Package babel Warning: Name 'brazil' is deprecated.
+(babel)                Use 'brazilian' instead.
+(babel)                Reported on input line 4330.
+
+
+(C:\Users\Usuário 1\AppData\Local\Programs\MiKTeX\tex/latex/babel-portuges\braz
+ilian.ldf))
+(C:\Users\Usuário 1\AppData\Local\Programs\MiKTeX\tex/latex/fontspec\fontspec.s
+ty
+(C:\Users\Usuário 1\AppData\Local\Programs\MiKTeX\tex/latex/l3packages/xparse\x
+parse.sty
+(C:\Users\Usuário 1\AppData\Local\Programs\MiKTeX\tex/latex/l3kernel\expl3.sty
+(C:\Users\Usuário 1\AppData\Local\Programs\MiKTeX\tex/latex/l3backend\l3backend
+-xetex.def)))
+(C:\Users\Usuário 1\AppData\Local\Programs\MiKTeX\tex/latex/fontspec\fontspec-x
+etex.sty
+(C:\Users\Usuário 1\AppData\Local\Programs\MiKTeX\tex/latex/base\fontenc.sty)
+(C:\Users\Usuário 1\AppData\Local\Programs\MiKTeX\tex/latex/fontspec\fontspec.c
+fg))) (../../EMPRESAS/Pacotes.tex
+(C:\Users\Usuário 1\AppData\Local\Programs\MiKTeX\tex/latex/enumitem\enumitem.s
+ty)
+(C:\Users\Usuário 1\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphicx.s
+ty
+(C:\Users\Usuário 1\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphics.s
+ty
+(C:\Users\Usuário 1\AppData\Local\Programs\MiKTeX\tex/latex/graphics\trig.sty)
+(C:\Users\Usuário 1\AppData\Local\Programs\MiKTeX\tex/latex/graphics-cfg\graphi
+cs.cfg)
+(C:\Users\Usuário 1\AppData\Local\Programs\MiKTeX\tex/latex/graphics-def\xetex.
+def)))
+(C:\Users\Usuário 1\AppData\Local\Programs\MiKTeX\tex/latex/fancyhdr\fancyhdr.s
+ty)
+(C:\Users\Usuário 1\AppData\Local\Programs\MiKTeX\tex/latex/setspace\setspace.s
+ty)
+(C:\Users\Usuário 1\AppData\Local\Programs\MiKTeX\tex/latex/titlesec\titlesec.s
+ty)
+(C:\Users\Usuário 1\AppData\Local\Programs\MiKTeX\tex/latex/booktabs\booktabs.s
+ty)
+(C:\Users\Usuário 1\AppData\Local\Programs\MiKTeX\tex/latex/eso-pic\eso-pic.sty
+(C:\Users\Usuário 1\AppData\Local\Programs\MiKTeX\tex/latex/xcolor\xcolor.sty
+(C:\Users\Usuário 1\AppData\Local\Programs\MiKTeX\tex/latex/graphics-cfg\color.
+cfg)
+(C:\Users\Usuário 1\AppData\Local\Programs\MiKTeX\tex/latex/graphics\mathcolor.
+ltx)))
+(C:\Users\Usuário 1\AppData\Local\Programs\MiKTeX\tex/latex/tools\array.sty)
+(C:\Users\Usuário 1\AppData\Local\Programs\MiKTeX\tex/latex/tools\tabularx.sty)
+ (C:\Users\Usuário 1\AppData\Local\Programs\MiKTeX\tex/latex/base\ifthen.sty))
+(../../EMPRESAS/Comandos.tex)
+No file "REC - 039_2026 - GURINHÉM - TAXA ADMINISTRATIVA DA CIP - 577552".aux.
+*geometry* driver: auto-detecting
+*geometry* detected driver: xetex
+
+Package fancyhdr Warning: \headheight is too small (71.13188pt): 
+(fancyhdr)                Make it at least 75.48192pt, for example:
+(fancyhdr)                \setlength{\headheight}{75.48192pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-4.35004pt}.
+
+[1]
+
+Package fancyhdr Warning: \headheight is too small (71.13188pt): 
+(fancyhdr)                Make it at least 75.48192pt, for example:
+(fancyhdr)                \setlength{\headheight}{75.48192pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-4.35004pt}.
+
+[2]
+
+Package fancyhdr Warning: \headheight is too small (71.13188pt): 
+(fancyhdr)                Make it at least 75.48192pt, for example:
+(fancyhdr)                \setlength{\headheight}{75.48192pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-4.35004pt}.
+
+[3]
+Overfull \hbox (28.2754pt too wide) in paragraph at lines 204--206
+\TU/Georgia(0)/m/n/12 nº 888/2020 ocorreu em 29/04/2021, nos termos da Resoluçã
+o Homologatória nº 2.861/2021,
+
+Package fancyhdr Warning: \headheight is too small (71.13188pt): 
+(fancyhdr)                Make it at least 75.48192pt, for example:
+(fancyhdr)                \setlength{\headheight}{75.48192pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-4.35004pt}.
+
+[4]
+
+Package fancyhdr Warning: \headheight is too small (71.13188pt): 
+(fancyhdr)                Make it at least 75.48192pt, for example:
+(fancyhdr)                \setlength{\headheight}{75.48192pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-4.35004pt}.
+
+[5]
+
+Package fancyhdr Warning: \headheight is too small (71.13188pt): 
+(fancyhdr)                Make it at least 75.48192pt, for example:
+(fancyhdr)                \setlength{\headheight}{75.48192pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-4.35004pt}.
+
+[6]
+Overfull \hbox (0.71524pt too wide) in paragraph at lines 292--293
+\TU/Georgia(0)/m/n/12 seguintes parâmetros: (i) no período compreendido entre 1
+3/10/2020 e 29/04/2021,
+
+Package fancyhdr Warning: \headheight is too small (71.13188pt): 
+(fancyhdr)                Make it at least 75.48192pt, for example:
+(fancyhdr)                \setlength{\headheight}{75.48192pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-4.35004pt}.
+
+[7]
+
+Package fancyhdr Warning: \headheight is too small (71.13188pt): 
+(fancyhdr)                Make it at least 75.48192pt, for example:
+(fancyhdr)                \setlength{\headheight}{75.48192pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-4.35004pt}.
+
+[8] (REC - 039_2026 - GURINHÉM - TAXA ADMINISTRATIVA DA CIP - 577552.aux) )
+(see the transcript file for additional information)
+Output written on REC - 039_2026 - GURINHÉM - TAXA ADMINISTRATIVA DA CIP - 5775
+52.pdf (8 pages).
+Transcript written on "REC - 039_2026 - GURINHÉM - TAXA ADMINISTRATIVA DA CIP -
+ 577552.log".
+
+STDERR:
+
+
+COMPILAÇÃO XELATEX — PASSO 2/2
+Comando: C:\Users\Usuário 1\AppData\Local\Programs\MiKTeX\miktex\bin\x64\xelatex.EXE -interaction=nonstopmode -halt-on-error -file-line-error REC - 039_2026 - GURINHÉM - TAXA ADMINISTRATIVA DA CIP - 577552.tex
+Diretório: C:\Users\Usuário 1\Documents\Inovve_Automação\TESER\SAIDA\REC - 039_2026 - GURINHÉM - TAXA ADMINISTRATIVA DA CIP - 577552
+Código de saída: 0
+STDOUT:
+This is XeTeX, Version 3.141592653-2.6-0.999998 (MiKTeX 26.2) (preloaded format=xelatex.fmt)
+ restricted \write18 enabled.
+entering extended mode
+(REC - 039_2026 - GURINHÉM - TAXA ADMINISTRATIVA DA CIP - 577552.tex
+LaTeX2e <2025-11-01>
+L3 programming layer <2026-01-19>
+(C:\Users\Usuário 1\AppData\Local\Programs\MiKTeX\tex/latex/base\article.cls
+Document Class: article 2025/01/22 v1.4n Standard LaTeX document class
+(C:\Users\Usuário 1\AppData\Local\Programs\MiKTeX\tex/latex/base\size12.clo))
+(C:\Users\Usuário 1\AppData\Local\Programs\MiKTeX\tex/latex/geometry\geometry.s
+ty
+(C:\Users\Usuário 1\AppData\Local\Programs\MiKTeX\tex/latex/graphics\keyval.sty
+)
+(C:\Users\Usuário 1\AppData\Local\Programs\MiKTeX\tex/generic/iftex\ifvtex.sty
+(C:\Users\Usuário 1\AppData\Local\Programs\MiKTeX\tex/generic/iftex\iftex.sty))
+
+(C:\Users\Usuário 1\AppData\Local\Programs\MiKTeX\tex/latex/geometry\geometry.c
+fg))
+(C:\Users\Usuário 1\AppData\Local\Programs\MiKTeX\tex/latex/base\fontenc.sty
+(C:\Users\Usuário 1\AppData\Local\Programs\MiKTeX\tex/latex/lm\t1lmr.fd))
+(C:\Users\Usuário 1\AppData\Local\Programs\MiKTeX\tex/latex/base\inputenc.sty
+
+Package inputenc Warning: inputenc package ignored with utf8 based engines.
+
+) (C:\Users\Usuário 1\AppData\Local\Programs\MiKTeX\tex/generic/babel\babel.sty
+
+(C:\Users\Usuário 1\AppData\Local\Programs\MiKTeX\tex/generic/babel\xebabel.def
+)
+*************************************
+* Local config file bblopts.cfg used
+*
+(C:\Users\Usuário 1\AppData\Local\Programs\MiKTeX\tex/latex/arabi\bblopts.cfg)
+(C:\Users\Usuário 1\AppData\Local\Programs\MiKTeX\tex/generic/babel/locale/inva
+lid\babel-brazil.tex)
+
+Package babel Warning: Name 'brazil' is deprecated.
+(babel)                Use 'brazilian' instead.
+(babel)                Reported on input line 4330.
+
+
+(C:\Users\Usuário 1\AppData\Local\Programs\MiKTeX\tex/latex/babel-portuges\braz
+ilian.ldf))
+(C:\Users\Usuário 1\AppData\Local\Programs\MiKTeX\tex/latex/fontspec\fontspec.s
+ty
+(C:\Users\Usuário 1\AppData\Local\Programs\MiKTeX\tex/latex/l3packages/xparse\x
+parse.sty
+(C:\Users\Usuário 1\AppData\Local\Programs\MiKTeX\tex/latex/l3kernel\expl3.sty
+(C:\Users\Usuário 1\AppData\Local\Programs\MiKTeX\tex/latex/l3backend\l3backend
+-xetex.def)))
+(C:\Users\Usuário 1\AppData\Local\Programs\MiKTeX\tex/latex/fontspec\fontspec-x
+etex.sty
+(C:\Users\Usuário 1\AppData\Local\Programs\MiKTeX\tex/latex/base\fontenc.sty)
+(C:\Users\Usuário 1\AppData\Local\Programs\MiKTeX\tex/latex/fontspec\fontspec.c
+fg))) (../../EMPRESAS/Pacotes.tex
+(C:\Users\Usuário 1\AppData\Local\Programs\MiKTeX\tex/latex/enumitem\enumitem.s
+ty)
+(C:\Users\Usuário 1\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphicx.s
+ty
+(C:\Users\Usuário 1\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphics.s
+ty
+(C:\Users\Usuário 1\AppData\Local\Programs\MiKTeX\tex/latex/graphics\trig.sty)
+(C:\Users\Usuário 1\AppData\Local\Programs\MiKTeX\tex/latex/graphics-cfg\graphi
+cs.cfg)
+(C:\Users\Usuário 1\AppData\Local\Programs\MiKTeX\tex/latex/graphics-def\xetex.
+def)))
+(C:\Users\Usuário 1\AppData\Local\Programs\MiKTeX\tex/latex/fancyhdr\fancyhdr.s
+ty)
+(C:\Users\Usuário 1\AppData\Local\Programs\MiKTeX\tex/latex/setspace\setspace.s
+ty)
+(C:\Users\Usuário 1\AppData\Local\Programs\MiKTeX\tex/latex/titlesec\titlesec.s
+ty)
+(C:\Users\Usuário 1\AppData\Local\Programs\MiKTeX\tex/latex/booktabs\booktabs.s
+ty)
+(C:\Users\Usuário 1\AppData\Local\Programs\MiKTeX\tex/latex/eso-pic\eso-pic.sty
+(C:\Users\Usuário 1\AppData\Local\Programs\MiKTeX\tex/latex/xcolor\xcolor.sty
+(C:\Users\Usuário 1\AppData\Local\Programs\MiKTeX\tex/latex/graphics-cfg\color.
+cfg)
+(C:\Users\Usuário 1\AppData\Local\Programs\MiKTeX\tex/latex/graphics\mathcolor.
+ltx)))
+(C:\Users\Usuário 1\AppData\Local\Programs\MiKTeX\tex/latex/tools\array.sty)
+(C:\Users\Usuário 1\AppData\Local\Programs\MiKTeX\tex/latex/tools\tabularx.sty)
+ (C:\Users\Usuário 1\AppData\Local\Programs\MiKTeX\tex/latex/base\ifthen.sty))
+(../../EMPRESAS/Comandos.tex)
+(REC - 039_2026 - GURINHÉM - TAXA ADMINISTRATIVA DA CIP - 577552.aux)
+*geometry* driver: auto-detecting
+*geometry* detected driver: xetex
+
+Package fancyhdr Warning: \headheight is too small (71.13188pt): 
+(fancyhdr)                Make it at least 75.48192pt, for example:
+(fancyhdr)                \setlength{\headheight}{75.48192pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-4.35004pt}.
+
+[1]
+
+Package fancyhdr Warning: \headheight is too small (71.13188pt): 
+(fancyhdr)                Make it at least 75.48192pt, for example:
+(fancyhdr)                \setlength{\headheight}{75.48192pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-4.35004pt}.
+
+[2]
+
+Package fancyhdr Warning: \headheight is too small (71.13188pt): 
+(fancyhdr)                Make it at least 75.48192pt, for example:
+(fancyhdr)                \setlength{\headheight}{75.48192pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-4.35004pt}.
+
+[3]
+Overfull \hbox (28.2754pt too wide) in paragraph at lines 204--206
+\TU/Georgia(0)/m/n/12 nº 888/2020 ocorreu em 29/04/2021, nos termos da Resoluçã
+o Homologatória nº 2.861/2021,
+
+Package fancyhdr Warning: \headheight is too small (71.13188pt): 
+(fancyhdr)                Make it at least 75.48192pt, for example:
+(fancyhdr)                \setlength{\headheight}{75.48192pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-4.35004pt}.
+
+[4]
+
+Package fancyhdr Warning: \headheight is too small (71.13188pt): 
+(fancyhdr)                Make it at least 75.48192pt, for example:
+(fancyhdr)                \setlength{\headheight}{75.48192pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-4.35004pt}.
+
+[5]
+
+Package fancyhdr Warning: \headheight is too small (71.13188pt): 
+(fancyhdr)                Make it at least 75.48192pt, for example:
+(fancyhdr)                \setlength{\headheight}{75.48192pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-4.35004pt}.
+
+[6]
+Overfull \hbox (0.71524pt too wide) in paragraph at lines 292--293
+\TU/Georgia(0)/m/n/12 seguintes parâmetros: (i) no período compreendido entre 1
+3/10/2020 e 29/04/2021,
+
+Package fancyhdr Warning: \headheight is too small (71.13188pt): 
+(fancyhdr)                Make it at least 75.48192pt, for example:
+(fancyhdr)                \setlength{\headheight}{75.48192pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-4.35004pt}.
+
+[7]
+
+Package fancyhdr Warning: \headheight is too small (71.13188pt): 
+(fancyhdr)                Make it at least 75.48192pt, for example:
+(fancyhdr)                \setlength{\headheight}{75.48192pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-4.35004pt}.
+
+[8] (REC - 039_2026 - GURINHÉM - TAXA ADMINISTRATIVA DA CIP - 577552.aux) )
+(see the transcript file for additional information)
+Output written on REC - 039_2026 - GURINHÉM - TAXA ADMINISTRATIVA DA CIP - 5775
+52.pdf (8 pages).
+Transcript written on "REC - 039_2026 - GURINHÉM - TAXA ADMINISTRATIVA DA CIP -
+ 577552.log".
+
+STDERR:
+
+
+RESULTADO: CONCLUÍDO
+PDF: C:\Users\Usuário 1\Documents\Inovve_Automação\TESER\SAIDA\REC - 039_2026 - GURINHÉM - TAXA ADMINISTRATIVA DA CIP - 577552\REC - 039_2026 - GURINHÉM - TAXA ADMINISTRATIVA DA CIP - 577552.pdf
+Fim: 2026-11-16T15:20:42
+

@@ -1,0 +1,919 @@
+Registro-2026-04-01
+
+Começar hoje só organizando o que eu tenho que mostrar para o Sr. Junior a fim de poupar tempo quando for mostrar pra ele
+
+Foco nas faturas da Energisa (fazer um código organizado), enquanto quando eu estiver trabalhando nas da CELPE eu faço apenas códigos específicos.
+
+Quero fazer rapidamente um código que renomeia as faturas da Energisa em prol de facilitar a manipulação dela
+
+Município_mês_ano_UC
+
+Depois que eu terminar esse código eu me volto para as minhas reclamações
+
+Coordenadas da Fatura da Energisa
+
+Mês de referência
+Dist. H.	16,45	46
+Dist. V.	81,46	230
+Largura		28,95	82
+Altura		8,37	24
+46,230,82,24
+
+Fazer requerimento para Bom Jardim de cópia de fatura
+
+09:26 Consegui finalizar o código que renomeia as faturas da Energisa, consegui fazer com que o próprio Cropper.py seja capaz de executar isso.
+
+O que eu vou fazer agora vai ser uma analise do Layout da fatura para debater com o Sr. Junior e melhorar os Crops
+
+Pronto já dei uma atualizada legal, o programa agora tem novas funções, e eu já estou novamente a par do progresso dele, vamos focar nos meus municípios
+
+
+
+---
+
+Registro-2026-04-02
+
+Hoje eu quero testar edição de documentos (principalmente os de reclamações e os de requerimentos) por meio de automação. Eu já fiz isso antes quando precisei fazer dezenas de relatórios de inspeção e termos de entrega. Vou aplicar isso no próximo documento que eu fizer, na verdade da pra aplicar hoje, com a mudança que eu vou ter que fazer da REC013 de Bom Jardim que vai ter que ser cancelada eai a numeração de todas as restantes vai ter que ser modificada.
+
+08:19
+
+Primeiro, ver se eu consigo fazer um documento látex igual ao .docx
+Quem fez os template foi o Sr. junior então eu vou ter que mostrar e e ver com ele se esse formato é passável, o ponto forte disso vai ser a facilidade e a versatilidade tanto de geração de documento quanto de atualização, mas isso vem com alguns problemas, ele é menos intuitivo que usar word e mais difícil de manipular, pra fazer o que eu estou fazendo eu preciso baixar tanto o visual code quanto o miktex, diferente do word que qualquer computador abre facinho.
+
+Consegui gerar o documento limpo e seco extraindo do docx, e como esperado ele tá uma bagunça, agora vai começar a brincadeira, detalhe, eu tenho que fazer isso muito bem organizado. por que eu to começando a fazer muita coisa em paralelo.
+Próximo passo depois de gerar o documento é fazer ele ficar igual ao original.
+
+O cabeçalho esta formatado, que compreende a imagem com logo e a data e local
+A parte seguinte já sofre variações que criam distinção entre um documento e outro.
+
+1. Tipo de documento (Requerimento ou Reclamação) - {i}/ANO - Município
+2. Unidade consumidora (Em caso do documento ser uma reclamação)
+3. Endereçamento a concessionária de energia - CNPJ da concessionária
+4. Área Clientes Governo (Constante)
+5. Assunto (tipo de reclamação ou de requerimento)
+6. Paragrafo de introdução e apresentação
+
+Raciocínio
+
+A parte inicial de todo documento que vai ser gerado começa dessa maneira. O tipo de documento é uma variável que deve ser informada pelo usuário, já que é ele quem vai dizer se ele quer fazer uma REC ou uma REQ, o município também é ele quem vai dizer qual é, a partir dai nos temos a primeira informação que pode ser inferida, o ano é só pegar a da data, já o número do doc ele vai depender dos outros, mas por precaução e por começo eu fazer isso ser inserido também, o ano não, o ano vai ser automatioc, não faz sentido você cirar um documento de uma ano anterior. a questão da unidade consumidora não tem oo que pensar, tem que ser inserida. a concessionaria é outra coisa que pode ser automatizada, mas vou deixar mais pra frente. o assunto ele vai vir de uma lista que varia tanto pra rec quanto pra req, essas listas podem ser vetores bem como todas as outras que são opções (tipo de doc e concessionaria por exemplo). o paragrafo de introdução vai ser o mesmo para um município, então ele esta imbutido na escolha de município, o que faz com que ela deixe de ser algo livre e passe a ser uma opção em uma lista.
+
+
+
+Prompt para elaboração da função que atualiza a identificação do documento
+
+Faça uma função em látex que seja capaz de criar a parte introdutória do documento. sem se preocupar com formatação no momento
+
+Função(
+	Tipo de documento
+	Município
+	Número
+	Unidade consumidora
+	Concessionária
+	Assunto)
+
+	
+	
+
+
+
+
+
+
+---
+
+Registro-2026-04-06
+
+Preciso me organizar rapidinho
+o prazo que eu tenho para entregar a formatação automática da energisa é:  dia 15 de abril (me restam 9 dias)
+
+Vou fazer aqui uma pausa na automação de fazer docs por que ela é bem grande, maior do que eu posso fazer hoje.
+
+vamos fazer algumas atividades da minha planilha.
+
+Alterações:
+
+REC 13 -> APAGADA
+REC 16 -> REC 13
+REC 19 -> REC 16
+Os demais documentos não foram alterados
+
+Ficou falatando duas atividades na minha planilha de acompanhamento, que é ppreencher a planlinha de reclamações de buriti e fazer as reclamações de consumo atípico, eu vou fazer o seguinte, vou fazer a analise de faturas do Buriti e depois vou cobrar as assinaturas das reclamações de Bom Jardim, não quero esperar muito para poder fazer isso.
+
+Missão: FAZER ANALISES DE BURITI
+
+Mudei de ideia assim que eu vi que a maior parte das faturas é scaneada
+
+Na questão do automação pra energisa eu já coloquei todas as faturas de 2025 e 2024, fica faltando o restante até 2020
+
+fazer aqui um raciocínio por alto do programa de aut0_doc
+
+ele precisa escolher entre qual vai ser a empresa que vai mandar esse doc,
+-Inovve
+-Abel
+
+A fatura da Energisa tem 4 Layouts, pelos monos é essa a quantidade que nos temos acesso. o que eu preciso é uma forma de identificar cada um deles
+
+Layout 1 - ??? ATÉ FEV_20
+Layout 2 - MAR_20 ATÉ JAN_21
+Layout 3 - FEV_21 ATÉ AGO_22
+Layout 4 - SET_22 ATÉ HOJE
+Layout 5 - Não identificado
+
+
+---
+
+Registro-2026-04-07
+
+Hoje eu quero fazer mais uso das pausas do Pomodoro, ontem meu olho e minha vista em si estava muito cansada, acho que por eu ter forçado muito, vamos desacelerar o ritmo.
+
+Não tem nenhuma atividade nova na minha planilha de acompanhamento, vou verificar se tenho alguma atualização de algum município.
+Agora que eu fiz as atualizações das reclamações e requerimentos que fora respondidos eu posso focar na automação da Energisa.
+
+A questão agora é que eu desenvolvi em casa o mecanismo que identifica qual o layout da fatura, dentro dos 5 que eu tenho acesso, vou testar no grande amontoado de faturas que eu tenho. O mecanismo de identificação de layout está dando bastante trabalho, eu to filtrando por características do slide que me são fáceis de identificar, a quantidade de página está sendo interessante, mas a questão de cor está dando trabalho ,são valores bem específicos e podem facilmente dar errado.
+Parece que eu consegui fazer esse mecanismo funcionar, , mas são muitas faturas pra, vou ter que criar um grupo de teste com umas duas de cada layout, em seguida o próximo passo é nomear os arquivos.
+Acabei de encontrar mais um layout do absoluto nada, ele é bem parecido com o 5
+
+2,98
+6,24
+81,14
+8,53
+4,39
+40,11
+29,71
+11,74
+4,39
+53,58
+121,44
+6,03
+0
+0
+82,81
+11,89
+7,54
+55,52
+56,61
+11,49
+66,5
+19,78
+56,73
+12
+0
+0
+83,37
+11,58
+1,05
+56,98
+56,36
+12
+65,55
+20,02
+56,36
+12
+62
+2,84
+60
+14
+3,83
+44,5
+41,6
+14
+13,6
+44,5
+41,6
+14
+10,56
+26,71
+90
+12
+13,8
+95
+35,86
+8
+115,69
+53,56
+50
+9,15
+
+recortes((8.442, 17.678, 229.872, 24.166))
+recortes((12.437, 113.632, 84.168, 33.262))
+recortes((12.437, 151.797, 344.040, 17.083))
+
+recortes((0, 0, 234.600, 33.682))
+recortes((21.361, 157.290, 160.380, 32.550))
+recortes((188.390, 56.037, 160.720, 33.996))
+
+recortes((0, 0, 236.190, 32.810))
+recortes((2.975, 161.430, 159.670, 33.996))
+recortes((185.710, 56.717, 159.670, 33.996))
+
+recortes((175.646, 8.046, 169.980, 39.662))
+recortes((10.850, 126.070, 117.850, 39.662))
+recortes((38.530, 126.070, 117.850, 39.662))
+
+recortes((29.917, 75.660, 254.970, 33.996))
+recortes((39.100, 269.135, 101.600, 22.664))
+recortes((327.740, 151.740, 141.650, 25.922))
+
+Amanhã a analise de QIPx faturas ddeve ser feito, eu acho que vai ser fácil é só bater as uc com a qip
+
+Eu to sendo muito chamado atenção melhor focar amanhã só nessas cidades e já pedir mais coisa
+
+
+---
+
+Registro-2026-04-08
+
+Hoje eu tenho atividades novas na minha planilha de acompanhamento de tarefas, o objetivo principal passa a ser zerar essas atividades, ontem eu falei que estava insatisfeito com o meu desempenho, hoje é dia de corrigir isso.
+
+Eu vou fazer o seguinte, para fins de monitoramento eu não vou mais cadastrar atividades na minha planilha relativos aos processos de automação, pra ser mais didático eu só vou cadastrar aquilo que se encaixar nas opções que já existem na planilha.
+
+Atualizei minha planilha de acompanhamento de tarefas, agora ela reflete exatamente o nível de progresso das minhas atividades. O objetivo agora mantem-se zerar ela, sendo as primeiras atividades fazer a analise de QIP com as Faturas para verificar se o consumo está correto.
+
+A analise do QIP em relação as faturas diz respeito a conferir se os valores de consumo do QIP são iguais aos valores de consumo da fatura, da IP estimada, essa é a condição esperada, porém pode haver casos de os valores serem diferentes, o cenário que buscamos é o em que o valor do QIP é menor que o valor da fatura, pois ai já se enquadra em cobrança indevida.
+
+Um ponto positivo é que já temos todo o histórico de consumo da IP estimada disponível em Excel graças a automação que foi usada para fazer as demais análises, o que fica restando é conseguir os valores do QIP, esses valores estão salvos em 95 planilhas separadas, felizmente parece que todas elas tem a mesma formatação e apresentam o nosso valor desejado na mesma célula, infelizmente não é o caso agora que eu verifeiquei que existe uma pequena variação das planilhas dependendo do ano, mas parece que elas seguem uma formatação que é sempre ter um célula indicando o valor contendo "CONSUMO TOTAL KWH", a ideia é extrair todos os valores em um vetor.
+
+Prompt para programa que irá fazer isso:
+Chat eu preciso de um srcipt simples em python que seja capaz de fazer o seguinte:
+1. Ele deve ser capaz de receber o endereço de uma pasta de arquivos
+2. Essa pasta contem diversas planilhas .xlsx
+3. ele deve considerar todas elas
+4. Deve ir em todas elas e encontrar as células que contem o seguinte: "CONSUMO TOTAL - KWH", Caso ele não encontre ele deve informa que não há uma célula contendo isso na planilha e pular para a próxima
+5. após encontrar a posição da célula que contém esse texto ele dever salvar o valor da célula imediatamente a direita dela em um vetor, no final esse vetor deve guardar todos os valores.
+6. printar esse vetor
+
+Esse programa ta sendo mais trabalhoso do que eu pensava, vamos diminuir o trabalho, xlsx pode dar muita dificuldade, vou transformar elas me CSV e ver se sai mais fácil trabalhar com ele.
+
+Isso ta dando muito muito trabalho, eu continuo me recusando a fazer isso iterativamente, o problema aqui é que diferente de PDFs planilhas são mais lentas de se trabalhar
+
+Consegui, apesar da dificuldade, aqui estão os vetores correlacionados de consumo e o mês referente ele, o que permitiu uma análise instantânea de todos os meses cujas faturas tínhamos, de forma bem rápida, o que resultou em apenas dois meses tendo valores que não batiam, porém os valores não eram substanciais, de qualquer maneira isso encerra essa analise,
+
+264805, 256263, 264805, 266584, 257216, 266097, 257831, 338089, 337566, 305244, 338340, 325395, 336186, 325353, 334806, 335595, 325020, 335732, 325329, 335876, 336125, 303144, 335669, 325227, 335688, 325447, 335962, 335646, 270934, 279983, 249701, 312145, 341498, 319398, 341063, 329668, 340050, 329968, 340140, 341119, 329660, 340731, 330014, 340923, 310150, 280082, 310514, 300642, 310160, 300776, 309452, 310320, 294875, 305168, 295038, 305354, 175939, 190847, 216884, 256263, 181761, 197239, 235686, 181946, 235442, 264835, 163354, 178243, 220159, 239206, 180857, 197341, 235342, 264835, 181761, 197209, 235686, 175564, 190848, 228264, 181796, 197209, 335532, 181761, 197341, 234988, 264805, 175446, 227323, 256292, 235057, 264165, 175898, 227847, 228083
+
+MAI/21, JUN/21, JUL/21, AGO/21, SET/21, OUT/21, NOV/21, DEZ/21, JAN/22, FEV/22, MAR/22, ABR/22, MAI/22, JUN/22, JUL/22, AGO/22, SET/22, OUT/22, NOV/22, DEZ/22, JAN/23, FEV/23, MAR/23, ABR/23, MAI/23, JUN/23, JUL/23, AGO/23, SET/23, OUT/23, NOV/23, DEZ/23, JAN/24, FEV/24, MAR/24, ABR/24, MAI/24, JUN/24, JUL/24, AGO/24, SET/24, OUT/24, NOV/24, DEZ/24, JAN/25, FEV/25, MAR/25, ABR/25, MAI/25, JUN/25, JUL/25, AGO/25, SET/25, OUT/25, NOV/25, DEZ/25, ABR/18, ABR/19, ABR/20, ABR/21, AGO/18, AGO/19, AGO/20, DEZ/18, DEZ/19, DEZ/20, FEV/18, FEV/19, FEV/20, FEV/21, JAN/18, JAN/19, JAN/20, JAN/21, JUL/18, JUL/19, JUL/20, JUN/18, JUN/19, JUN/20, MAI/18, MAI/19, MAI/20, MAR/18, MAR/19, MAR/20, MAR/21, NOV/18, NOV/19, NOV/20, OUT/19, OUT/20, SET/18, SET/19, SET/20
+
+Reclamação 2590
+
+Até junho de 2019 para fazer o faturamento de QIP as concessionárias usavam 11:50 minutos mais ou menos, ppara o cálculo, porém foi lançado uma norma (2590) que tabelo o horário que deve ser usado para cada cidade, a análise aqui é conferir se em algum mês após o período de vigência da norma o valor de horas não foi atualizado.
+
+Eu aproveitei a mesma automação para extrair as horas do QIP, estranhamente não houve nada a se reclamar, deixei isso claro na planilha de acompanhamento de tarefas e é isso
+
+Detalhe que eu não estou fazendo nenhuma atividade relacionada a Pinhão nem Buriti que envolva as faturas por que elas ainda não são processáveis.
+
+Próxima missão é fazer as contestações de teses. São elas:
+
+REQ_007_2025 - Solicitação de indicadores de qualidade -IP estimada
+REC_004_2026 - Enquadramento IP - 414285
+REC_006_2026 - Enquadramento IP - 419575
+REC_007_2026 - Enquadramento IP - 5486877
+REC_008_2026 - Enquadramento IP - 9093617
+
+São 5, vou focar nas de enquadramento IP pois são 4 e eu acredito que as contestações vão ser semelhantes.
+
+Na verdade, enquanto o João não está presente, para que eu possa solicitar tanto um exemplo de contestação, quanto auxilio, eu posso fazer a análise do QIP de Pinhões para a 2590, já que não precisa das informações da fatura.
+
+A análise foi muito rápida por que o QIP de Pinhão é muito simples,  
+
+Mas agora eu posso fazer outra analise, em Bom Jardim, a de custo de disponibilidade
+
+30 50 100
+Mono, bi, tri
+
+Dimensões fatura da neoenergia
+4,85 47,72 25,02 6,94
+13.7,135.2,70.9,19.6
+
+39.68 254 24.9	10.9
+ 112.4,719.5,70.5,30.8
+
+165.02 43.05 30.95 27.90
+467.5,121.9,87.6,79
+
+Então ficou parado na questão de renomear os arquivos, para depois fazer a extração de informação
+
+
+---
+
+Registro-2026-04-09
+
+A última coisa que eu estava fazendo antes de ir embora ontem era a análise de custo de disponibilidade de Bom Jardim, se me lembro bem parei na parte do Cropper que renomeia os arquivos. bem isso conta como uma das atividades da minha planilha de acompanhamento, então vou terminar.
+
+Coordenadas  - CELPE - Dados do Cliente
+6,01 42,86 83,95 39,92
+17,121.4,237.8,113.1
+
+Coordenadas  - CELPE - MÊS/ANO
+164,72 71,9 30,95 10,92
+466.6,203.7,87.7,31
+
+A May me pediu pra rodar algumas faturas de Jundiá no programa apor que as faturas de lá também são da CELPE, eu formalizei agora a Função de renomear do Cropper, está funcionando lisinha, agora já da pra pegar as informações.
+
+As análises que podem ser facilitadas com a extração de dados das faturas são a de consumo atípico e faturamento por média que é possível a partir do histórico de consumo, a de enquadramento por meio da comparação dele com o destinatário, e o de custo de disponibilidade que é o que eu estou tentando fazer, também da pra fazer o de abatimento de IR, que só é valido para IP.
+
+Então os dados que eu quero da foco agora é o histórico de consumo, o destinatário, o enquadramento,
+
+Uma coisa que eu tenho que aplicar é colocar recortes de conteúdo que podem variar a quantidade de linhas entre recortes de quantidade de linhas constantes, isso vai facilitar quando eu usar marcadores
+
+- Faturamento por média		HISTÓRICO DE CONSUMO
+- Enquadramento IP		CLASSIFICAÇÃO + DADOS + ENDEREÇO
+- Abatimento de IR		DESCRIÇÃO + MEDIÇÃO (pra saber se é IP estimada)
+- 2590				QIP
+- Consumo atípico		HISTÓRICO DE CONSUMO
+- Custo de disponibilidade	CONSUMO + CLASSIFICAÇÃO + HISTORICO DE CONSUMO
+
+Com o que o Cropper já entrega é possível fazer 4 análises, vamos cuidar nisso agora indo para o Texter.
+
+O Texter foi atualizado, porém quando eu estava tentando atualizar o analaiser e o tabelaizer eles não estavam funcionando tão bem assim, vou tentar fazer com que o texter já gere logo a planilha, afinal a analise anterior que eu fiz em bom jardim foi toda nele.
+
+Vou interromper aqui por hoje, eu consegui fazer a lista de enquadramento com ucs ficou faltando fazer a de histórico, eu gastei meus últimos neurônios nela, deve ter algum jeito mais simples de fazer ela, mas eu vou precisar de um tempo sem pensar nisso,m o bom é que quando eu terminar isso eu vou poder aplicar em qualquer outra da NEO, diferente de antes que só fiz ppra favorecer a analise de bom jardim.
+
+---
+
+Registro-2026-04-10
+
+Hoje vou começar terminando a atualização do Texter para que ele consiga gerar a planlinha de histórico de consumo.
+
+FInalizei agora a atualização do código que permite gerar tanto a planilha com os enquadramentos quanto a planilha de histórico de consumo, a questão aqui é que se for rodar o texter em outra concessionaria que não a NEOenergia acho que ele não roda, vou fazer o seguinte, organizar o código pra ele ficar polido e preparar alguns arquivos para eu enviar para mim para poder terminar o programa pra energisa em casa. vou deixar pra perto da hora de ir embora organizar os arquivos pra mandar para mim, vou fazer a analise de custo de disponibilidade
+pra isso eu vou precisar ver o consumo de todas as de iluminação e o valor faturado, e ver onde o valor faturado vai ser menor, na verdade, basta quais as ucs
+
+103 160.85 16.98 19.98
+291.8,455.68,48.1,56.6
+
+103 192.49 16.98 15.45
+291.8,545.32,68.48,43.76
+
+---
+
+Registro-2026-04-14
+
+Semana de 4 dias
+
+Hoje vou fazer as analises de Pinhões usando o código que eu adiantei em casa.
+A situação atual da automação da Energisa é que o Cropper está finalizado para ela, ele agora consegue fazer os cortes para cada um dos 7 layouts e também consegue renomear os arquivos de forma que a consulta fica mais fácil.
+A questão agora é terminar o Texter que vai ganhar a função de além de editar o texto do Poppler, gerar os documentos para facilitar as analises de fatura.
+
+Tirando o Layout 7 que eu esqueci de fazer o corte do histórico de consumo os outros layouts já estão com a formatação do texter feitas, o que fica faltando é gerar as planilhas
+tem a de listagem das ucs indicando as infomações basiicas como fornecimento classificação endereço, a tabela de histórico de forenncimeto, da pra fazer também um atabela de histórico de indicadores de qualidade mas esa eu ainda não usei
+
+To preocupado que hoje eu não finalizei nenhuma atividade de verdade hoje, eu tenho que levar esse programa pra frente tanto pra poder usar como pra eu poder focar nos meus municípios, 
+
+Seguinte, eu tenho uma matriz, cada vetor dela possui a seguinte estrutura:
+[indeitificação, tuplas...]
+
+as tuplas estão organizadas da seguinte maneira:
+(MÊS/ANO,Valor)
+em que o mês está abreviado em 3 letras e o ano apresenta apenas os últimos dois dígitos.
+e o valor é um numero qualquer
+
+eu quero que a matriz fique da seguinte forma
+1. as tuplas devem estar em ordem cronológica
+2. todos os vetores devem ter o mesmo tamanho e valores faltantes devem ser completados por "UNK"
+3. deve ser criado um vetor inicial nessa matriz contendo os MÊS/ANO correspondentes em ordem cronológica considerados em todos os vetores
+4. as tuplas devem ser transformadas apenas no valor correspondente
+
+No final das contas que quero transforma a matriz original em uma matriz organizada que mostra qual o valor referente a cada data de cada identificador
+
+Bom dia, May!
+Gostaria de saber se seria possível realizar uma compensação de horas, semelhante ao que fizemos anteriormente. Eu gostaria de compensar o dia 20/04 (segunda-feira). Como dia 21 é feriado, eu pretendia viajar para o Piauí para o aniversário da minha mãe.
+Se for possível, estou à disposição para compensar essas horas em qualquer dia desta semana ou da próxima.
+
+Pronto o Texter agora gera duas planilhas, com elas já da pra fazer analises de
+QIPxFatura
+Consumo Atipico
+Enquadaramento
+Custo de disponibilidade
+
+Agora eu estou um pouco mais tranquilo, apesar de eu não ter feito nada relativo as cidades, como eu conseguir fazer a automação ser usável, eu posso fazer as atividades relativas as analises de Pinhão em casa, e já vai servir com teste para qualidade do resultado entregado. mas como eu não sou besta vou começar agora
+
+Fiz qaui por alto uma analise de enquadramento e nenhuma UC apresenta pprobelmas
+
+---
+
+Registro-2026-04-15
+
+A partir de hoje eu vou ficar responsável com todos os municípios da HLA e Ruda (Thamires e Ruda), o que é bastante coisa então eu vou ter muito mais trabalho.
+A prioridade que me foi passado é que foi feito muito trabalho (requerimento e reclamação) por parte da HLA mas não foi feito o acompanhamento disso.
+Ruda fica responsável por dois estados, Paraíba (33 municípios) e Rio Grande do Norte (1 município). HLA fora do Ceará fica com dois estados também Mato Grosso do Sul (1 município) e Paraíba (3 municípios), o que me totaliza 38 municípios.
+
+Primeira atividade que eu peguei pra fazer hoje é ver a planilha de acompanhamento da HLA pra ver o que precisa ser passado pra frente.
+A forma como eu vou fazer isso vai ser por municípios, no final eu quero saber a quantidade de teses que tem que ser passada pra frente e ter a planilha atualizada.
+
+Ambos os emails dessas empresas são outlook, a Larissa pediu para eu avisar se encontrar qualquer comprovante de pagamento quando estive vendo os e-mails.
+Consegui fazer o login na conta da Ruda, mas estou com dificuldades de fazer login na da HLA, o Nick me ajudou, a questão era logar no aplicativo do outolook sem ser no site.
+
+Ao fazer a atualização da REC_002_2026_ARARUNA primeiro que ela foi indeferida, a Energisa alegou que a responsabilidade da retenção do IR é do município e que eles lançaram uma circular (Circular nº 001/2023) que avisa sobre essa obrigatoriedade e faz a requisição de dados dos municípios, alegando que o muncípio nunca respondeu. Eu bati logo essa duvida com a Larissa aproveitando que ela estava perto da mesa, a questão é que todas as reclamações de retenção de IR estão sendo indeferidas, ou seja, não é um caso isolado, as instruções para essa situação é marcar como pendente contestação, apos a elaboração de um modelo de resposta é que novas atitudes serão tomadas sobre.
+
+Eu aiinda não sei como passar teses para a segunda instância, nem como vverificar o acompanhamento delas.
+
+Meu árecer sobre minha atualição da planilha de Arurana, el de fato tem 3 pendências realmente latentes combrança de dois memoriais de calculo e a contestação da retenção de IR, o restante do material vai se provar completo ou não quando eu fizer as análises.
+
+Nesse processo de atualização eu tenho que começar a ter uma abordagemm mais linear, eu não posso ficar voltando em itens que eu já vi só por que eu não tive certeza de ter feito o processo correto, eu tenho que largar de tentar lembrar de tudo e focar em confiar na planilha e manter ela atualizada, minha preocupação é manter os dados dela confiaveis
+
+Eu to perdendo um pouco do foco aqui, to querendo já organizar as pastas e arquivos do Drive de cada município, melhor foocar só em atualizar a planilha
+
+algumas teses estão na ouvidoria da concessionaria ou da ANEEL, preciso saber como verificar isso
+
+Eu to com a vista bem cansada e com muita coisa na cabeça, então é um bom momento pra eu escrever aqui e organizar esses pensametos, vamos lá algumas coisas que estõa me preocupando são o fato de eu ainda não saber como passar uma tese pra próxima instancia e como contestar, por um lado eu fico tranquilo quee assim que eu souber fazer isso uma vez eu vou saber fazer as próximas, segundo, atualização de Email é muito cansativa, eu não tenh condições de ficar vasculhando a caixa de emails o tempo todo, pessoalmente eu acho a estrutura dos e-mails péssima, eu vou elborar alguma solução, eu quer organizar as pastas do drive, diferente dos emails é algo mais material e que eu vou ter que trabalhar mais com, posso pensar em uma forma tando de organizar quanto de deixar organizado, o probelma que eu vejo é só esse começo, a ideia é deixar organizado e apenas manter, posso peensar em soluções de organização apenas para serem executadas uma vez, como renomear ou criar pastasas panilhas de acompanhamento não estão sendo um problema de preencher, apesar de que elas custam bastante tempo, outras coisa que eu tava pensando é na questão das analises, eeu to responsavel por 28 municipios, eu so vou poder começar a fazer analises quando eles estiverem organizados.
+
+Eu estou em um nívvel de cansaço visual que eu não consigo me concentrar em muita coisa agora, 
+
+
+Progresso na planilha
+HLA
+ARARUNA - OK
+LUCENA - OK
+PEDRAS DE FOGO - OK
+MIRANDA = SEMI OK (ENERGISA DE LÁ É RUIM)
+RUDA
+AGUIAR-PB - OK
+
+
+---
+
+Registro-2026-04-16
+
+Hoje eu vou ficar 3 horas a mais, não estou nem um pouco afim de fritar meus neurônios, vou seguir o meu pomodoro bem direitinho, aproveitar o tempo extra que eu vou ficar para me organizar e pegar o fluxo. Vou começar isso fazendo uma geral nos meus arquivos. Certo agora meus arquivos estão um pouco mais organizados.
+Eu tive uma ideia quando ontem para um problema que eu tenho que é ficar me esquecendo algumas particularidades das minhas atividades, por sorte eu escrevo sobre elas, o problema é a consulta e organização, a ideia aqui é uma AI que possa usar como referência os arquivos do meu diário, além de usar a internet, vou fazer um prompt para saber se tem.
+
+Promt - Ferramenta AI de consulta
+
+Chat eu estágio em uma empresa que faz consultoria para prefeituras e escrevo um diário de trabalho, que cvontem diversas informações que eu anoto para revisitar depois, o problema é que a forma como eu faço isso da muito trabalho, quero saber se existe alguma forma de usar uma AI para usar como consulta, sendo que essa AI usa minhas anotações e a própria internet como referência. 
+
+Não foi gerado nenhuma novidade, a partir de hoje eu vou começar a usar o notebook LM como ferramenta de trabalho para consultar minhas anotações e outros documentos também. Essa primeira parte do meu dia está sendo focada mais em organização, 
+
+
+A primeira atividade que eu vou fazer hoje vai ser uma análise, no caso análise de QIP de Lucena, eu preciso ver se o valor de faturamento do QIP coincide com o das faturas. eu aproveitei minha pausa de pomodoro para pensar no processo e uma coisa que eu tenho que definir é a melhor organização para as pastas de municípios, já que eu estou responsável por elas e não tem nenhuma regra ou protocolo para como eu tenho que organizar elas eu vou fazer da forma  que eu achar melhor, eu posso começar apenas com uma cidade e depois eu aplico a todas as que eu for manipulando, para fazer a analise do QIP eu tenho que ir na pasta da HLA dos municípios de fora do Ceará que a empresa que toma de conta de Lucena, em seguida eu tenho que ir na pasta do estado da Paraíba, que é onde fica Lucena, sendo que a HLA além do Ceará toma de conta de municípios de mais dois estados, Paraíba e Mato Grosso do Sul, dentro da pasta de Lucena eu tenho que ir atras do QIP e das faturas, os QIPs apresentam uma formatação que varia dependendo da concessionária e do estado, e é importante eu começar a entender os elementos dela pois assim eu vou ser capaz de dizer quando um QIP é suficiente para analise ou não, me tornando apto a dizer se um requerimento de QIP foi respondido por completo ou parcialmente, já as faturas eu vou precisa do histórico de faturamento da IP estimada, felizmente meu código já é capaz de gerar isso.
+
+Eu preciso da seguinte automação, é besteira mas vai me poupar bastante tempo, sempre que eu começo uma atividade eu tenho que registrar o horário na planilha de acompanhamento de tarefas, e isso apesar de ser pequeno, é repetido bastante ao longo do dia então no final das contas consome bastante não só do meu tempo mas também me causa um cansaço mentalç, eu quero uma forma simples de registrar na planilha a data e horário atual, e eu quero que seja feito com o mínimo de comando possível, quero que seja selecionar a uma célula e apertar um botão, existe alguma forma de fazer isso no Excel?
+
+Que maravilha, conseguir fazer a automação acontecer, agora toda vez que eu for inserir o horário de inicio e fim de um atividade eu posso usar o atalho "ctrl + shift + T" para registrar na célula selecionada. Enfim de volta a análise de QIP, um coisa aqui que eu percebi é que a atividade junta tanto a analise de perda nos reatores quanto a de QIPxFatura que é a análise em que eu tenho que comparar os valores de faturamento de ambos documentos, Vou fazer essa separação.
+
+Na questão de organização eu já me deparo com uma dúvida onde deve estar os documentos de QIP, na pasta de documento ou na pasta de requerimentos junto com o requerimento de aolicitação de QIP, vamos decidir isso agora.
+
+Prompt - Organização das pastas de município
+
+Chat como eu já falei estou estagiando em um empresa que presta consultoria para prefeituras no ramo de energia elétrica, e algo que eu estou querendo trabalhar agora é a organização das pastas dedicadas a cada município, atualmente elas estão compostas de 3 partes principias, os documentos, os requerimentos e as reclamações, a questão é qual seria a melhor maneira de organizar essas subpastas, alguns tipos de arquivos que trabalhamos com frequência são faturas, contratos, e-mails, as reclamações e requerimentos também são PDFs , os emaisl de resposta e comunicação também são salvos em pdf, docs em word, e muito em breve documentos em látex também (apesar de no momento ainda não termos nenhum), quero que você elabore uma forma de organizar esses tipos de documento, algumas dúvidas que eu tenho por exemplo são em onde colocar os documentos de resposta dos requerimentos, como dados de QIPS e memoriais de calculo de respostas de reclamações, histórico de consumos de resposta de requerimentos etc.
+
+Apesar de eu achar que essa preocupação é válida, a forma como eu estou tentando resolver não, vai ser algo mais fazendo e melhorando do que parar pra pensar e aplicar.
+
+Quando eu fui ver as possíveis pastas que poderiam conter o QIP (paste de QIP em documentos e a pasta do requerimento 004_2026) ambas possuíam arquivos porém diferentes. a que melhor se enquadra no que e necessito para análise é o conteúdo da pasta do requerimento, ela possui diversos documentos cada um de um mês, a analise vai ser a comparação desses valores totais com os da fatura.
+
+Eu quero transformar esses documentos PDFs em uma planilha organizada, para isso eu vou usar o Poppler pra extrair o texto
+
+Fazer relatório de pagamento, sempre quando chega comprovante de pagamento temos que fazer esse relatório, se for um valor muito baixo nos podemos esperar juntar uns maiores para fazer o relatório em conjunto.
+Certo eu fui parado das minhas atividades para executar a elaboração do relatório de pagamento referente a um recibo recebido ontem da cidade de Catolé da Rocha - PB, vai ser a primeira que realizo esse tipo de atividade, não parece ser difícil e eu não quero encarar como se fosse também, o único alerta que tive foi referente a deixar claro que o pagamento foi feito em duas instâncias e atual já é a segunda, além disso o outro cuidado que eu tenho que tomar é o de preencher corretamente as datas, e logo após atualizar a planilha de acompanhamento.
+
+Fui questionado quanto a minha planilha, então vou verificar aqui o que eu fiz cada dia, aqueles que não tem nenhuma atividade eu vou verificar.
+
+10/04
+07/04
+03/04 - Feriado
+
+Voltei a fazer a analise de QIP x Fatura e isso tá começando a me tirar do sério, mas eu vou conseguir fazer isso, vamos lá eu to tendo diversos problemas com o Excel, e com a extração de informações.
+
+Referente às análises do município de Lucena, informo que a amostragem atual de faturas é insuficiente para uma verificação de QIP versus Faturamento aproveitável, evidenciando-se ainda uma inconsistência onde todos os valores analisados apresentaram diferença negativa, contrariando a expectativa de valores de QIP menores que os faturados. Quanto à análise de perdas no reator, a tarefa já foi executada pelo João, restando apenas o aguardo do documento assinado para a formalização da reclamação. No que tange à análise da Resolução 2590, embora os QIPs omitam a carga horária, realizei o cálculo reverso para extrair o tempo de utilização e identifiquei um resultado atípico de 10,71 horas diárias em alguns casos, valor que diverge das 11h29min estipuladas para a localidade; portanto, a investigação retornou ao estágio inicial, sendo imprescindível solicitar novos históricos à concessionária e contestar o requerimento de QIP devido à ausência da memória de cálculo referente às horas utilizadas.
+
+Uma coisa aqui que eu pensei é que existe um número limitado de análise a serem feitas em cada município, então eu posso fazer uma checklist pra saber quais foram feitas em cada município, sendo elas
+
+1. Consumo Atípico: Identifica quando o consumo de um mês destoa significativamente da média histórica ou da curva de consumo da Unidade Consumidora (UC), o que pode indicar erro de medição da concessionária
+2. Faturamento por Média: Verifica se houve cobrança baseada na média de consumo por mais de três meses consecutivos, prática que é proibida por lei
+3. Enquadramento (IP ou SAE): Analisa se Unidades Consumidoras que possuem função de Iluminação Pública (IP) ou Saneamento (SAE) estão indevidamente classificadas em outras categorias, como "Poder Público" ou "Serviço Público", visando a correção da tarifa
+4. Abatimento de IR (Imposto de Renda): Confere se as faturas apresentam o desconto obrigatório de IR, que deve ser aplicado em todas as faturas a partir de março de 2022
+5. QIP x Fatura: Consiste em comparar se os valores de consumo registrados no Quadro de Iluminação Pública (QIP) são idênticos aos valores de IP estimada informados na fatura. O objetivo é identificar cobranças indevidas quando o valor no QIP é menor que o faturado
+6. Análise da Norma 2590: Verifica se a concessionária atualizou o valor de horas para o cálculo do faturamento do QIP conforme a tabela específica para cada cidade, após a entrada em vigor da norma em junho de 2019
+7. Custo de Disponibilidade: Analisa casos em que Unidades de IP são cobradas pelo valor mínimo mensal (30, 50 ou 100 kWh para sistemas mono, bi ou trifásicos). Por norma, a IP deve pagar apenas o que foi efetivamente consumido, mesmo que o valor seja inferior ao mínimo de disponibilidade
+8. Perdas nos Reatores: Verificar se as perdas condizem com as perdas dos reatores segundo as normas técnias do mesmo.
+
+Bem eu finalizei as análises, foi custoso, demorado, mas deu bastante raciocínio, próxima atividade que eu vou fazer vai ser atualizar na planilha que é preciso contstar o requerimento de qip, pois ele ta bem ruim.
+
+Pronto o requerimento foi respondido dia 24/03/2026, dúvidas primeiro como elaborar o documento, segundo anexos, terceiro enviar como resposta o passar pra ouvidoria.
+Minhas respostas, Elaborar 100% baseado em outras coisas e não criar nada, segundo, copiar o anexos, terceiro, responder no o email de resposta do requerimento
+
+python -m PyInstaller --onefile --windowed integralaiser.py
+
+Pronto já ta dando meu horário eu vou só anotar o que ficou aqui pra fazer amanhã, tenho que fazer o relatório de recibo de pagamanto pra Malta (rec 007/2025), tentar novamente fazer a analise de fatura x QIP com o hiastorico de b4a que ai vai da certo, e passar  pra frente as reclamações de lucena de cobrança do memorial de calculo.
+
+---
+
+Registro-2026-04-17
+
+Hoje eu quero disponibilizar o Integralaiser versão Energisa, vamos ver se eu consigo.
+As coisas estão indo bem para o Integralaiser, estou apenas fazendo o polimento, ele já funciona, apenas o resultado dele que precisa de um refino eu diria stético, não basta um coisa ser feita, ela precisa ser bem feita, ou pelo menos parecer que foi bem feita.
+Mas agora eeu to deixando o Cropper rodar, vou fazer umas 3 atividades e voltar pra polir o Texter.
+Vou fazer o relatório de pagamento de Malta.
+
+Vou começar a adortar aqui uma hábito, que é começar e terminar as coisas
+
+acabei de terminar o relatório de pagamento, infelizmente eu não consegui terminar o processo de automação que criaria ele, isso vai levar mais tempo, o que eu vou fazer agora vai ser a atualização que a Larissa deixou no grupo, só de duas cidades
+
+O que ela enviou foi um checklist de reclamações, vou ter que deixar essas duas cidades sem pendências, no caso eu não vou fazer nenhuma, vou apenas atualizar tudo que eu puder.
+As cidades da vez são:
+ARARUNA
+BREJO DO CRUZ
+Vamos lá
+
+Reclamação 001/2025 - Perda nos reatores (fluorescente)
+
+Eles deferiram ela em primeira instância no dia 04/02/2026, porém eles não deram nenhuma data de retorno então nos passamos pra ouvidoria (2ª instância) no dia 04/03/2026, no caso só que não recebemos nenhuma resposta da ouvidoria, nem se quer o protocolo. e isso já faz mais de um mês, o que eu estou inclinado a fazer é passar para a próxima instância, o seja, passar pra ANEEL.
+
+Reclamação 006/2025 - Enquadramento IP já corrigido 
+
+Fizemos a reclamação dia 04/11/2025, ela foi protocolada por eles dia 06/11/2025 e deferida no dia 11/11/2025, nos cobramos o memorial de cálculo dia 15/01/2026, e não tivemos resposta nenhuma. Foi passado para segunda instância a cobrança do memorial de cálculo no dia 02/02/2026 e novamente no dia 17/04/2026 (por engano), de qualquer maneira fica restando, passar para a ANEEL
+
+E-mail para a ouvidoria:
+
+Solicitamos o envio do memorial de cálculo, referente aa reclamação 006/2025 de ARARUNA, com numero de protocolo 197344443, porem a solicitaão do memorial não foi protocolada
+
+Fui garoto, fiz uma solitação repetida, de qualquer maneira o próximo passo é fazer solicitação na ANEL, 
+
+Reclamação 007/202 - Enquadramento IP já corrigido
+
+Ela cai no mesmo problema da reclamação 006/2025, a questão aqui é que eu identifiquei que ao invez da passagem para segunda instância do pedido de memorial de calculo, ter sido feita emcaminhando o email para a ouvidoria, foi feito outro como de primeira instância, o que por um lado sustenta a passagem para segunda instância desse.
+de qualquer maneira ambas teses estão na ouvidoria da concessionaria, ao passar do prazo de um mês elas devem ser passadas para a ANEEL sem falta.
+
+Vamos lá acabei de ter uma conversa com a Larissa, a missão agora é fazer os requerimentos de Ribeirão e depois atualizar a planilha de reclamação, que não é a mesma de teses
+
+---
+
+Registro-2026-04-22
+
+Vou começar logo o dia fazendo a atualização da planilha de checklist de reclamações que é uma atividade que tem que ser feita todo dia, vou fazer para 4 cidades e partir pra próxima atividade.
+
+Cidades que serão atualizadas hoje
+CONCEIÇÃO - Atualizada
+LASTRO - Atualizada
+LUCENA - Atualizada
+MIRANDA - Atualizada
+
+A Larissa está mexendo na minha planilha de tarefas agora então eu vou só deixar aqui registrado o horário que eu finalizei a atualização da planilha de checklist das reclamações 22/04/2026 09:46, e um resumo para as observações:
+
+Atualizei a planilha de checklist de reclamação de quatro cidades (Conceição, Lastro, Lucena e Miranda). As que já possuíam algum registro foram atualizadas, enquanto aquelas que ainda não tinham foram cadastradas. Não foi realizada a inclusão de análises que ainda não foram feitas, como, por exemplo, a análise de QIP x Fatura. Por isso, a ausência de uma reclamação deve ser interpretada como uma análise ainda não realizada; quando ela for feita, será registrada na planilha, mesmo que o resultado não aponte nenhuma reclamação a ser feita.
+
+Próxima atividade que eu vou fazer vai ser a correção dos requerimentos iniciais de Ribeirão, primeir eu vou ler as correções que ela me passou:
+
+1. Adição do CNPJ da Concessionária
+2. Excluir a frase que solicita envio dos documentos pelo e-mail específico
+3. Adicionar no REQ_001/2026 o seguinte ponto como último parágrafo:
+	"7) o envio, para o e-mail mencionado no item 5, dos últimos e-mails encaminhados ao município, contendo informações sobre o Quadro de Iluminação Pública (QIP), os valores recadados pela Contribuição de Iluminação Pública (CIP) e as Faturas de Energia, referentes aos últimos 3 meses."
+4. Alterar os itens do tópico 3 da REQ_001/2026 para:
+	a) Instrumento de Procuração que confere poderes à Sra. Ana Lívia F. Dias para representar o município contratante perante a Distribuidora de Energia Elétrica e a ANEEL, acompanhado dos documentos complementares, tais como o kit prefeito, o contrato social da empresa contratada e o documento de identificação do representante legal (Anexo I).
+	b) Contrato de Prestação de Serviços (Contrato de Mandato) celebrado entre o município e a empresa HLA Serviços e Soluções LTDA, bem como a respectiva publicação no Diário Oficial dos Municípios do Estado de Pernambuco (Anexo II). 
+5. Alterar contagem de meses para 112 (ao invés de 109)
+
+Essas foram as únicas alterações que ela pediu, a ideia aqui é deixar isso organizado utilizando o Latex, eu vou ser mais objtivo aqui, não quero criar a solução para todos os requerimentos, apenas fazer isso aqui mais rápido
+
+Estrutura dos requerimentos
+
+Introdução > Legitimidade > 
+
+legenda da tabela do requerimento 008
+
+Período de referência (mês/ano)	Montante arrecadado da CIP/COSIP (R$)	Montante cobrado para a arrecadação da CIP/COSIP (%)	Lesgilação que contém previsão de encontro de contas (número da lei e dispositivo)	Meio de cobrança utilizado (fatura de energia, nota fiscal, boleto, etc)	Realizado encontro de contas (sim ou não)
+
+Finalização da revisão dos requerimentos inciais de ribeirão as 13:33
+Estou atualizando agora minha planilha de atividades, eu já tenho agora um caminho meio andado para fazer a automação de alguns requerimentos.
+
+Bem agora já ta muito tarde pra eu começar a fazer qualquer coisa, mas pelo menos meu acompanhamento de tarefas ta indo legal, acho que algumas atividades podem ser resolvidas com uma mesma automação,
+
+---
+
+Registro-2026-04-23
+
+Começar hoje fazendo uma correção rapidinha dos requerimentos iniciais de Ribeirão, onde eu tenho que por em alguns deles o Número da IP estimada, minha dúvida só é como eu vou por se eu não sei e a gente não tem nenhuma fatura dela ainda pra eu saber, eu estava enganado, já temos algumas faturas sim.
+8:00
+Achei o número da UC da IP estimada 4129361
+os requerimentos que precisam que ele seja inseridos são:
+002, 004, 006, 007, 008, 009 e 010
+Pronto terminei as 08:46, só demorou mais por que eu inventei de usar minha automação, mas tudo bem
+
+Vou atualizar agora a checklist de reclamação de mais municípios e fazer atividades da minha planilha de tarefas
+
+Próxima concessionária vai ser a da COELBA
+
+Reunião com o Sr. Junior hoje
+Zerar o da Energisa até dia 29/04
+
+Pontos da reunião
+1. Observação, elas não tem indo muito ao Sr. Junior com dúvidas, ele entende isso como a concessionaria fazendo tudo direitinho ou que elas estão conseguindo resolver os problemas sozinhos,
+2. Mayara está acompanhando o preenchimento da planilha de Checklist de reclamações
+3. Tentando entender a planilha de checklist de reclamações
+4. Tarifa proporcional, é uma reclamação que ainda não foi passada pra todo mundo, que tem que ser passada
+5. Análise de parcela DIC/2, tem 52 cadastros,
+6. Mês civil
+7. May sendo cobrado no privado, pedindo um estagiário para privado. por que era para ela ficar só no privado, e ela ta tomando de conta também dos municípios, (clima tenso)
+8. Falas do Junior para May "Foque nos privados", para ela não se preocupar com coordenação de municípios
+9. Mayara foi liberada dessa reunião pra poder focar nos privados
+
+Explicação da tarifa proporcional
+art. 173 da resolução 1000
+apartir de ontem teve um reajuste
+vamos supor que a tarifa era 1 e agora passou pra 1,043, vamos supor também que o período de leitura do cliente vai do dia 30 ao dia 31, tem que ver se na resolução o reajuste começa no dia 22 ou 23, ai são 9 dias com a tarifa nova, e o resto com a tarifa antiga, e como a gente calcula pela media geométrica, ta na norma nesse artigo indicado. Verificar se o calculo das faturas foi feito dessa maneira. reajuste tende a acontecer todo ano em um mês especifico para cada concessionaria, seria bom também ter uma planilha com a data de reajuste anual, há também situações de reajuste excepcionais, mas ai vai ter uma resolução 
+
+Então a questão da tarifa proporcional é o calculo do tributo em cima do valor unitário, pra isso é prefico conferir o calculo, e ter a resolução homologatória de cada ano de cada concessionária fazer apenas da IP estimada, por que é o que rende mais já tem o modelo
+Custo de disponibilidade
+mês civil - a resolução 888 de 2020, ela estabelece que só vale para grupo A e IP estimada, resolução 1000  art 261, toda fatura que for grupo A não pode ter leituras de dois meses, art 281 ele garante o dever da concessionaria em faturar pelo mês civil tanto grupo A quanto Unidades em que a concessionaria optou por não ter medição (IP estimada), por que isso é importante
+isso influencia na quantidade de dias e na questão das bandeiras e PIS/COFINS, que podem mudar de um mês para o outro. ela pode alegar que compensa em outra. mas pela norma não era pra estar errado de jeito nenhum. Já temos modelo desse mês (com o Anderson) já por na lista de análises isso so vale de agosto de 2020 pra frente
+
+Retenção de IR
+Se aplica a todas as unidades, resolução 10000 tem um artigo que diz que o cliente não tem a obrigação de dar uma informação pra concessionaria que ela já tem acesso, não sabemos qual, mas tem, nesse caso a retenção se aplica a todas UCs, e eles sabem disso.
+
+Miranda tão cobrando iluminação publica na conta, verificar a lei municipal pra saber se isso faz sentido até porque (Não faz sentidno um município cobrar taxa de luz pra si mesma)
+
+Lastro, Salgado ddo São Felix, Serra negra do Norte, 
+
+TER A RESOLUÇÃO HOMOLOGATÓRIA DE CADA ANO DAS CONCESSIONÁRIAS
+
+A reunião com Sr. Junior foi bem legal, agora vamos focar no trabalho, com acabou um pouco tarde eu vou só organizar aqui uns arquivos e terminar a a atualização da planilha de checklist
+
+
+
+
+Meu computador ta muito desorganizado, muito mesmo, principalmente a pasta de automação, isso já ta dando muito trabalho, vou tirar as ultimas horas de hoje pra organizar isso de vez.
+
+Estruturação da pasta de projeto, 
+
+---
+
+Registro-2026-04-24
+
+Como eu não tenho que começar o dia hoje fazendo atualização de requerimentos eu quero focar em finalizar a atualização da planilha de checklist de reclamação, até por que depois da reunião de ontem eu vi que tenho que corrigir algumas coisas.
+
+Precisa-se adicionar PEDRAS DE FOGO, SALGADO DE SÃO FELIX, SERRA NEGRA DO NORTE no Checklist de reclamações
+
+Minha lista de municípios completa:
+
+ARARUNA			FEITO
+BREJO DO CRUZ		FEITO
+CONCEIÇÃO		FEITO
+LASTRO			FEITO
+LUCENA			FEITO
+MIRANDA			FEITO
+PAULISTA		FEITO
+PEDRAS DE FOGO		FEITO
+SALGADO DE SÃO FELIX	FEITO
+SÃO BENTO		FEITO
+SÃO JOSÉ DE ESPINHARAS	FEITO
+SÃO JOSÉ DE SABUGI	FEITO
+SERRA NEGRA DO NORTE    FEITO
+
+Depois de muita luta, consegui os requerimentos assinados para o município de Ribeirão. eu já estou pronto pra enviar os e-mails, só preciso de uma conferida do João nos Anexos pra e no texto, pra saber se tá tudo tranquilo.
+
+Enquanto isso vamos ver como está minha planilha de acompanhamento
+
+Prezado(a),
+Segue REQ_001-2026_RIBEIRAO_INCLUSAO-NA-LISTA-DE-EMAILS para protocolo e demais providências.
+ 
+Atenciosamente,
+Representante do Consumidor
+
+Prezado(a),
+Segue REQ_002-2026_RIBEIRAO_HISTÓRICO-B4A para protocolo e demais providências.
+ 
+Atenciosamente,
+Representante do Consumidor
+
+Prezado(a),
+Segue REQ_003-2026_RIBEIRAO_TOI'S-PAGOS para protocolo e demais providências.
+ 
+Atenciosamente,
+Representante do Consumidor
+
+Prezado(a),
+Segue REQ_004-2026_RIBEIRAO_SOLICITAÇÃO-QIP para protocolo e demais providências.
+ 
+Atenciosamente,
+Representante do Consumidor
+
+Prezado(a),
+Segue REQ_005-2026_RIBEIRAO_RELATORIO-DE-DIVIDAS para protocolo e demais providências.
+ 
+Atenciosamente,
+Representante do Consumidor
+
+Prezado(a),
+Segue REQ_006-2026_RIBEIRAO_DADOS-CIP para protocolo e demais providências.
+ 
+Atenciosamente,
+Representante do Consumidor
+
+Prezado(a),
+Segue REQ_007-2026_RIBEIRAO_INDICADORES-DE-CONTINUIDADE para protocolo e demais providências.
+ 
+Atenciosamente,
+Representante do Consumidor
+
+Prezado(a),
+Segue REQ_008-2026_RIBEIRAO_TAXA-ADM-CIP para protocolo e demais providências.
+ 
+Atenciosamente,
+Representante do Consumidor
+
+Prezado(a),
+Segue REQ_009-2026_RIBEIRAO_CENSO para protocolo e demais providências.
+ 
+Atenciosamente,
+Representante do Consumidor
+
+Prezado(a),
+Segue REQ_010-2026_RIBEIRAO_HISTORICO-DE-DEMANDA-IP-ESTIMADA para protocolo e demais providências.
+ 
+Atenciosamente,
+Representante do Consumidor
+
+
+---
+
+Registro-2026-04-27
+
+Eu to cada vez mais utilizando a planilha de acompanhamento de forma natural, já ta realmente sendo incorporada, 
+
+Pensando aqui em organização, como as pastas da HLA e da Ruda são de minha responsabilidade, eu vou organizar elas como eu achar melhor, umas das coisas que mais me pega é a organização das pastas de reclamações, o que elas podem conter, os documentos de reclamação, documentos de resposta, email.
+
+Fiz Aqui um renomeador de e-mails pra facilitar na organização. 
+
+Quanto a reclamação 006/2025 o último contato foi feito dia 17/04/2026, acho que o melhor aqui é esperar dar 15 dias úteis e passar para a concessionária.
+
+010.629.67226-99
+
+Hoje eu passei pela primeira vez uma reclamação para a ANEEL, é mais simples do que eu pensava, agora que eu sei fazer isso, hehe, ninguém me segura.
+
+Prezado ouvidor,
+
+Esta reclamação é direcionada a Energisa Paraíba
+
+Solicita-se o envio do memorial de cálculo referente a reclamação 007/2025 ARARUNA 
+
+Para a atividade de simplesmente passar as reclamações para a próxima instância eu demorei bastante por que no processo eu determinei como vai funcionar a organização das pastas de reclamações, fiz um código para nomear automaticamente todos os emais que serão salvos, organizei as pastas das reclamações em questão, elaborei o documento do sumário em látex
+
+Dei uma organizada legal agora na minha planilha de acompanhamento, consigo visualizar todas as colunas importantes, e organize as que eu ainda não realizei conforme o tipo delas, vou fazer logo todas de passar pra próxima instância.
+
+Reunião com Sr. junior - 11:20
+
+Cheguei no meio estou tentando acompanhar
+
+A gente ta levando bola nas costas
+abrindo reclamação "repetida"
+
+
+Prezado (a) Ouvidor(a)
+Considerando o art. N° 421, inciso I, da REN 1000/2021 da ANEEL, que afirma que o consumidor pode registrar reclamação na ouvidoria da concessionária quando houver vencimento do prazo de resposta da concessionária, segue em anexo RECLAMAÇÃO 010_2026-PEDRAS DE FOGO - Enquadramento AES, protocolada dia 31/03/2026.
+
+
+
+---
+
+Registro-2026-04-28
+
+Eu não tenho muito pra falar hoje, to dodói e cansado
+só fazer as atividades da minha planilha de acompanhamento e tirar duvida com a Brenda de como fazer reclamações na Energisa MS
+
+TEXTO PARA RECLAMAÇÃO
+
+Prezado(a),
+Segue [REC-003_2026-ARARUNA-Parcela_DIC2] para protocolo e demais providências.
+ 
+Atenciosamente,
+Representante do Consumidor
+
+E-mails para reclamação PB
+
+erika.santos@energisa.com.br
+poderpublico.centro@energisa.com.br
+
+Texto para passar reclamações para próxima instância
+
+Prezado (a) Ouvidor(a)
+Considerando o art. N° 421, inciso I, da REN 1000/2021 da ANEEL, que afirma que o consumidor pode registrar reclamação na ouvidoria da concessionária quando houver vencimento do prazo de resposta da concessionária, segue em anexo RECLAMAÇÃO 009_2026-PEDRAS DE FOGO - Enquadramento AES, protocolada dia 12/03/2026.
+
+E-mail da ouvidoria: ouvidoria-pb@energisa.com.br
+
+213.668,79
+
+Pendentes:
+Lastro — Rec 004/2025					ELABORADO
+Coremas — 002/2025					ELABORADO
+São José do Sabugi — Rec 028/2025			ELABORADO
+Pombal — Rec 020/2025					ELABORADO
+Brejo do Cruz — Rec 004/2025 e 006/2025			ELABORADOS
+Poço de José de Moura — Rec e 004/2025 022/2025		ELABORADOS
+Aguiar - Rec 004/2025					ELABORADOS
+
+
+
+REC. 004_2025-POCO DE JOSE DE MOURA - Enq AES UC 1102349-6 - 4.496,88
+REC. 022_2025-POCO DE JOSE DE MOURA - Perdas nos reatores (fluorescente) - 2.877,98
+
+Concluídos:
+Malta — Rec 007/2025
+Catolé do Rocha — Rec 014/2025
+
+pagamento de poço de jose de moura
+5724,51	- 25/06/2025 - REC. 004_2025-POCO DE JOSE DE MOURA - Enq AES UC 1102349-6
+56.849,35 - 06/08/2025 - REC. 022_2025-POCO DE JOSE DE MOURA - Perdas nos reatores
+7.374,86 - 14/04/2026
+
+Sendo que no ultimo ele corresponde ao pagamento de dois valores pareciais 
+(REC. 004_2025-POCO DE JOSE DE MOURA - Enq AES UC 1102349-6 - 4.496,88
+REC. 022_2025-POCO DE JOSE DE MOURA - Perdas nos reatores (fluorescente) - 2.877,98)
+
+========== HORA DE ORGANIZAR =========
+
+MUNICÍPIOS		RECLAMAÇÃO					PENDENTE
+LASTRO - REC_004/2025					
+COREMAS - REC_002/2025					
+SÃO JOSÉ DE SABUGI - REC_028/2025					
+POMBAL - REC_020/2025					
+BREJO DO CRUZ - REC_004/2025 + REC_006/2025 (COMPLEMENTAR)	
+POÇO DE JOSÉ DE MOURA - REC_004/2025, REC_022/2025, REC_004/2025 + REC_022/2025 (COMPLEMENTAR)	
+AGUIAR - REC_004/2025					
+
+
+a partir desse texto:
+"Após início do processo de contestação dos valores cobrados pela concessionária, descobriu-se que o município pagou a mais o valor igual a \textbf{R\$ 65.036,26}, conforme descrito acima. Por meio das reclamações enviadas, e após análise por parte da concessionária, o valor foi devolvido ao município, cumprindo o que foi requerido."
+
+modifique ele paara dizer que esse pagamento corresponde a soma de dois valores de compensaão sendo 556,51 referente a reclamação 004/2025 e orestante a reclamação 006/2025
+
+Vai ficar faltando atualizar a planilha com o que foi recebido.
+
+
+Vou fazer agora os requerime tos iniciais para uma nova cidade de Ruda, Eu acho melhor não me preocupar em automatiza o processo, se fosse outra cidade da HLA eu até faria, pq eu já tenho os templates, mas como eu não tenho os templates de Ruda, é melhor eu focar em fazer eles antes de pensar em automatizar
+
+os requerminetos iniciais são:
+
+Inclusão na lista de e-mails
+Histórico B4A
+TOI’s – Pagos
+Solicitação QIP
+Relatório de dívidas
+Dados CIP
+Indicadores de continuidade
+Taxa ADM CIP
+Censo
+Histórico de demanda IP estimada
+
+PET_001-2026_INCLUSAO-E-MAILS
+PET_002-2026_HISTORICO-B4A
+PET_003-2026_TOIS-PAGOS
+PET_004-2026_SOLICITACAO-QIP
+PET_005-2026_RELATORIOS-DIVIDAS
+PET_006-2026_DADOS-CIP
+PET_007-2026_INDICADORES-CONTINUIDADE
+PET_008-2026_TAXA-ADM-CIP
+PET_009-2026_CENSO
+PET_010-2026_HISTÓRICO-DEMANDA-IP-ESTIMADA
+
+rudapereirabrasil.adv@outlook.com.br
+
+
+
+
+
+
+
+
+
+
+---
+
+Registro-2026-04-29
+
+Hoje eu vou liberar o programa novo pra galera
+
+
+---
+
+Registro-2026-04-30
+
+Tenho que continuar as petições iniciais pra nova cidade do Ruda
+
+PET_001-2026_INCLUSAO-E-MAILS	feito
+PET_002-2026_HISTORICO-B4A	feito
+PET_003-2026_TOIS-PAGOS		tem que fazer esse aqui ainda
+
+PET_004-2026_SOLICITACAO-QIP
+PET_005-2026_RELATORIOS-DIVIDAS
+PET_006-2026_DADOS-CIP
+PET_007-2026_INDICADORES-CONTINUIDADE
+
+PET_008-2026_TAXA-ADM-CIP 
+
+PET_009-2026_CENSO 
+PET_010-2026_HISTÓRICO-DEMANDA-IP-ESTIMADA feito
+
+PET_001-2026_INCLUSAO-E-MAILS			FEITO
+PET_002-2026_HISTORICO-B4A			FEITO
+PET_003-2026_TOIS-PAGOS				FEITO
+PET_004-2026_SOLICITACAO-QIP			FEITO
+PET_005-2026_RELATORIOS-DIVIDAS			FEITO
+PET_006-2026_DADOS-CIP				FEITO
+PET_007-2026_INDICADORES-CONTINUIDADE		FEITO
+PET_008-2026_TAXA-ADM-CIP 			FEITO
+PET_009-2026_CENSO 				NÃO FEITO
+PET_010-2026_HISTÓRICO-DEMANDA-IP-ESTIMADA	FEITO
+
+85 99913-9742
+contato@hlaconsultoria.com
+
+Errei, mandei sem querer uma reclamação que na verdade precisava era contestar pra Miranda
+
+Proxima semana eu tenho que ver isso

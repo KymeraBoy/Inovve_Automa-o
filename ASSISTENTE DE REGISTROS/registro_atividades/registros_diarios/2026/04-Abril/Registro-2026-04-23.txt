@@ -1,0 +1,54 @@
+Registro-2026-04-23
+
+Começar hoje fazendo uma correção rapidinha dos requerimentos iniciais de Ribeirão, onde eu tenho que por em alguns deles o Número da IP estimada, minha dúvida só é como eu vou por se eu não sei e a gente não tem nenhuma fatura dela ainda pra eu saber, eu estava enganado, já temos algumas faturas sim.
+8:00
+Achei o número da UC da IP estimada 4129361
+os requerimentos que precisam que ele seja inseridos são:
+002, 004, 006, 007, 008, 009 e 010
+Pronto terminei as 08:46, só demorou mais por que eu inventei de usar minha automação, mas tudo bem
+
+Vou atualizar agora a checklist de reclamação de mais municípios e fazer atividades da minha planilha de tarefas
+
+Próxima concessionária vai ser a da COELBA
+
+Reunião com o Sr. Junior hoje
+Zerar o da Energisa até dia 29/04
+
+Pontos da reunião
+1. Observação, elas não tem indo muito ao Sr. Junior com dúvidas, ele entende isso como a concessionaria fazendo tudo direitinho ou que elas estão conseguindo resolver os problemas sozinhos,
+2. Mayara está acompanhando o preenchimento da planilha de Checklist de reclamações
+3. Tentando entender a planilha de checklist de reclamações
+4. Tarifa proporcional, é uma reclamação que ainda não foi passada pra todo mundo, que tem que ser passada
+5. Análise de parcela DIC/2, tem 52 cadastros,
+6. Mês civil
+7. May sendo cobrado no privado, pedindo um estagiário para privado. por que era para ela ficar só no privado, e ela ta tomando de conta também dos municípios, (clima tenso)
+8. Falas do Junior para May "Foque nos privados", para ela não se preocupar com coordenação de municípios
+9. Mayara foi liberada dessa reunião pra poder focar nos privados
+
+Explicação da tarifa proporcional
+art. 173 da resolução 1000
+apartir de ontem teve um reajuste
+vamos supor que a tarifa era 1 e agora passou pra 1,043, vamos supor também que o período de leitura do cliente vai do dia 30 ao dia 31, tem que ver se na resolução o reajuste começa no dia 22 ou 23, ai são 9 dias com a tarifa nova, e o resto com a tarifa antiga, e como a gente calcula pela media geométrica, ta na norma nesse artigo indicado. Verificar se o calculo das faturas foi feito dessa maneira. reajuste tende a acontecer todo ano em um mês especifico para cada concessionaria, seria bom também ter uma planilha com a data de reajuste anual, há também situações de reajuste excepcionais, mas ai vai ter uma resolução 
+
+Então a questão da tarifa proporcional é o calculo do tributo em cima do valor unitário, pra isso é prefico conferir o calculo, e ter a resolução homologatória de cada ano de cada concessionária fazer apenas da IP estimada, por que é o que rende mais já tem o modelo
+Custo de disponibilidade
+mês civil - a resolução 888 de 2020, ela estabelece que só vale para grupo A e IP estimada, resolução 1000  art 261, toda fatura que for grupo A não pode ter leituras de dois meses, art 281 ele garante o dever da concessionaria em faturar pelo mês civil tanto grupo A quanto Unidades em que a concessionaria optou por não ter medição (IP estimada), por que isso é importante
+isso influencia na quantidade de dias e na questão das bandeiras e PIS/COFINS, que podem mudar de um mês para o outro. ela pode alegar que compensa em outra. mas pela norma não era pra estar errado de jeito nenhum. Já temos modelo desse mês (com o Anderson) já por na lista de análises isso so vale de agosto de 2020 pra frente
+
+Retenção de IR
+Se aplica a todas as unidades, resolução 10000 tem um artigo que diz que o cliente não tem a obrigação de dar uma informação pra concessionaria que ela já tem acesso, não sabemos qual, mas tem, nesse caso a retenção se aplica a todas UCs, e eles sabem disso.
+
+Miranda tão cobrando iluminação publica na conta, verificar a lei municipal pra saber se isso faz sentido até porque (Não faz sentidno um município cobrar taxa de luz pra si mesma)
+
+Lastro, Salgado ddo São Felix, Serra negra do Norte, 
+
+TER A RESOLUÇÃO HOMOLOGATÓRIA DE CADA ANO DAS CONCESSIONÁRIAS
+
+A reunião com Sr. Junior foi bem legal, agora vamos focar no trabalho, com acabou um pouco tarde eu vou só organizar aqui uns arquivos e terminar a a atualização da planilha de checklist
+
+
+
+
+Meu computador ta muito desorganizado, muito mesmo, principalmente a pasta de automação, isso já ta dando muito trabalho, vou tirar as ultimas horas de hoje pra organizar isso de vez.
+
+Estruturação da pasta de projeto, 

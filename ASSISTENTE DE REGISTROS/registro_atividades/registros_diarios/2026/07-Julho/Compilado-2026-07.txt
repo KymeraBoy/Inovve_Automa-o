@@ -1,0 +1,984 @@
+Registro-2026-07-01
+
+Garrafas de água: 2/6
+
+Leitura de e-mails
+REC 005/2025 CONCEIÇÃO: Prazo de resposta 31/08/2026
+REC 006/2025 CONCEIÇÃO: Prazo de resposta 31/08/2026
+
+
+
+
+
+
+As reclamações em amarelo estão na planilha de acompanhamento de teses, elas estão assinadas porém não foram enviadas pois o portal da ANEEL estava apresentando problemas de comunicação. então elas estão na fila: 
+
+RIBEIRÃO	PE	RECLAMAÇÃO 003/2026	Cobrança indevida - Enquadramento IP	Cobrança indevida	7133320	Pendente de contestação
+CONCEIÇÃO	PB	RECLAMAÇÃO 009/2025	Cobrança indevida - Enquadramento AES	Cobrança indevida UC 1753641-8	1753641-8	Pendente de contestação
+
+A reclamação em amarelo eu enviei hoje as 08:30
+
+RIBEIRÃO	PE	RECLAMAÇÃO 032/2026	Solicitação das Informações - Taxa da CIP	Cobrança indevida	4129361	Em análise na concessionária
+
+---
+
+Registro-2026-07-02
+
+Reunião com o Sr. Junior e Dona Ana
+
+GD1 ou GD2 
+
+Gerar um documento, mais robusto e organizado
+
+Saber:
+- Como deve ser o produto final
+
+- O que precisa pra gerar ele
+
+- Entender o Processo
+
+- Agrupar todos os documentos necessários para embasar os dados e cálculos
+ - Resolução 3.574/2026 - valor correto da tarifa. Achar a de cada estado.
+
+
+Descrição:
+- O programa deve mostrar simulações de desconto para as classes GD1 e GD2, pois elas apresentam diferenças tarifárias em função da cobrança da taxa do fio B.
+- Formulário de entrada como input. 
+- Geração de documento para enviar para o cliente
+- Combinações de texto a depender do cliente
+- Formalizar o processo, definir as nomenclaturas
+
+Colocar
+
+
+---
+
+Registro-2026-07-03
+
+Garrafas de água: 5/6
+
+Leitura e-mails
+
+- REQ 005/2026 relatório de dividas de Itaíba
+
+Reclamações de Capim atualizados, menos a 11 que eu não sei o que é
+
+Analisar os documentos para o programa da CREDENERGIA
+
+Vamos começar com algumas definições
+
+Geração distribuída GD1 e GD2
+
+Lei 14.300 de 2022
+- O que seria uma fonte despachável 
+- SCEE - Sistema de Compensação de Energia Elétrica
+- O que seria a compensação de energia
+
+Tarifa de uso da Rede (TUSD)
+as unidades concetadoas após a homologação da lei, que não tiveram solicitação feita após 12 meses dela, pagaram uma parcela dessa tarifa, isso pq elas estão se utilizando do sistema de distribuição, ou seja uma porcentagem da TUSD terá que ser paga pela unidade. da Seguinte forma
+2023 → 15% da tarifa de uso da rede (TUSD) sobre a energia compensada.
+
+2024 → 30%.
+
+2025 → 45%.
+
+2026 → 60%.
+
+2027 → 75%.
+
+2028 em diante → 90%.
+
+---
+
+Registro-2026-07-06
+
+Esqueci minha garrafa d'água hoje
+
+Leitura de e-mails: [12]
+Reclamação 008/2026 de Catolé do Rocha - Enquadramento IP já corrigida - Deferida, recebemos o memorial de Cálculo e a data da previsão de pagamento (14/07/2026)
+Atualização de protocolo da ANEEL 0106135842684 - Apenas a conclusão do protocolo, a reclamação referente (REC 034/2025 Conceição) já havia sido concluída.
+
+Atualização de Reclamações – Neoenergia Pernambuco (Ribeirão)
+
+Protocolos para contestar:
+
+* 1807414876 – Observação: A distribuidora informou que analisou as leituras e os consumos coletados do equipamento de medição e não identificou irregularidades. Contestar a resposta apresentada.
+* 1807413145 – Observação: A distribuidora informou que analisou as leituras e os consumos coletados do equipamento de medição, não identificou irregularidades e concluiu que o consumo medido está abaixo do custo de disponibilidade, considerando o faturamento correto. Contestar a resposta apresentada.
+* 1807412334 – Observação: A distribuidora informou que analisou as leituras e os consumos coletados do equipamento de medição, não identificou irregularidades e concluiu que o consumo medido está abaixo do custo de disponibilidade, considerando o faturamento correto. Contestar a resposta apresentada.
+
+Protocolos sob verificação:
+
+* 1807415279 – Observação: Gerada nota para verificação do equipamento nº 4803718603, com prazo de atendimento até 20/07/2026.
+* 1807412262 – Observação: Gerada nota para verificação do equipamento nº 4803718602, com prazo de atendimento até 20/07/2026.
+* 1807407401 – Observação: Gerada nota nº 4803695088 para verificação em campo.
+* 1807418311 – Observação: Gerada nota para verificação do equipamento nº 4803718601, com prazo de atendimento até 20/07/2026.
+* 1807414345 – Observação: Gerada nota para verificação do equipamento nº 4803718600, com prazo de atendimento até 20/07/2026.
+* 1807416171 – Observação: Gerada nota para verificação do equipamento nº 4803718598, com prazo de atendimento até 20/07/2026.
+* 1807410876 – Observação: Gerada nota para verificação do equipamento nº 4803718597, com prazo de atendimento até 20/07/2026.
+
+inovveenergia.estagiario04@outlook.com
+
+Contestação REQ 006/2026 LUCENA
+
+Prezada Ouvidoria,
+Encaminhamos esta contestação em virtude da resposta parcial e insuficiente emitida pelo canal de Relacionamento Institucional referente ao Requerimento 006/2026. 
+
+A distribuidora negou o fornecimento dos relatórios analíticos essenciais alegando restrições genéricas da LGPD. Contudo, essa tese não se aplica ao caso pelos seguintes motivos:
+- Exceção Legal da LGPD: O art. 7º, incisos II e III da Lei nº 13.709/2018 autoriza expressamente o compartilhamento de dados sem consentimento para o cumprimento de obrigação legal e execução de políticas públicas, o que engloba a fiscalização tributária da CIP (Art. 149-A da CF).
+- Obrigação Setorial (ANEEL): O Art. 477 da REN ANEEL nº 1.000/2021 obriga explicitamente a concessionária a fornecer todos os dados necessários para o faturamento e o acompanhamento das arrecadações do sistema de iluminação pública.
+- Inexistência de Quebra de Sigilo: O fornecimento de dados cadastrais e de consumo ao Ente Tributante constitui cooperação entre Controladores sob estrito sigilo fiscal e funcional.  
+
+Segue o inventário do que não foi entregue:
+Item 10 (Faturados): Relatório analítico nominal/UC dos clientes faturados nos últimos 5 anos (valores, consumo em kWh e alíquota).
+Item 11 (Arrecadados): Relatório analítico detalhando os valores efetivamente quitados por UC e as datas de arrecadação dos últimos 5 anos.
+Item 12 (Inadimplentes): Relatório analítico contendo as faturas em atraso por UC e o consumo correspondente. 
+
+Solicitamos então, mediante refutação legal, o envio dos itens inadimplidos no formato solicitado.
+
+Atenciosamente,
+
+Reclamação 012/2026
+
+---
+
+Registro-2026-07-07
+
+Garrafas de água: 0/6
+
+Leitura de E-mails:
+Ruda
+Faturas
+
+HLA
+1807211453 - Dados de indicadores de qualidade da IP estimada, Itaíba
+REC 009/2026 RIBEIRÂO - DIC/2 - Conferir se é isso mesmo
+1807933367 - nota para veirifcação do equipamento nº 04803740777 com prazo para atendimento em 21.07.2026. 22
+1807936171 - nota para veirifcação do equipamento nº 4803740779 com prazo para atendimento em 21.07.2026. 23
+1807935925 - nota para veirifcação do equipamento nº 4803740768 com prazo para atendimento em 20.07.2026. 24
+1807937060 - nota para veirifcação do equipamento nº 4803740772 com prazo para atendimento em 21.07.2026. 25
+1807936412 - nota para veirifcação do equipamento nº 4803740773 com prazo para atendimento em 21.07.2026. 26
+1807938188 - nota para veirifcação do equipamento nº 04803740776 com prazo para atendimento em 21.07.2026. 27
+1807937196 - nota para veirifcação do equipamento nº 4803740778 com prazo para atendimento em 21.07.2026. 28
+1807939557 - nota para veirifcação do equipamento nº 4803740780 com prazo para atendimento em 21.07.2026. 29
+1807937271 - nota para veirifcação do equipamento nº 04803740774 com prazo para atendimento em 21.07.2026. 30
+1807938936 - nota para veirifcação do equipamento nº 4803740770 com prazo para atendimento em 21.07.2026. 31
+
+1807828719 - Analisamos as leituras e consumos coletados do equipamento de medição e não identificamos irregularidade.
+
+Vou começar agora um processo um pouco longo de analisar a resposta dde todos os requerimento de cip
+
+Inclusão de lista de e-mail - INCLUSÃO_E-MAILS
+Faturamento IP - FATURAMENTO_IP
+Levantamento Cadastral IP - LEVANTAMENTO_CADASTRAL_IP
+Dados da CIP - CIP
+Informações DIC, FIC, DMIC - INDICADORES_DE_QUALIDADE
+Informações Demandas IP - DEMANDA_IP
+Cópia QIP - QIP
+
+
+
+AGUIAR				VR6
+CACIMBA DE DENTRO		VR6
+CACIMBAS			VR5
+CAPIM				VR8
+CATOLÉ DO ROCHA			VR6
+CONCEIÇÃO			VR5
+CONDADO				VR6
+COREMAS				VR6
+CUITÉ DO MAMANGUAPE		VR7
+DESTERRO			VR7
+GURINHÉM			VR5
+JERICÓ				VR5
+LIVRAMENTO			VR6
+MALTA				VR3	
+MARIZÓPOLIS			VR
+POÇO DE JOSÉ DE MOURA		VR
+POMBAL				VR
+RIACHO DOS CAVALOS		VR
+SANTA CRUZ			VR	
+SÃO BENTINHO			VR
+SÃO BENTO			VR
+SÃO JOÃO DO RIO DO PEIXE	VR
+SÃO JOSÉ DA LAGOA TAPADA	VR
+SÃO JOSÉ DE ESPINHARAS		VR
+SÃO JOSÉ DE SABUGI		VR
+SÃO MAMEDE			VR
+SOLEDADE			VR
+TRIUNFO				VR
+VISTA SERRANA			VR
+
+
+BREJO DO CRUZ			NÃO POSSUI LESGILAÇÃO VIGENTE
+LASTRO				RESPOSTA RECEBIDA ERRADA	COBRADO RESPOSTA CORRETA NA OUVIDORIA
+PAULISTA			NÃO FOI FEITA REQ		REQUERIMENTO ELABORADO
+SALGADO DE SÃO FÉLIX		ESPERANDO RESPOSTA
+SERRA NEGRA DO NORTE		NÃO FOI FEITA REQ		REQUERIMENTO ELABORADO
+
+
+
+---
+
+Registro-2026-07-08
+
+Garrafas de água: 0/6
+
+Leitura de e-mails
+nenhum e-mail novo
+
+1. CORREÇÃO DOS REQUERIMENTOS DE CIP
+
+A correção aqui foi feita a pedido que os tópicos citados no item 17 fossem mudados de 9 a 11 para 12 a 16, para isso atualizei o cófigo para que a compilação utilize makeindex, dessa forma posso usar os comandos \ref{} normalmente nos outros templates, além disso fiz uma correção ao retirar o [resume] das sublistas dos itens.
+
+2. Enviar contestação da reclamação 004/2026 de Miranda para a ANEEL
+
+Tive o acesso a ANNEEL bloqueado, vou evitar fazer atividades que necessitem utilizar o porta dela por precaução.
+
+3. ANÁLISE DA SITUAÇÃO DE TOIS - RUDA - APENAS PARAÍBA
+
+Somente dois municípios possuem dados de TOIs pagos (os dois municípios mais novos), o restante não possuem petições nem de relatório de TOI's nem de dívidas, a tarefa passa ser elabora todas essas petições e verificar as informações que já temos
+
+Gurinhém possui apenas um TOI que vale a penas fazer defesa no valor de 10.000
+Santa Cruz possui dois TOIs que valem a pena defender nos valores de 5.000 e 7.000
+
+O restante dos municípios vão precisar de petições para
+
+Situação dos TOIS - Ruda - Paraíba
+- 2 Municípios com requerimentos feitos
+- 3 TOIS que falem a pena serem defendidos
+- 32 Requerimentos de TOIS pagos feitos
+
+---
+
+Registro-2026-07-09
+
+Garrafas de água: 1/6
+
+Leitura de e-mails
+- Nenhum e-mail novo
+
+Controle da solicitação de documentos e informações sobreo faturamento de energia dos municípios. Arquivamento de documentações. Auditoria da fatura de energia. Análise, elaboração e ingresso de reclamações nas concessionárias. Alimentação das informações em planilha. 
+
+Atualização para os contratos, se o município
+Não tiver aditivio de representatividade, ou não estiver no contrato, cortar esse tópico do documento
+
+SE o município não tiver algo que prove poderes de representação, ele não deve ter o tópico de legitimidade
+Eu preciso de um indicador em cada arquivo de dado de município e um verificador na montagem do documento para esse tópico, Primeiro, fazer a checagem de quais municípios realmente não tem representatividade
+
+Situação da legitimidade
+
+não haver - retira o tópico de legitimidade
+ter no contrato - fica como já está
+ter no aditivo - modifica como já está para dizer em qual aditivo ele esta e em qual clausula
+
+A CONTRATADA encontra-se expressamente autorizada a representar a
+CONTRATANTE, perante a Agência Nacional de Energia Elétrica- ANEEL, a Agência Reguladora do Estado Da
+Paraíba- ARPB, bem como perante a concessionária local de distribuição de energia elétrica (atualmente
+denominada ENERGISA ou qualquer outra empresa que venha a sucedê-la), para todos os fins administrativos e
+regulatórios relacionados ao objeto deste contrato.
+
+	O documento foi devolvido para ajustes pelos motivos abaixo, não sendo necessário cancelar o cadastro, apenas editar. Após a correção, os trâmites devem ser realizados novamente, inclusive a emissão do documento, caso seja modelo UFC. Ressaltamos que todas as informações no sistema devem ser as mesmas do PDF.
+
+1. Os períodos de avaliação incluídos no sistema devem constar também no documento anexado em PDF, especificando o dia, mês e ano. Como isso não ocorreu, faça a inclusão do período (02/03/2026 a 02/07/2026) no PDF;
+2. Para um relatório de atividades de estágio, é essencial incluir a avaliação do seu supervisor. Realize a inclusão das informações.
+3. Verificamos que, no documento anexado em PDF, não consta a assinatura do(a) supervisor(a). Realize a correção.
+
+---
+
+Registro-2026-07-13
+
+Garrafas d'água: 5/6
+
+Primeira coisa que eu vou resolver hoje vão ser as pendências de documentos do estágio que ficaram da semana passada, ficou faltando apenas eu enviar os documentos. mas até para baixar eles está dando trabalho.
+
+São dois documentos que eu tenho que enviar para o e-mail do Raimundo e para a agência de estágios (secretariaccee@dee.ufc.br, rfurtado@dee.ufc.br)
+- RELATÓRIO DE ATIVIDADES - SUPERVISOR HLA
+- RELATÓRIO DE ESTÁGIO
+[Feito]
+
+e um documento que é o relatório de estágio no SIGAA, ele foi devolvido para os seguintes ajustes:
+O documento foi devolvido para ajustes pelos motivos abaixo, não sendo necessário cancelar o cadastro, apenas editar.
+Após a correção, os trâmites devem ser realizados novamente, inclusive a emissão do documento, caso seja modelo UFC.
+Ressaltamos que todas as informações no sistema devem ser as mesmas do PDF.
+1. Os períodos de avaliação incluídos no sistema devem constar também no documento anexado em PDF, especificando o dia, mês e ano. Como isso não ocorreu, faça a inclusão do período (02/03/2026 a 02/07/2026) no PDF;
+2. Para um relatório de atividades de estágio, é essencial incluir a avaliação do seu supervisor. Realize a inclusão das informações.
+3. Verificamos que, no documento anexado em PDF, não consta a assinatura do(a) supervisor(a). Realize a correção.
+
+Por fim de facilidade eu vou enviar o documento no modelo da UFC e não no da ISBET, ele já tem as informações dos Itens 1 e 2, e eu consegui a assinatura que completa o item 3.
+
+Tive que enviar novamente a solicitação para o professor, e provável que eu vá ter que conseguir a assinatura no documento novamente por que a burocracia envolvida nesse processo é muit ruim e qualquer reajuste por menor que seja precisa que o processo seja iniciado novamente. Lamentável.
+[Esperando aceite do Professor]
+
+Leitura de E-mails
+Ruda - Apenas e-mails de documentos (faturas e demonstrativos de CIP), vou logo tratar elas para poder deixar a caixa de e-mails limpa
+HLA - Nenhum e-mail novo
+
+
+
+---
+
+Registro-2026-07-14
+
+Sem querer eu apaguei esse registro do diário
+
+Recebi cidade ocidental
+atualização de protocolo na ANEEL
+mandei uns requerimentos que já estavam esperando para serem lançados
+vou ficar duas horas a mais pra abater as horas de sexta passada que eu não vim
+
+---
+
+Registro-2026-07-157
+
+Garrafas d'água: 3/6
+
+Leitura de e-mails
+REC 010/2025 PAULISTA 
+
+Definindo nomenclatura dos comprovantes de pagamento, eles tem que ter o numero da reclamação, ou reclamações se for um pagamento em conjunto, dizer se ele é complementar, ter o numero do município
+
+COMPROV PGTO
+
+COMPLEM
+
+[MUNICIPIO]
+
+Como todo compravante de pagamento vai ser roiundo de uma reclamação, eu vou cortar o rec,
+
+[001_2026-002_2026]
+
+AJUSTE
+
+Nada de novo no e-mail da HLA
+
+Final da análise das faturas de Itaíba, ela é uma cidade muito pequena então é que nem tirar leite de pedra
+Não tem nada de Custo de disponibilidade,
+a UC da IP estimada é 1448473
+As reclamações de enquadramento que dão pra fazer são de IP e poucas, nas seguintes unidades
+5167916, 6121379, 6683499, 6919007
+
+Só 4, além disso tem duas UCs que precisam de investigação 
+6106480 - é uma academia da cidade só que em outro município
+6772914 - é uma fatura residêncial
+
+Então são 6 coisas pra fazer
+
+Vamos fazer um relatório dos municípios de Ruda, vai ser legal
+
+São 34 cidades
+
+
+
+---
+
+Registro-2026-07-16
+
+Garrafas d'água: 4/6 (1 garrafa por HORA)
+
+Leitura de e-mails:
+Hoje tem vários e-mails na caixa de entrada de Ruda
+- Novo protocolo 010.645.20126-73 - Guardar na pasta do município - Pombal - Oficio 002/2026 que é contestação do ofício 001/2026 de pombal que é um processo administrativo
+- Reclamação 028/2026 - se trata do pagamento complementar do dobro, só que aqui ocorreu algo fora do comum, a concessionária pagou o que devia, com correção, porém ela adcionou um valor a mais por erro mesmo, e estão solicitando a devolução apenas desse valor extra, vou formalizar o ocorrido para a Larissa e mandar pelo teams, quanto ao relatório eu não sei bem como relatar isso, vou fazer o relatório normal e adicionar um paragrafo extra explicando sucintamente o ocorrido, já que vai ser necessário mandar o comprovante de pagamento e o memorial. De qualquer maneira o foco agora que eu entedi é primeiro fazer o relatório. Hora de escrever a explicação do ocorrido no relatório de pagamento
+
+PROMPT
+Escreva um paragrafo resumido explicando a seguinte situação, que se encaixe nesse tópico de um relatório de pagamento:
+
+
+Texto atual:
+Após análise de valores faturados pela Concessionária, foram identificadas cobranças indevidas, pelos quais solicitou-se a devolução dos valores cobrados a maior e obteve-se deferimento por parte da Concessionária. 
+O valor de R$ 24.999,26 foi deferido pela Concessionária e devolvidos por meio de depósito na conta corrente do Município em 25/02/2026. Entretanto, foi identificado que a distribuidora não estava realizando a devolução em dobro ao longo de todo o período devido. Após as contestações apresentadas, a distribuidora reconheceu a inconsistência e efetuou a devolução do valor remanescente de R$ 8.104,11, por meio de depósito na conta corrente do Município, em 18/06/2026. 
+[Localização do paragrafo de explicação]
+
+Situação:
+A concessionária efetuou a devolução do complementar do dobro no valor de R$ 8.104,11, porém o valor do pagamento desse valor, como evidenciado no comprovante de pagamento, veio erroneamente em dobro, dessa forma a concessionária informou e solicitou a devolução do valor a mais.
+
+O relatório de pagamento está feito, as pastas de São José do Sabugi foram renomeadas e os documentos foram salvos.
+Mensagem pra Larissa explicando a situação:
+
+A devolução complementar devida era de R$ 8.104,11, porém a concessionária acabou depositando R$ 16.208,22 por engano. Por isso, ela entrou em contato solicitando a devolução da diferença (R$ 8.104,11) e encaminhou os dados bancários para que a restituição seja realizada.
+Também adicionei um parágrafo no relatório de pagamento explicando essa situação, para deixar registrado o motivo da devolução e contextualizar o pagamento.
+
+e isso tudo foi só o primeiro e-mail do dia
+
+2 e-mails de protocolos dos requerimentos que eu fiz ontem (de TOIs e CIP)
+
+protocolo novo 010.645.08226-86 - Riacho dos Cavalos - REC 018/2025
+
+11 e-mails de pesquisa de satisfação da COSERN - todas apagados
+
+isso acaba com os e-mails novos de Ruda, vamos ver HLA
+
+tenho que resolver a questão dos e-mails de faturas de Miranda
+
+Dando uma organizadana Planilha do Ruda
+
+Os objetos:
+- Cobrança Indevida
+- Solicitação de Documento ou Informação
+- Descumprimento de Prazos
+
+verificando teses sem responsáveis no primeiro nível (são muitas)
+
+
+CACIMBA DE DENTRO	PB	RECLAMAÇÃO 010/2025
+CACIMBA DE DENTRO	PB	RECLAMAÇÃO 005/2025
+CAPIM	PB	RECLAMAÇÃO 004/2025
+CAPIM	PB	RECLAMAÇÃO 010/2025
+CATOLÉ DO ROCHA	PB	RECLAMAÇÃO 014/2025
+CONCEIÇÃO	PB	RECLAMAÇÃO 029/2025
+CONCEIÇÃO	PB	RECLAMAÇÃO 030/2025
+COREMAS	PB	RECLAMAÇÃO 002/2025
+COREMAS	PB	RECLAMAÇÃO 010/2025
+DESTERRO	PB	RECLAMAÇÃO 001/2024
+DESTERRO	PB	RECLAMAÇÃO 001/2024
+DESTERRO	PB	RECLAMAÇÃO 002/2024
+DESTERRO	PB	RECLAMAÇÃO 003/2024
+DESTERRO	PB	RECLAMAÇÃO 004/2024
+DESTERRO	PB	RECLAMAÇÃO 005/2024
+DESTERRO	PB	RECLAMAÇÃO 005/2024
+DESTERRO	PB	RECLAMAÇÃO 006/2024
+DESTERRO	PB	RECLAMAÇÃO 006/2024
+LIVRAMENTO	PB	RECLAMAÇÃO 015/2025
+LIVRAMENTO	PB	OFÍCIO 001/2026
+MALTA	PB	RECLAMAÇÃO 007/2025
+MARIZÓPOLIS	PB	REQUERIMENTO 003/2024
+MARIZÓPOLIS	PB	REQUERIMENTO 006/2024
+MARIZÓPOLIS	PB	REQUERIMENTO 006/2024
+MARIZÓPOLIS	PB	RECLAMAÇÃO 008/2024
+MARIZÓPOLIS	PB	RECLAMAÇÃO 008/2024
+MARIZÓPOLIS	PB	RECLAMAÇÃO 002/2025
+POÇO DE JOSÉ DE MOURA	PB	RECLAMAÇÃO 001/2025
+POÇO DE JOSÉ DE MOURA	PB	RECLAMAÇÃO 035/2025
+POÇO DE JOSÉ DE MOURA	PB	RECLAMAÇÃO 035/2025
+POMBAL	PB	OFÍCIO 001/2026
+POMBAL	PB	OFÍCIO 002/2026
+POMBAL	PB	RECLAMAÇÃO 020/2025
+SANTA CRUZ	PB	REQUERIMENTO 005/2024
+SÃO JOÃO DO RIO DO PEIXE	PB	RECLAMAÇÃO 012/2025
+SÃO JOÃO DO RIO DO PEIXE	PB	RECLAMAÇÃO 015/2025
+SÃO JOÃO DO RIO DO PEIXE	PB	RECLAMAÇÃO 015/2025
+SÃO JOSÉ DA LAGOA TAPADA	PB	RECLAMAÇÃO 011/2024
+SÃO JOSÉ DA LAGOA TAPADA	PB	RECLAMAÇÃO 008/2024
+SÃO JOSÉ DA LAGOA TAPADA	PB	RECLAMAÇÃO 002/2024
+SÃO JOSÉ DA LAGOA TAPADA	PB	RECLAMAÇÃO 002/2024
+SÃO JOSÉ DA LAGOA TAPADA	PB	RECLAMAÇÃO 001/2024
+SÃO JOSÉ DE ESPINHARAS	PB	RECLAMAÇÃO 006/2025
+SÃO MAMEDE	PB	RECLAMAÇÃO 036/2025
+SERRA NEGRA DO NORTE	RN	RECLAMAÇÃO 006/2025
+SOLEDADE	PB	RECLAMAÇÃO 006/2024
+SOLEDADE	PB	RECLAMAÇÃO 006/2024
+TRIUNFO	PB	RECLAMAÇÃO 009/2024
+TRIUNFO	PB	RECLAMAÇÃO 005/2024
+TRIUNFO	PB	RECLAMAÇÃO 004/2024
+TRIUNFO	PB	RECLAMAÇÃO 001/2024
+TRIUNFO	PB	RECLAMAÇÃO 001/2024
+VISTA SERRANA	PB	RECLAMAÇÃO 020/2025
+VISTA SERRANA	PB	RECLAMAÇÃO 010/2025
+
+
+
+---
+
+Registro-2026-07-17
+
+Garrafas d'água: 2/6 (uma garrafa por hora)
+
+Leitura de e-mails:
+REQ 001/2026 PAULISTA - Fazer login na plataforma da Energisa
+REC 028/2025 de Sabugi Concluída
+
+Analisar reclamações com prazos vencidos
+
+HLA
+REC 007/2025 - LUCENA 			- PERDA NOS REATORES 			- Passado para a Ouvidoria da ANEEL
+
+RESUMO PRIMEIRO NÍVEL
+REC 006/2026 - SALGADO DE SÃO FÉLIX 	- PERDA NOS REATORES 			- Passar para a ouvidoria da concessionária
+REC 002/2026 - TRIUNFO 			- Cobrança indevida na IP estimada 	- Passar para a ouvidoria da concessionária
+REC ABERTAS  - SERRA NEGRA DO NORTE	- Caso Pedro Formiga - Sem Segundo nível, Prazo maior para as reclamações
+
+RESUMO SEGUNDO NÍVEL
+MUNICIPIO	ESTADO	Nº REC./REQ.	TESES	OBJETO	UNIDADE CONSUMIDORA	STATUS GERAL
+CATOLÉ DO ROCHA	PB	RECLAMAÇÃO 002/2025	Enquadramento AES	Cobrança Indevida	17600-8	Em análise na ouvidoria da concessionária
+CATOLÉ DO ROCHA	PB	RECLAMAÇÃO 003/2025	Enquadramento AES	Cobrança Indevida	587476-3	Em análise na ouvidoria da concessionária
+CATOLÉ DO ROCHA	PB	RECLAMAÇÃO 009/2025	Enquadramento AES	Cobrança Indevida	1502788-1	Em análise na ouvidoria da concessionária
+CATOLÉ DO ROCHA	PB	RECLAMAÇÃO 010/2025	Enquadramento AES	Cobrança Indevida	1580888-4	Em análise na ouvidoria da concessionária
+CATOLÉ DO ROCHA	PB	RECLAMAÇÃO 008/2026	Enquadramento IP já corrigido	Cobrança Indevida	1841989-5	Deferido - aguardando devolução
+CONCEIÇÃO	PB	RECLAMAÇÃO 004/2025	Enquadramento AES	Cobrança Indevida	1086623-4	Em análise na ouvidoria da concessionária
+CONCEIÇÃO	PB	RECLAMAÇÃO 007/2025	Enquadramento AES	Cobrança Indevida	1737392-9	Em análise na ouvidoria da concessionária
+CONCEIÇÃO	PB	RECLAMAÇÃO 008/2025	Enquadramento AES	Cobrança Indevida	1747015-4	Em análise na ouvidoria da concessionária
+CONDADO	PB	OFÍCIO 90001574	Solicitação de informações	#N/D	S/I	Em análise na ouvidoria da concessionária
+CONDADO	PB	RECLAMAÇÃO 003/2025	Enquadramento AES	Cobrança Indevida	1194968-2	Em análise na ouvidoria da concessionária
+COREMAS	PB	RECLAMAÇÃO 012/2025	Enquadramento AES	Cobrança Indevida	2211678-4	Em análise na ouvidoria da concessionária
+CUITÉ DO MAMANGUAPE	PB	RECLAMAÇÃO 001/2026	Ausência de Retenção do Imposto de Renda	Cobrança Indevida	720835-8	Em análise na ouvidoria da concessionária
+JERICÓ	PB	RECLAMAÇÃO 002/2025	Enquadramento AES	Cobrança Indevida	739048-7	Em análise na ouvidoria da concessionária
+JERICÓ	PB	RECLAMAÇÃO 004/2025	Enquadramento AES	Cobrança Indevida	1448343-2	Em análise na ouvidoria da concessionária
+LASTRO	PB	RECLAMAÇÃO 005/2025	Enquadramento AES	Cobrança Indevida	1508324-9	Em análise na ouvidoria da concessionária
+LIVRAMENTO	PB	RECLAMAÇÃO 010/2025	Enquadramento AES	Cobrança Indevida	1735145-3	Em análise na ouvidoria da concessionária
+LIVRAMENTO	PB	RECLAMAÇÃO 013/2025	Enquadramento AES	Cobrança Indevida	1936293-8	Em análise na ouvidoria da concessionária
+LIVRAMENTO	PB	RECLAMAÇÃO 014/2025	Enquadramento AES	Cobrança Indevida	1936912-3	Em análise na ouvidoria da concessionária
+POÇO DE JOSÉ DE MOURA	PB	RECLAMAÇÃO 002/2025	Enquadramento AES	Cobrança Indevida	1046596-1	Em análise na ouvidoria da concessionária
+POÇO DE JOSÉ DE MOURA	PB	RECLAMAÇÃO 003/2025	Enquadramento AES	Cobrança Indevida	1082980-2	Em análise na ouvidoria da concessionária
+POÇO DE JOSÉ DE MOURA	PB	RECLAMAÇÃO 005/2025	Enquadramento AES	Cobrança Indevida	1102829-7	Em análise na ouvidoria da concessionária
+POÇO DE JOSÉ DE MOURA	PB	RECLAMAÇÃO 010/2025	Enquadramento AES	Cobrança Indevida	1182319-2	Em análise na ouvidoria da concessionária
+POÇO DE JOSÉ DE MOURA	PB	RECLAMAÇÃO 011/2025	Enquadramento AES	Cobrança Indevida	1186478-2	Em análise na ouvidoria da concessionária
+POÇO DE JOSÉ DE MOURA	PB	RECLAMAÇÃO 014/2025	Enquadramento AES	Cobrança Indevida	1582811-4	Em análise na ouvidoria da concessionária
+POÇO DE JOSÉ DE MOURA	PB	RECLAMAÇÃO 029/2025	Enquadramento AES	Cobrança Indevida	1279426-9	Em análise na ouvidoria da concessionária
+POMBAL	PB	RECLAMAÇÃO 002/2025	Enquadramento AES	Cobrança Indevida	385967-5	Em análise na ouvidoria da concessionária
+POMBAL	PB	RECLAMAÇÃO 006/2025	Enquadramento AES	Cobrança Indevida	1389638-6	Em análise na ouvidoria da concessionária
+POMBAL	PB	RECLAMAÇÃO 008/2025	Enquadramento AES	Cobrança Indevida	1389869-7	Em análise na ouvidoria da concessionária
+POMBAL	PB	RECLAMAÇÃO 010/2025	Enquadramento AES	Cobrança Indevida	1390226-7	Em análise na ouvidoria da concessionária
+POMBAL	PB	RECLAMAÇÃO 011/2025	Enquadramento AES	Cobrança Indevida	1571531-1	Em análise na ouvidoria da concessionária
+POMBAL	PB	RECLAMAÇÃO 012/2025	Enquadramento AES	Cobrança Indevida	1599798-4	Em análise na ouvidoria da concessionária
+POMBAL	PB	RECLAMAÇÃO 001/2026	IP Estimada	Cobrança Indevida	207926	Pendente de análise interna
+RIACHO DOS CAVALOS	PB	RECLAMAÇÃO 002/2026	Ausência parcela DIC/2	Cobrança Indevida	541867-8	Deferido - aguardando cálculo
+SALGADO DE SÃO FÉLIX	PB	RECLAMAÇÃO 001/2026	Enquadramento IP	Cobrança Indevida	255040	Em análise na ouvidoria da concessionária
+SALGADO DE SÃO FÉLIX	PB	RECLAMAÇÃO 004/2026	Enquadramento IP	Cobrança Indevida	1929105	Em análise na ouvidoria da concessionária
+SANTA CRUZ	PB	RECLAMAÇÃO 006/2024	Enquadramento AES	Cobrança Indevida	1567250-4	Em análise na ouvidoria da concessionária
+SÃO JOÃO DO RIO DO PEIXE	PB	RECLAMAÇÃO 016/2025	Ausência parcela DIC/2	Cobrança Indevida	381428-2	Em análise na ouvidoria da concessionária
+SÃO JOSÉ DA LAGOA TAPADA	PB	RECLAMAÇÃO 001/2024	Enquadramento IP	Cobrança Indevida	2343288-3	Pendente de contestação
+SÃO JOSÉ DA LAGOA TAPADA	PB	OFÍCIO 035/2026	QIP	Solicitação de Documentos e Informações	S/I	Em análise na ouvidoria da concessionária
+SOLEDADE	PB	REQUERIMENTO 003/2024	Levantamento cadastral IP	Solicitação de Documentos e Informações	353168	Pendente reclamar descumprimento de prazos
+ 
+Checar observações de teses no Nível 3
+
+
+
+
+
+---
+
+Registro-2026-07-20
+
+Garrafas d'água: 3/6
+
+Internet apresentando problemas de conexão (Muito lenta)
+
+TH185 TH179 TH187
+TH0258 - LABORATÓRIO DE ELETRÔNICA DE POTÊNCIA
+
+Horários 2026.2
+
+SEG	TER	QUA	QUI	SEX
+ELE				
+				ELE
+###################################
+		IND		IND	
+	LAB		LAB
+
+Definição do pedido de Matrícula
+TH257 - Turma 01A - Rene Pastor
+TH288 - Turma 02A - Francisco Kleber
+TH258 - Turma 06A - Ernande Eugenio ou Turma 08A - Debora Pereira
+TH0278 - TRABALHO DE CONCLUSÃO DO CURSO
+
+Leitura de e-mails
+Nada de novidade
+
+Elaboração da contestação da reclamação 001/2026 de Pombal, é uma reclamação de Cobrança indevida m que há uma discrepância entre o valor de faturamento do QIP como da Fatura da IP estimada, ele foi indeferido no segundo nível, depois de ter ficado sem resposta no primeiro. a questão aqui é como mandar pra ANEEL a contestação,  
+
+Concertando os requerimentos iniiais de Cidade Ocidental, a questão aqui é fazer com que o contador de meses se atualize sozinho, ele aumente a cada mês, ele tem um limite que é 120, atualmente está em 115, vamos la
+
+---
+
+Registro-2026-07-21
+
+Garrafas de água 1/2 (Agora a garrafa é de 1,5L)
+
+Leitura de e-mails
+Protocolo 0106132482687 - REC 006/2025 de Serra Negra do Norte - Concluído
+
+---
+
+Registro-2026-07-22
+
+Garrafas de água: 0/2
+
+Leitura de E-mails
+
+Salvar os documentos de Faturas, CIP e QIP nas pastas de municípios de forma automática
+
+Prompt inicial
+
+Preciso de um script em python para automatizar a organização de pastas no meu computar.
+Contexto: Todo mês recebemos da concessionária de energia diversos documentos como faturas, demonstrativos de CIP e Cálculos da iluminação pública, de vários município. Possuimos um organização que para ser mantida exigiria um esforço manual grande e repetitivo, a ideia é após salvar todos os arquivos recebidos do mês utilizar um script de automação para mover as pastas de arquivos para os locais onde elas devem estar.
+Situação e elementos:
+O script deve trabalhar com duas pastas principais, a pasta contendo as subpastas de municípios, e a pasta contendo as subpastas com arquivos recebidos. Cada subpasta possui uma organização diferente:
+
+As subpastas de municípios possuem 3 divisões, mas a que vamos utilizar aqui será somente a de nome "Documentos", essa por sua vez possui 7 compartimentos (Anexos, Contratuais, Faturas, QIP, CIP, Censo e Outros) serão nessas 7 compartimentos que os documentos recebdios serão organizados, o nome da subpasta do município corresponde ao nome do próprio município, a organização entaõ pode ser exemplificada da seguinte maneira:
+
+[PASTA DE MUNICIPIOS] > [NOME DO MUNICIPIO] > [Documentos] > [Pasta destino]
+
+Já a pasta de documentos recebidos não possui uma formatação complexa, todos os arquivos estão organizados dentro de subpastas e a forma de identificação será pelo nome delas, utilizaremos eles e as seguintes regras para mover as pastas:
+
+O nome do municipio apparece no final do nome da subpasta, dessa forma a subpasta deve ser posta em algum compartimento da subpasta de Documentos do municipio da seguinte maneira:
+
+- Pastas contendo "Cálculo de Iluminação Pública" devem ser postas em compartimentos QIP,
+- Pastas contendo "CIP" devem ser postas em compartimentos CIP,
+- Pastas contendo "FATURAMENTO" devem ser postas em compartimentos Faturas
+
+O nome do municipio apparece no final do nome da subpasta
+
+Exemplos de nomes de pastas:
+Cálculo de Iluminação Pública - 06-2026 - PM Malta
+DEMONSTRATIVO DA CIP 06-2026 - PM Cacimbas
+RE- FATURAMENTO ENERGISA VENCT 23-07-2026 - PM Marizópolis
+
+REQ 006/2026 - ITAÍBA
+https://iberdrola-my.sharepoint.com/:f:/r/personal/andrea_barbosa_neoenergia_com/Documents/CIP%20ARRECADADA/CIP%20ARRECADADA_ITA%C3%8DBA?csf=1&web=1&e=8J7uxK
+https://iberdrola-my.sharepoint.com/:f:/r/personal/andrea_barbosa_neoenergia_com/Documents/CIP%20FATURADA/CIP%20FATURADA_ITA%C3%8DBA?csf=1&web=1&e=HePpEd
+
+Contestação dass reclamações de custo disponibilidade de Santo Antônio de Jesus - BA
+Lista de UCs para fazer Oficio
+5655785
+5662262
+5663490
+5666175
+5668989
+9627666
+11091756
+11173125
+11091768
+20129864
+20172945
+30168211
+40168305
+40168312
+50168400
+60168678
+70130159
+80168168
+90129871
+90173007
+
+
+Teses paradas na HLA - Raissa
+REC 002/2026	ARARUNA		Aguardando modelo de contestação
+REC 003/2026	ARARUNA		Passado para a ANEEL
+REC 004/2026	LUCENA		Status atualizado para concluída
+REC 009/2026	LUCENA		Status atualizado para concluída
+REC 001/2026	MIRANDA		Contestação elaborada
+
+POMBAL PB (AG: 227)
+
+POMBAL (AG: 227)
+
+
+
+
+
+
+---
+
+Registro-2026-07-23
+
+Garrafas de água: 0/2
+
+Leitura de e-mails
+
+autorização de restituição - força o município a assinar - pra depois a gente não pode reclamar, tem que analisar o memorial de cálculo antes
+
+Como resolver a questão da nomenclatura dos ofícios
+
+Contexto: Certo existem 3 tipos de documentos que eu tenho que administrar e organizar, Recçlamações (REC), Requerimentos (REQ), Oficios(OFI), os principais são recs e reqs, eles já estão mais consolidados, porém recentemente surgiu a necessidade de consolidar o tipo ofi por exigência externa, os ofi são derivados dos rec e dos req, ou seja sempre vão existir atrelados a apenas um deles, mas um req ou rec pode ter mais de um ofi atrelado, o sistemas que usamos atualmente para nomear os reqs e recs é da seguinte forma:
+
+[TIPO] [COD] [MUNICÍPIO] [TESE] [UC]
+
+[TIPO] Pode ser REC ou REQ
+
+[COD] é o número único para cada documento, ele é composto de uma numeração crescente de 3 dígitos que vai aumentando conforme novos documentos são feito, e o ano de elaboração do documento, por exemplo: 001/2025, 002/2025 , 001/2026
+
+[MUNICÍPIO] - É O NOME DO MUNICIPIO da qual a reclamação se origina
+
+[TESE] - É o objeto de debate do documento, ele varia bastante e geralmente é longo, como exemplo: Ausência Benefício Tarifário, Ausência de Atualização de Demanda, Ausência de Medição, Ausência de Retenção do Imposto de Renda, Ausência parcela DIC/2, Ausência parcela DIC/2 no TOI censo, Bandeira Tarifária TOI censo, CNR x Follow UP, Condominios TOI censo, Consumo Atípico
+
+[UC] é a unidade consumidora do municipioo foco da reclamação, ou objeto, é um parâmetro que as vezes não é necessário devido a natureza do documento.
+
+A questão aqui principal é como Nomear os tipo OFI, pois elas possuem [TESE] diferente das rec e req, possuem [COD] com mesmo formato das rec e req, são atreladas ao mesmo município das rec e req atreladas, quero um formato compacto que de pra identificar qual o ofi e qual a rec ou req que ele esta atrelado o município e tese, pensei em um exemplo assim
+
+[OFI] [001_026] [POMBAL] [REC] [014_2025] [TESE]
+
+Fazer as seguinte adições no fluxo de geração de OFI:
+- Perguntar qual o tipo de documento está originando o OFI, ou seja se é um REC ou um REQ - Ele deve ser salvo como [TIPO]
+- Perguntar qual o código do documento de origem, formato XXX_XXXX - Ele deve ser salvo como [COD]
+- Utilizar o conteúdo da função \tese{} do subtipo escolhido na pasta OFI e salva-lo como [TESE]
+- Montar o nome do documento da seguinte maneira: [OFI] [NUMERO DO DOCUMENTO]-[MUNICIPIO]-[TIPO]-[COD]-[TESE]
+
+---
+
+Registro-2026-07-24
+
+Leitura e E-mails
+RECLAMAÇÃO 001/2025 - SERRA NEGRA DO NORTE - Indeferida 
+RECLAMAÇÃO 004/2025 - PÓÇO DE JOSÉ DE MOURA - PROTOCOLO NA ANEEL CONLUÍDO
+
+Reclamações de Santo Antônio de Jesus para Contestar
+REC 002/2026 até 021/2026
+UCs em ordem:
+5655785
+5662262
+5663490
+5666175
+5668989
+9627666
+11091756
+11173125
+11091768
+20129864
+20172945
+30168211
+40168305
+40168312
+50168400
+60168678
+70130159
+80168168
+90129871
+90173007
+
+Situação de Cuité do Mamanguape
+
+3 teses em aberto na ANEEL 
+RECLAMAÇÃO 001/2025 - parada desde 28/04/2026 - Valor esperado R$ 8.991,34 
+RECLAMAÇÃO 003/2025 - parada desde 25/03/2026 - Valor esperado R$ 11.781,02
+RECLAMAÇÃO 010/2025 - parada desde 28/04/2026 - Valor esperado R$ 11.250,61 
+
+Além disso temos mais uma reclamação aguardando o modelo de contestação
+
+RECLAMAÇÃO 001/2026 - Retenção do Imposto de Renda
+
+---
+
+Registro-2026-07-27
+
+Leitura de e-mails:
+
+5655785,5662262,5663490,5666175,5668989,9627666,11091756,11173125,11091768,20129864,20172945,30168211,40168305,40168312,50168400,60168678,70130159,80168168,90129871,90173007
+
+enviar as contestações de paulista, pombal e poço de josé de moura
+
+---
+
+Registro-2026-07-28
+
+8:31
+
+Ferramenta para facilitar o preenchimento dos formularos da aneel
+
+Contexto: diariamente tenho que preencher muitos formulários da anel para cadastrar protocolos, quero tornar esse processo mais fácil a começar pelo ato de copiar informações de outras fontes e trazer para a aba do meu navegador onde estou protocolando uma reclamação
+
+Objetivo: Quero um script em python que seja capaz de gerar uma janela gui com botões, cada botão deve por na minha área de transferência um texto especifico para que eu cole no local correto do formularo de reclamação. o script deve ser capaz de extrair informações de fontes variadas como pastas, planilhas e ate mesmo arquivos tex, Para começar o programa deve me entregar 4 botões para os dados do cliente: NOME. TELEFONE, EMAIL E CNPJ. essas informações estarão em u, arquivo tex. o código deve receber o endereço da pasta que contei a lista de documentos tex com as informações do cliente, esse endereço é fixo dentro do programa, ou seja não será entregue pelo usuário, além disso o gui deve ter um seletor retrátil para escolher o arquivo e por consequência o cliente que será tratado:
+
+O nome do cliente ira aparecer da seguinte maneira no tex \newcommand{\nomeMunicipio}{Vista Serrana}, é necessário que o nome completo do cliente seja o conteúdo desse comando precedido do termo "Prefeitura Municipal de ", além disso após o termo do comando deve vir o estado do município que vai depender da primeira linha de comando, como exemplo a seguir: \input{C:/Users/Usuário 1/Documents/Inovve_Automação/Gerador_de_Documentos/CONCESSIONARIAS/ENERGISA_PARAIBA.tex}, no final das contas o que vai dizer o estado do município é o arquivo final do endereço de input, aqui uma lista com as que já estão cadasytradas para fazer um correlação:
+
+COELBA.tex - Bahia
+ENERGISA_MATO_GROSSO_DO_SUL.tex - Mato Grosso do Sul
+ENERGISA_PARAIBA.tex - Paraíba
+EQUATORIAL_GOIAS.tex - Goiás
+NEOENERGIA_PERNAMBUCO.tex - Pernambuco
+NEOENERGIA_RIO_GRANDE_DO_NORTE.tex - Rio Grande do Norte
+
+O restante dos dados aparecera da seguinte maneira:
+\newcommand{\cnpjMunicipio}{01.615.784/0001-25}
+\newcommand{\telefone}{8335641109}
+\newcommand{\email}{ouvidoria@pocodejosedemoura.pb.gov.br}
+
+88981154459
+
+
+10:02
+
+
+Adicionar uma nova opção à caixa de seleção.
+
+Texto da nova opção:
+
+Prezado ouvidor,
+
+Esta reclamação é direcionada à <<CONCESSIONÁRIA>>.
+
+Referente a <<TESE>> de <<MUNICÍPIO>>. O pedido visa <<OBJETIVO>>.
+
+A descrição detalhada consta no <<OFÍCIO>>, enviado em anexo.
+
+Importante:
+- O texto deve preservar as quebras de linha exatamente como informado acima.
+
+Preenchimento automático dos placeholders:
+
+1. <<CONCESSIONÁRIA>>
+- Deve ser preenchido automaticamente utilizando os dados do documento .tex do cliente selecionado.
+
+2. <<TESE>>
+É composto por:
+- Tipo do documento:
+  - RECLAMAÇÃO
+  - OFÍCIO
+  - REQUERIMENTO
+- Número sequencial de 3 dígitos.
+  - Se o número for menor que 100, completar com zeros à esquerda.
+  - Exemplos: 001, 025, 123.
+- Ano:
+  - Lista de opções contendo os anos até 2024.
+
+Exemplo:
+RECLAMAÇÃO 001/2024
+
+3. <<MUNICÍPIO>>
+- Deve ser preenchido automaticamente com o nome do município.
+
+4. <<OBJETIVO>>
+Lista de opções:
+- Contestar o memorial de cálculo.
+- Contestar o indeferimento da reclamação.
+
+5. <<OFÍCIO>>
+- Corresponde ao nome de um arquivo.
+- Por enquanto, esse preenchimento pode ser ignorado.
+
+Prezado ouvidor,
+
+Esta reclamação é direcionada à ENERGISA PARAIBA.
+
+Referente a RECLAMAÇÃO 001/2024 de Poço de José de Moura. O pedido visa Contestar o memorial de cálculo..
+
+A descrição detalhada consta no OFÍCIO, enviado em anexo.
+
+Importante:
+- O texto deve preservar as quebras de linha exatamente como informado acima.
+
+Faça as seguintes mudanças:
+1. Crie um botão especifico para copiar o modelo da ouvidoria, separado das outras opções.
+2. na caixa de seleção atrele a cada opção uma string que deve ser substituída no placeholder de objetivo da seguinte maneira:
+"Contestação de Indeferimento": "Contestação de Indeferimento" - "contestar o indeferimento da reclamação"
+"Contestação de Memorial de Cálculo": "Contestação de Memorial de Cálculo" - "contestar o memorial de cálculo"
+3. adicionar spinners para a montagem do placeholder de tese, um para opções de [reclamação, oficio e requerimento] outra para os anos [2024,2025,2026] e um contador, 
+
+contestar o indeferimento da reclamação
+
+12:10
+12:32
+13:07
+Falha de conexão no Portal da ANEEL
+13:22
+
+
+---
+
+Registro-2026-07-29
+
+8:32
+
+Mensagem para o Pedro Formiga esclarecendo de qual Reclamação eu estou me referindo para que seja feito o reenvio do memorial de cálculo, mesmo que ele tenha me perguntando isso me enviando ela.
+
+
+
+
+Prezado Pedro, boa tarde.
+
+Em atenção à sua solicitação de esclarecimento, informo que o pedido de reenvio do memorial de cálculo refere-se à restituição por erro de enquadramento tarifário da seguinte unidade consumidora:
+
+- Cliente: Prefeitura Municipal de Serra Negra / RN
+- Unidade Consumidora (UC): 1493965 (BOMBA DO POÇO)
+- Valor Deferido de Restituição: R$ 7.756,37
+
+Conforme informado pela Ouvidoria da ANEEL (Comunicação nº 115704/2026-SMA, em anexo), a distribuidora reportou que a memória de cálculo dessa devolução teria sido encaminhada em 22/05/2026, porém não localizamos tal documento em nossos arquivos/caixa de entrada.
+
+Diante disso, solicito gentilmente o reenvio da memória de cálculo referente ao valor de R$ 7.756,37 da UC 1493965 para este e-mail.
+
+Aproveito a oportunidade para questionar se o pagamento do referido montante já foi realizado. Em caso afirmativo, peço a gentileza de nos enviar o respectivo comprovante de pagamento. Caso ainda não tenha sido efetuado, solicitamos a indicação da previsão de pagamento.
+
+Segue em anexo a resposta da ANEEL para facilitar a localização no sistema.
+
+Atenciosamente,
+
+
+
+Prezado Pedro, boa tarde.
+
+Em atenção à sua solicitação de esclarecimento, informo que o pedido de reenvio do memorial de cálculo refere-se à restituição por erro de enquadramento tarifário da seguinte unidade consumidora:
+
+- Cliente: Prefeitura Municipal de Serra Negra / RN
+- Unidade Consumidora (UC): 1494001 (DESSALINIZADOR)
+- Valor Deferido de Restituição: R$ 1.758,20
+
+Conforme informado pela Ouvidoria da ANEEL (Comunicação nº 069703/2026-SMA, em anexo), a distribuidora reportou que a memória de cálculo dessa devolução teria sido enviada por e-mail em 01/04/2026, porém não localizamos tal documento em nossos arquivos/caixa de entrada.
+
+Diante disso, solicito gentilmente o reenvio da memória de cálculo referente ao valor de R$ 1.758,20 da UC 1494001 para este e-mail.
+
+Aproveito a oportunidade para questionar se o pagamento do referido montante já foi realizado. Em caso afirmativo, peço a gentileza de nos enviar o respectivo comprovante de pagamento. Caso ainda não tenha sido efetuado, solicitamos a indicação da previsão de pagamento.
+
+Segue em anexo a resposta da ANEEL para facilitar a localização no sistema.
+
+Atenciosamente,
+
+9:23
+9:43
+9:49
+9:54
+
+Elaborando a reclamação de ICMS - BA
+
+7.	O art. 265, inciso XVII do regulamento do ICMS do estado da Bahia (Decreto nº 13.780 de 16 de março de 2012) estabelece a isenção do valor do imposto sobre as operações com energia elétrica:
+8.	Dessa forma, as Unidades Consumidoras administradas pelo Serviço Público de água, esgoto e saneamento estão isentas da cobrança do ICMS.
+9.	Foi constatado, por meio das faturas das UCs associadas à prefeitura deste município, que houve a cobrança de ICMS na fatura de energia elétrica da UC listada abaixo, sem a aplicação de qualquer isenção ou redução do imposto:
+10.	Segue abaixo o número da Unidade Consumidora que necessita da correção tarifária, é de responsabilidade do Município: 9587866.
+11.	A REN 1000/2021 da Aneel, em seu Art. 323, determina as ações a serem adotadas em casos de cobrança errada devido a falhas atribuíveis à distribuidora. A resolução em questão específica que a restituição, quando houver cobranças excessivas, deve abranger todos os componentes da fatura, incluindo os tributos, conforme o trecho a seguir:
+12.	Assim, destaca-se que a Coelba não pode apenas alegar ilegitimidade na cobrança, visto que a situação apresentada está respaldada pela REN 1000/2021, que impõe à concessionária a responsabilidade por erros que gerem acréscimos nos tributos. Portanto, a obrigação de devolver os valores recai sobre a distribuidora.
+13.	A COELBA não pode se valer da REN nº 800/2017 como justificativa, uma vez que tal norma se aplica exclusivamente aos pedidos de reclassificação de unidades consumidoras. Referida resolução dispõe que, ausente solicitação no prazo de 90 (noventa) dias, o pedido deve ser tratado como nova ligação, afastando a devolução de valores apenas nesse contexto. O caso em análise, contudo, não trata de reclassificação, mas da restituição do ICMS indevidamente cobrado, em decorrência de erro da própria COELBA na aplicação do Regulamento do ICMS do Estado da Bahia.
+14.	A reclamação não se vincula à REN nº 800/2017. O erro de enquadramento cometido pela COELBA não afasta o direito à restituição do ICMS indevidamente cobrado, uma vez que a unidade consumidora (UC) está vinculada ao CNPJ do Município, destinando-se ao consumo por órgãos da Administração Pública Municipal ou fundações por ela mantidas. O Regulamento do ICMS do Estado da Bahia é expresso ao isentar tais unidades da incidência de ICMS sobre energia elétrica.
+
+
+
+---
+
+Registro-2026-07-31
+
+Primeira atividade de hoje leitura de e-mails, acabei de pensar aqui em fazer uma automação pro diário que organiza e registras as horas de cada registro, seria um programa em loop que a cada minuto confere o bloco de notas para saber se houve alguma mudança, se houver ele adiciona o minuto em que ele percebeu isso, o problema seria mudanças em texto anteriores, se ao ivez de adicionar eu atualizar um texto que já existe ele não precisa mudar , da pra resolver isso fazendo com que ao invés de analisar o texto inteiro ele veja se depois do ultimo marcador de tempo tem algo novo, se não tiver não tem problema, e eu posso escreve o quanto eu quiser o programa só vai perceber depois que eu salvar o bloco de notas. Da pra fazer um marcador geral de nova atividade, tudo que for escrito depois dele deve ser percebido como nova entrada, eai cria-se um nvoo marcador de tempo. Vou deixar pra depois da leitura de e-mails se não vou gastar uma boa quantodade de tempo.
+
+Leitura de e-mails
+REC 007/ DE RIBEIRÃO - DEFERIDA
+
+Protocolo 0106324812669 na ANEEL - Apenas a conclusão do protocolo da ANEEL, a tese já havia sido concluída com o pagamento do complementar do dobro.
+
+REC 006/2026 Ribeirão - Deferida
+
+REQ 004/2026 Itaíba - Respondido
+
+REQ 010/2026 Cidade Ocidental - Recebemos o protocolo
+
+REC 004/2026 Ribeirão - Deferida
+
+REQ 002/2026 Ribeirão - Respondida
+
+Fazer a reclamação de ICMS de Caatiba e Muniz Ferreira
+
+Reunião acabou agora 9:47
+
+Criei o s documentos de dados dos municíos de Muniz Ferreira e Caatiba, agora falta pegar as unidades consumidors das reclamações e qual o código das reclamações
+Vamos pelo código primeiro que é mais fácil
+
+MUNIZ FERREIRA 001/2026
+UCs de serviço público
+3403660,3404968,3406156,3406545,40055438,50032180,70032180,70202969,80118356,9882858
+
+CAATIBA 001/2026
+11004422,9168042
+
+Fazer uma automação pra fazer o documento de dados de um novo município, por planilha é mais fácil
+
+Finalizado reclamações de ICMS de CAATIBA e MUNIZ FERREIRA 10:54
+
+11:08
+
+10
+8
+9
+11
+6
+2
+3
+4
+5
+7
+
+atendimento.poderpublico4@neoenergia.com

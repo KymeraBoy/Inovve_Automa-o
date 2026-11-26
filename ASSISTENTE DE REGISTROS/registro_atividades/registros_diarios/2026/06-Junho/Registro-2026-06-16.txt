@@ -1,0 +1,15 @@
+Registro-2026-06-16
+
+Garrafas de água: 3
+
+	O documento foi devolvido para ajustes pelos motivos listados abaixo. Ressaltamos que, após a correção, faz-se necessário realizar todo o trâmite novamente. Lembramos que todas as informações preenchidas no sistema devem ser as mesmas apresentadas no PDF.
+
+1 - Os períodos de avaliação incluídos no sistema (02/03/2026 a 12/06/2026) são diferentes dos períodos que constam no documento anexado em PDF (02/03/2026 a 02/07/2026). Assim, os períodos do sistema e do documento devem ser os mesmos, realize a unificação.
+
+2 - Verificamos que, no documento anexado em PDF, não consta a assinatura da concedente (HLA SERVICOS E SOLUCOES LTDA). Realize a correção.
+
+3 - Para um relatório de atividades de estágio, é essencial incluir a avaliação do seu supervisor. Realize a inclusão das informações.
+
+Estamos sem a assinatura do RUDA, e sem acesso ao e-mail da aennergia. 
+
+uma função, que receba como entrada o endereço de um pdf, E o endereço de onde o arquivo txt deve ser salvoo (endereço da passta+nome do documento txt). A função deve extrair o texto  em cada pagina do pdf e entre o texto de cada página ela deve por uma marcação divisória assim ========== PAGE 1 =======

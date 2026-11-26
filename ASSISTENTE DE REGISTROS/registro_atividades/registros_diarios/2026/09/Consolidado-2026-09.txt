@@ -1301,6 +1301,172 @@ INFORMAÇÕES
 
 Área destinada para:
 
+- Nenhuma prioridade para hoje: Fluxo comum
+- Nova Ibiá - Deixar data para 07 de agosto - reclamação de taxa da cip
+
+
+==================================================
+ATIVIDADES
+==================================================
+
+Nesta área ficarão armazenadas todas as atividades registradas automaticamente.
+
+12:29
+
+Leitura de e-mails
+
+RUDA
+- Todos os protocolos abertos do município de Pombal na ANEEL, referentes a reclamações que ficaram sem resposta, foram concluídos por uma serie de motivos bem rasos.
+
+HLA
+- Apenas um aviso informando dos prazos de pagamento das reclamações de Custo disponibilidade de Ribeirão
+
+13:09
+Enviando a reclamação de Nova Ibia de Taxa da CIP para o João, corrigida.
+
+--------------------------------------------------
+
+14:13
+
+Pasta de Lagoa Tapada organizada
+
+--------------------------------------------------
+
+14:32
+
+REC 008/2025 - Riacho dos cavalos passado para a ANEEL
+
+--------------------------------------------------
+
+14:45
+
+REc 004/2025 - Pombal - Passada  ANEEL
+
+--------------------------------------------------
+
+16:03
+
+Coisas que faltam na janela principal do teser
+
+Chat adicione os seguintes itens na janela principal:
+
+- Caixa seletora de Teses: Ao lado da caixa seletora do tipo de tese(Reclamação, Requerimento ou Ofício) existe uma caixa seletora, as opções dela devem corresponder a uma lista, essa lista é composta pelos nomes dos arquivos .tex de uma das subpastas da pasta ARQUIVOS, no caso elas correspondem as opções de tipos de tese(Reclamação, Requerimento ou Ofício), ou seja se o tipo de tese escolhido for por exemplo reclamações, o conteúdo da caixa seletores de teses deve ser uma lista com os nomes dos arquivos .tex da subpasta REC (Que esta dentro da pasta ARQUIVOS).
+- Seletor de código: Cada documento possui um código formado por um número de contagem e um ano (Ex: 001/2026) a forma como esse código deve ser inserido na é por meio de um contador ao lado da caixa seletora de tipos de teses, que deve possuir dois botões para manipulação sem que haja necessidade de digitar o número (mas também deve oferecer a opção de poder digitar o número, para o caso dele ser muito grande), o ano deve ser determinado por uma caixa seletora, ela deve possuir uma lista de anos, em ordem decrescente, começando sempre pelo ano atual, como default, e para não haver exagero vamos por apenas 3 anos nela (2026, 2025 e 2024). Só para fins de exclarecimento esses dois itens que formam o código do documento devem estar na mesma linha da caixa seletora dos tipos de tese e demais componentes até então.
+- Caixa para a UC: Ela é uma ciaxa de texto onde será posta a UC que a tese foca, por defalt sempre que a caixa de seleção do município for atualizada, o conteúdo da caixa da UC deve ser atualizado para a UC da IP estimada do município selecionado na caixa seletora do município (A UC da ip estimada é uma ddas informações que vem na planilha de dados que fica na pasta DADOS). Apesar disso ela deve funcionar como uma caixa de texto comum para que o usuário insira o código da UC que será tratada caso não seja a UC da IP estimada.
+- Cabeçalho: Deve haver um cabeçalho acima de todos os elementos da linha de fila de tese indicando o tipo de informação que elas carregam (como município, empresa, concessionária, UC, Tipo de tese, Tese)
+
+Parte 2
+
+--------------------------------------------------
+
+--------------------------------------------------
+NOVA ATIVIDADE
+--------------------------------------------------
+
+========================================================================
+ARQUIVO: Registro-2026-09-29.txt
+========================================================================
+REGISTRO DO DIA
+2026-09-29
+
+==================================================
+INFORMAÇÕES
+==================================================
+
+Área destinada para:
+
+- Nenhum e-mail novo
+- Nenhuma mensagem no Teams
+- A única demanda que ficou faltando no teams é corrigir a reclamação de perda nos reatores de Ribeirão
+
+==================================================
+ATIVIDADES
+==================================================
+
+Nesta área ficarão armazenadas todas as atividades registradas automaticamente.
+
+10:25
+
+A situação de Ribeirão está bem baguçadinha, mas vamos fazer um esforço aqui, vou revisar todas as teses e fazer um resumão, passar pra Larissa pra ela por na reunião com eles.
+
+
+REC
+001 - OK
+002 - OK
+003 - Enquadramento IP - A UC já havia sido corrigida antes da REC - Eles enviaram memorial de cálculo e autorização de pagamento - Retificaram o deferimento com a desculpa de que o reenquadramento foi feito por iniciativa deles.
+004 - Enquadramento IP - Contestamos o memorial de cálculo 20/08/2026 e eles não responderam até agora.
+005 - Essa reclamação teve uma confusão com seu protocolo e o da 003, eles foram confundidos quando recebemos a resposta, no fim das contas recebemos o memorila de cálculo, mas não contestamos eles, o motivo de contestação é o mesmo de todos os memoriais de cálculo do município.
+006 - O memorial já foi contestado em 20/08/2026 e também não foi respondido
+007 - Essa reclamação foi levada e concluída na ANEEL que informou o valor de aproximadamente 4k a ser pago, temos o memorial de cálculo, que também apresenta os erros dos demais memoriais, e que ainda não foi contestado.
+008 - OK
+009 - OK
+032 - Taxa da CIP na ANEEL
+
+RECLAMAÇÕES DE CUSTO DE DISPONIBILIDADE
+017 E 025 - Descontinuadas após a revisão das faturas e contestar que não havia cobrança indevida. Então a gente só ignora.
+
+012, 013 e 026 - Deferidas e ainda não recebemos os memoriais, temos que cobrar.
+
+010/2026; 011/2026; 014/2026; 015/2026; 016/2026; 018/2026; 019/2026; 020/2026; 021/2026; 022/2026; 023/2026; 024/2026; 027/2026; 028/2026; 029/2026; 030/2026; 031/2026; - Contestadas em grupo, a única informação que tivemos foi o e-mail informando o cronograma de pagamento, que não informa o cronograma dde pagamento.
+
+Resumo das reclamações de Ribeirão
+003 - Contestar a retificação do deferimento. - Vai ser enviado a contestação
+004 - Cobrar resposta da contestação do memorial de cálculo
+005 - Contestar memorial de cálculo
+006 - Cobrar resposta da contestação do memorial de cálculo
+007 - Contestar memorial de cálculo
+012, 013 e 026 - Cobrar o memorial de cálculo
+o restante das reclamações de custo disponibilidade devem ser cobrado informações sobre o pagamento.
+
+Pasta e planilha de Ribeirão Atualizado
+
+--------------------------------------------------
+
+--------------------------------------------------
+NOVA ATIVIDADE
+--------------------------------------------------
+
+Chat eu quero que o programa armazene em variáveis as seguintes informações de acordo com as informações que forem postas na fila de documentos, algumas delas podem ser retiradas diretamente da fila, outras devem ser extraídas da planilha de dados, elas estarão em colunas cujo cabeçalho tem o mesmo nome dos placeholders que seguem:, para testar se o programa esta pegando as informações corretas adicione um botão acima do cabeçalho, que print a lista de informações
+
+<<TIPO DE TESE>> 		fila
+<<CÓDIGO DA TESE>> 		fila
+<<NOME DO MUNICÍPIO>> 		planilha 
+<<SIGLA DO ESTADO>> 		planilha
+<<NOME DA CONCESSIONÁRIA>> 	planilha
+<<CNPJ DA CONCESSIONÁRIA>> 	planilha
+<<ASSUNTO DA TESE>> 		fila
+<<UNIDADE CONSUMIDORA>> 	fila
+<<CNPJ DA PREFEITURA>> 		planilha
+<<SEDE DA PREFEITURA>> 		planilha
+<<GENERO DO REPRESENTANTE>> 	planilha
+<<NOME DO REPRESENTANTE>> 	planilha
+<<NÚMERO DO CONTRATO>> 		planilha
+<<DATA DO CONTRATO>> 		planilha
+<<TÍTULO DA CLÁUSULA>> 		planilha
+<<CLÁUSULA>> 			planilha
+<<PUBLICAÇÃO>> 			PLANILHA
+
+Chat eu quero que você implemente agora um sistema de montagem de documento .tex, esse documento deve ser feito utilizando os documento .tex na pasta ARQUIVOS e na pasta EMPRESAS, de acordo com o que estiver na fila, o documento .tex criado deve ser salvo na pasta saída. 
+A construção do documento deve ser feita da seguinte forma
+1. Preambulo + intro + legitimidade + anexo (da empresa do município)
+2. tese escolhida na fila
+3. final da empresa do município escolhido
+
+essa criação deve ser vinculada a um botão GERAR.
+aliado a isso remova do programa o botão que imprime as informações da fila completamente, ele tinha o proposito apenas de teste de desenvolvimento
+
+========================================================================
+ARQUIVO: Registro-2026-09-30.txt
+========================================================================
+REGISTRO DO DIA
+2026-09-30
+
+==================================================
+INFORMAÇÕES
+==================================================
+
+Área destinada para:
+
 - observações
 - respostas
 - lembretes
